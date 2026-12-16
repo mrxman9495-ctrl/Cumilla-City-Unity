@@ -44,6 +44,7 @@ namespace CumillaCity.City
 
             var world = new GameObject("CumillaWorld");
             world.AddComponent<CumillaWorldBuilder>();
+            world.AddComponent<RealismPass>();
 
             GameObject hero = BuildHero();
             BuildPedestrians();
