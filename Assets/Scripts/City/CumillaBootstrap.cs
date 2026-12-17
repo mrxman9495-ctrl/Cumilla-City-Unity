@@ -78,6 +78,7 @@ namespace CumillaCity.City
             world.AddComponent<RealismPass>();
             world.AddComponent<RealismPass3>();
             world.AddComponent<RealismPass4>();
+            world.AddComponent<RealismPass5>();
 
             GameObject hero = BuildHero();
             BuildPedestrians();
