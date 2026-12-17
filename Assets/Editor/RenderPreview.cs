@@ -120,12 +120,31 @@ public static class RenderPreview
         if (realism5 != null && GameObject.Find("Realism5Details") == null)
             CallPrivate(realism5, "BuildNow");
 
+        var districts = UnityEngine.Object.FindObjectOfType<DistrictBuilder>();
+        if (districts != null && GameObject.Find("DistrictRoads") == null)
+            CallPrivate(districts, "Start");
+        // Preview only: streaming is distance-based in game; force every
+        // district + detail group on so the shots can show them.
+        foreach (var go in Resources.FindObjectsOfTypeAll<GameObject>())
+            if (go.scene.IsValid() && (go.name.StartsWith("District_") || go.name == "Detail"))
+                go.SetActive(true);
+        var osm = UnityEngine.Object.FindObjectOfType<OsmCityLayer>();
+        if (osm != null && GameObject.Find("District_OsmRealCumilla") == null)
+            CallPrivate(osm, "Start");
+        foreach (var go in Resources.FindObjectsOfTypeAll<GameObject>())
+            if (go.scene.IsValid() && (go.name.StartsWith("District_") || go.name == "Detail"))
+                go.SetActive(true);
+        var dm = UnityEngine.Object.FindObjectOfType<DistrictManager>();
+        Debug.Log("PREVIEW districtObjects=" + (dm != null ? dm.TotalDistrictObjects : -1));
+
         Debug.Log("PREVIEW objects=" + UnityEngine.Object.FindObjectsOfType<GameObject>().Length
             + " hero=" + (GameObject.Find("Yasin_XENO_Hero") != null)
             + " road=" + (GameObject.Find("MainRoad") != null)
             + " gate=" + (GameObject.Find("CumillaGate") != null)
             + " canvas=" + (UnityEngine.Object.FindObjectOfType<Canvas>() != null));
 
+        var dmgr = UnityEngine.Object.FindObjectOfType<DistrictManager>();
+        if (dmgr != null) CallPrivate(dmgr, "CleanSkylineBackdrop");
         var cam = Camera.main;
         if (cam == null)
         {
@@ -153,6 +172,17 @@ public static class RenderPreview
         // Final realism-5 progress shot (own build).
         Shoot(cam, "/home/hatch/workspace/proactivity/cumilla-real5.png",
             new Vector3(-4.5f, 3.0f, -10.5f), new Vector3(-6.5f, 1.9f, 25f), 55f);
+
+        // v10 district shots (own build): Dharmasagar lake + Town Hall.
+        Shoot(cam, dir + "/shot6-dharmasagar.png",
+            new Vector3(46f, 11f, 44f), new Vector3(96f, 1f, 62f), 55f);
+        Shoot(cam, dir + "/shot7-townhall.png",
+            new Vector3(-42f, 18f, -22f), new Vector3(-86f, 4f, 16f), 55f);
+        Shoot(cam, "/home/hatch/workspace/proactivity/cumilla-districts-v10.png",
+            new Vector3(46f, 11f, 44f), new Vector3(96f, 1f, 62f), 55f);
+
+        Shoot(cam, dir + "/shot8-osm-real-cumilla.png",
+            new Vector3(560f, 42f, -55f), new Vector3(628f, 0f, 55f), 55f);
 
         // 5: same framing with the HUD composited (camera-space canvas).
         foreach (var canvas in UnityEngine.Object.FindObjectsOfType<Canvas>())

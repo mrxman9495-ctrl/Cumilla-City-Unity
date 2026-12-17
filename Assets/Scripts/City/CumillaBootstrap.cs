@@ -79,6 +79,10 @@ namespace CumillaCity.City
             world.AddComponent<RealismPass3>();
             world.AddComponent<RealismPass4>();
             world.AddComponent<RealismPass5>();
+            // v10: district architecture + streaming (additive).
+            world.AddComponent<DistrictManager>();
+            world.AddComponent<DistrictBuilder>();
+            world.AddComponent<OsmCityLayer>(); // optional OSM layer, streamed
 
             GameObject hero = BuildHero();
             BuildPedestrians();

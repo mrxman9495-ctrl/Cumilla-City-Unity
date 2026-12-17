@@ -43,6 +43,9 @@ namespace CumillaCity.City
             new Mission { Title = "Visit the School", Target = new Vector3(-11.5f, 0, 52), Reward = 350, XpReward = 50 },
             new Mission { Title = "Shop at Kandirpar Market", Target = new Vector3(11.5f, 0, 18), Reward = 400, XpReward = 60 },
             new Mission { Title = "Return to the Fruit Cart", Target = new Vector3(-10.5f, 0, 4), Reward = 500, XpReward = 80 },
+            new Mission { Title = "Visit Dharmasagar Lake", Target = new Vector3(58f, 0, 60f), Reward = 600, XpReward = 90 },
+            new Mission { Title = "Go to Circuit House", Target = new Vector3(-52f, 0, 100f), Reward = 700, XpReward = 110 },
+            new Mission { Title = "Reach the Bus Terminal", Target = new Vector3(78f, 0, 108f), Reward = 800, XpReward = 130 },
         };
 
         private GameObject _hero;
