@@ -310,6 +310,8 @@ namespace CumillaCity.UI
                 () => { if (_actions) _actions.Punch(); });
             MakeButton(foot, "crouch", "CROUCH", new Vector2(1, 0), new Vector2(-520, 130), 150, btnColor,
                 () => { if (_actions) _actions.ToggleCrouch(); });
+            MakeButton(foot, "prone", "PRONE", new Vector2(1, 0), new Vector2(-170, 120), 145, btnColor,
+                () => { if (_actions) _actions.ToggleProne(); });
             MakeButton(foot, "sprint", "SPRINT", new Vector2(0, 0), new Vector2(520, 150), 150, btnColor,
                 () => { if (_player) _player.RunHeld = true; },
                 () => { if (_player) _player.RunHeld = false; });

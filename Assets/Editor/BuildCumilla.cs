@@ -46,8 +46,8 @@ public static class BuildCumilla
         // stripEngineCode left default
         CreateScene();
         PlayerSettings.companyName = "XENO Technology";
-        PlayerSettings.bundleVersion = "0.10.0";
-        PlayerSettings.Android.bundleVersionCode = 10;
+        PlayerSettings.bundleVersion = "0.11.0";
+        PlayerSettings.Android.bundleVersionCode = 11;
         PlayerSettings.productName = "CUMILLA CITY";
         PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
         PlayerSettings.allowedAutorotateToPortrait = false;

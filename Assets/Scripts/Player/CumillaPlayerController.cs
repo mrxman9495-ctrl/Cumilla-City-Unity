@@ -14,13 +14,13 @@ namespace CumillaCity.Player
 
         [Header("Camera")]
         public Transform CameraPivot;
-        public float CameraDistance = 7.5f;
+        public float CameraDistance = 6.4f;
         public float CameraSensitivity = 1f;
 
         private CharacterController _controller;
         private Vector3 _velocity;
-        private float _cameraYaw;
-        private float _cameraPitch = 0.32f;
+        private float _cameraYaw = Mathf.PI; // spawn behind hero, facing gate
+        private float _cameraPitch = 0.20f;
 
         public Vector2 MoveInput { get; set; }
         public Vector2 LookInput { get; set; }

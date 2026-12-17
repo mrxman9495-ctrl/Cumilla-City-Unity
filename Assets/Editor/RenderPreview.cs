@@ -120,6 +120,10 @@ public static class RenderPreview
         if (realism5 != null && GameObject.Find("Realism5Details") == null)
             CallPrivate(realism5, "BuildNow");
 
+        var realism6 = UnityEngine.Object.FindObjectOfType<RealismPass6>();
+        if (realism6 != null && GameObject.Find("Realism6Details") == null)
+            CallPrivate(realism6, "BuildNow");
+
         var districts = UnityEngine.Object.FindObjectOfType<DistrictBuilder>();
         if (districts != null && GameObject.Find("DistrictRoads") == null)
             CallPrivate(districts, "Start");
@@ -143,6 +147,8 @@ public static class RenderPreview
             + " gate=" + (GameObject.Find("CumillaGate") != null)
             + " canvas=" + (UnityEngine.Object.FindObjectOfType<Canvas>() != null));
 
+        var r6 = UnityEngine.Object.FindObjectOfType<RealismPass6>();
+        if (r6 != null) CallPrivate(r6, "CleanupCartoon");
         var dmgr = UnityEngine.Object.FindObjectOfType<DistrictManager>();
         if (dmgr != null) CallPrivate(dmgr, "CleanSkylineBackdrop");
         var cam = Camera.main;
@@ -170,8 +176,8 @@ public static class RenderPreview
             new Vector3(-13.5f, 2.6f, -7f), new Vector3(-3f, 2.0f, 30f), 55f);
 
         // Final realism-5 progress shot (own build).
-        Shoot(cam, "/home/hatch/workspace/proactivity/cumilla-real5.png",
-            new Vector3(-4.5f, 3.0f, -10.5f), new Vector3(-6.5f, 1.9f, 25f), 55f);
+        Shoot(cam, "/home/hatch/workspace/proactivity/cumilla-real6.png",
+            new Vector3(-6.4f, 2.6f, -6.2f), new Vector3(-2.8f, 1.9f, 26f), 56f);
 
         // v10 district shots (own build): Dharmasagar lake + Town Hall.
         Shoot(cam, dir + "/shot6-dharmasagar.png",
@@ -192,8 +198,8 @@ public static class RenderPreview
             canvas.worldCamera = cam;
             canvas.planeDistance = 2f;
         }
-        ShootHud(cam, dir + "/shot5-hud.png",
-            new Vector3(-4.5f, 3.0f, -10.5f), new Vector3(-6.5f, 1.9f, 25f), 55f);
+        ShootHud(cam, "/home/hatch/workspace/proactivity/cumilla-real6-hud.png",
+            new Vector3(-6.4f, 2.6f, -6.2f), new Vector3(-2.8f, 1.9f, 26f), 56f);
 
         Debug.Log("PREVIEW_DONE");
     }
