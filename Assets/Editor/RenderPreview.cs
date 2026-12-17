@@ -1,0 +1,112 @@
+using System;
+using System.IO;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using CumillaCity.City;
+
+public static class RenderPreview
+{
+    private static void CallPrivate(object target, string method)
+    {
+        var m = target.GetType().GetMethod(method,
+            BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public);
+        if (m == null) { Debug.LogWarning("PREVIEW no method " + method + " on " + target.GetType()); return; }
+        m.Invoke(target, null);
+        Debug.Log("PREVIEW called " + target.GetType().Name + "." + method);
+    }
+
+    private static void Shoot(Camera cam, string path, Vector3 pos, Vector3 look, float fov)
+    {
+        cam.transform.position = pos;
+        cam.transform.LookAt(look);
+        cam.fieldOfView = fov;
+        cam.aspect = 1280f / 720f;
+        cam.nearClipPlane = 0.1f;
+        cam.farClipPlane = 300f;
+
+        // Progress shots show the world only. The in-game HUD is
+        // ScreenSpaceOverlay; forcing it into ScreenSpaceCamera at
+        // planeDistance 1 rendered its panels as huge black/green
+        // rectangles covering the scene, so exclude it cleanly here.
+        foreach (var canvas in UnityEngine.Object.FindObjectsOfType<Canvas>())
+            canvas.gameObject.SetActive(false);
+
+        var rt = new RenderTexture(1280, 720, 24, RenderTextureFormat.ARGB32);
+        rt.antiAliasing = 4;
+        rt.Create();
+        cam.targetTexture = rt;
+        cam.Render();
+        // Second render so canvas/TMP layout settles into the target.
+        Canvas.ForceUpdateCanvases();
+        cam.Render();
+
+        var prev = RenderTexture.active;
+        RenderTexture.active = rt;
+        var tex = new Texture2D(1280, 720, TextureFormat.RGB24, false);
+        tex.ReadPixels(new Rect(0, 0, 1280, 720), 0, 0);
+        tex.Apply();
+        RenderTexture.active = prev;
+        cam.targetTexture = null;
+        Directory.CreateDirectory(Path.GetDirectoryName(path));
+        File.WriteAllBytes(path, tex.EncodeToPNG());
+        Debug.Log("PREVIEW wrote " + path);
+        UnityEngine.Object.DestroyImmediate(tex);
+        rt.Release();
+        UnityEngine.Object.DestroyImmediate(rt);
+    }
+
+    public static void ShootAll()
+    {
+        EditorSceneManager.OpenScene("Assets/Scenes/CumillaCity.unity", OpenSceneMode.Single);
+
+        var bootstrap = UnityEngine.Object.FindObjectOfType<CumillaBootstrap>();
+        if (bootstrap == null) { Debug.LogError("PREVIEW no CumillaBootstrap"); EditorApplication.Exit(2); return; }
+
+        if (GameObject.Find("CumillaWorld") == null)
+            CallPrivate(bootstrap, "Awake");
+        else
+            Debug.Log("PREVIEW world already built by Awake on load");
+
+        var world = UnityEngine.Object.FindObjectOfType<CumillaWorldBuilder>();
+        if (world != null && GameObject.Find("MainRoad") == null)
+            CallPrivate(world, "Start");
+
+        var realism = UnityEngine.Object.FindObjectOfType<RealismPass>();
+        if (realism != null && GameObject.Find("RealismDetails") == null)
+            CallPrivate(realism, "Start");
+
+        Debug.Log("PREVIEW objects=" + UnityEngine.Object.FindObjectsOfType<GameObject>().Length
+            + " hero=" + (GameObject.Find("Yasin_XENO_Hero") != null)
+            + " road=" + (GameObject.Find("MainRoad") != null)
+            + " gate=" + (GameObject.Find("CumillaGate") != null)
+            + " canvas=" + (UnityEngine.Object.FindObjectOfType<Canvas>() != null));
+
+        var cam = Camera.main;
+        if (cam == null)
+        {
+            var go = new GameObject("PreviewCamera");
+            go.tag = "MainCamera";
+            cam = go.AddComponent<Camera>();
+        }
+        cam.clearFlags = CameraClearFlags.Skybox;
+        QualitySettings.shadowDistance = 160f;
+
+        string dir = "/tmp/cumilla-candidates";
+        // 1: hero left-foreground, road + shops + gate down the street
+        Shoot(cam, dir + "/shot1-hero-road.png",
+            new Vector3(-4.5f, 3.0f, -10.5f), new Vector3(-6.5f, 1.9f, 25f), 55f);
+        // 2: parent-suggested centre-road framing
+        Shoot(cam, dir + "/shot2-centre-road.png",
+            new Vector3(0f, 3.2f, -14f), new Vector3(0f, 2f, 20f), 55f);
+        // 3: bootstrap default camera (hero close)
+        Shoot(cam, dir + "/shot3-hero-close.png",
+            new Vector3(-6.7f, 3.45f, -7.5f), new Vector3(-9.2f, 1.85f, 0f), 55f);
+        // 4: from footpath, hero 3/4 front with street behind
+        Shoot(cam, dir + "/shot4-footpath.png",
+            new Vector3(-13.5f, 2.6f, -7f), new Vector3(-3f, 2.0f, 30f), 55f);
+
+        Debug.Log("PREVIEW_DONE");
+    }
+}

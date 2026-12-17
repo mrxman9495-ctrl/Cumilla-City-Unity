@@ -17,7 +17,10 @@ namespace CumillaCity.City
         private static Material Mat(Color color)
         {
             var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
-            return new Material(shader) { color = color };
+            var m = new Material(shader) { color = color };
+            if (m.HasProperty("_Glossiness")) m.SetFloat("_Glossiness", 0.08f);
+            if (m.HasProperty("_Smoothness")) m.SetFloat("_Smoothness", 0.08f);
+            return m;
         }
 
         private static GameObject Part(PrimitiveType type, string name, Vector3 pos, Vector3 scale, Color color, Transform parent)
@@ -35,6 +38,12 @@ namespace CumillaCity.City
 
         private void Awake()
         {
+            Screen.orientation = ScreenOrientation.LandscapeLeft;
+            Screen.autorotateToPortrait = false;
+            Screen.autorotateToPortraitUpsideDown = false;
+            Screen.autorotateToLandscapeLeft = true;
+            Screen.autorotateToLandscapeRight = true;
+            Screen.sleepTimeout = SleepTimeout.NeverSleep;
             if (FindObjectOfType<EventSystem>() == null)
             {
                 var eventSystem = new GameObject("EventSystem");
@@ -81,14 +90,29 @@ namespace CumillaCity.City
                 Part(PrimitiveType.Cube, "Sneaker", new Vector3(side * 0.18f, 0.08f, -0.08f), new Vector3(0.25f, 0.14f, 0.46f), Color.white, hero.transform);
                 Part(PrimitiveType.Sphere, "SneakerToe", new Vector3(side * 0.18f, 0.08f, -0.30f), new Vector3(0.24f, 0.13f, 0.20f), Color.white, hero.transform);
             }
+            // Shoulders, neck, eyes and hoodie details so the hero reads
+            // less like stacked capsules. Hero front is local -Z (sneaker
+            // toes point -Z), so face/logo details sit at negative Z.
+            Part(PrimitiveType.Sphere, "Shoulders", new Vector3(0, 1.46f, 0), new Vector3(0.78f, 0.36f, 0.44f), black, hero.transform);
+            Part(PrimitiveType.Cylinder, "Neck", new Vector3(0, 1.60f, 0), new Vector3(0.20f, 0.16f, 0.20f), skin, hero.transform);
+            foreach (float side in new[] { -1f, 1f })
+                Part(PrimitiveType.Sphere, "Eye", new Vector3(side * 0.09f, 1.86f, -0.225f),
+                    new Vector3(0.045f, 0.055f, 0.03f), new Color(0.03f, 0.02f, 0.02f), hero.transform);
+            Part(PrimitiveType.Cube, "HoodieZip", new Vector3(0, 1.18f, -0.215f),
+                new Vector3(0.035f, 0.62f, 0.03f), new Color(0.22f, 0.22f, 0.24f), hero.transform);
+            Part(PrimitiveType.Cube, "HoodiePocket", new Vector3(0, 0.92f, -0.20f),
+                new Vector3(0.40f, 0.20f, 0.06f), new Color(0.085f, 0.085f, 0.095f), hero.transform);
+
             var logo = new GameObject("XENO_Logo");
             logo.transform.SetParent(hero.transform, false);
-            logo.transform.localPosition = new Vector3(0, 1.28f, 0.24f);
-            logo.transform.localRotation = Quaternion.Euler(0, 180, 0);
+            // Chest (front, -Z) and no Y rotation: it was on his back at
+            // +Z rotated 180, which showed "XENO" mirrored through him.
+            logo.transform.localPosition = new Vector3(0, 1.30f, -0.215f);
+            logo.transform.localRotation = Quaternion.identity;
             var logoText = logo.AddComponent<TextMesh>();
             logoText.text = "X\nXENO";
             logoText.fontSize = 96;
-            logoText.characterSize = 0.055f;
+            logoText.characterSize = 0.019f;
             logoText.anchor = TextAnchor.MiddleCenter;
             logoText.alignment = TextAlignment.Center;
             logoText.color = Color.white;
@@ -122,10 +146,18 @@ namespace CumillaCity.City
                 Part(PrimitiveType.Capsule, "Panjabi", new Vector3(0, 0.95f, 0), new Vector3(0.55f, 0.62f, 0.38f), cloth, npc);
                 Part(PrimitiveType.Sphere, "Head", new Vector3(0, 1.78f, 0), new Vector3(0.44f, 0.52f, 0.46f), new Color(0.62f, 0.42f, 0.28f), npc);
                 Part(PrimitiveType.Sphere, "Hair", new Vector3(0, 1.94f, 0.03f), new Vector3(0.47f, 0.30f, 0.48f), new Color(0.04f, 0.035f, 0.035f), npc);
+                Part(PrimitiveType.Sphere, "Shoulders", new Vector3(0, 1.42f, 0), new Vector3(0.68f, 0.32f, 0.40f), cloth, npc);
+                if (i % 3 == 0) // tupi cap on some pedestrians
+                    Part(PrimitiveType.Cylinder, "Tupi", new Vector3(0, 2.02f, 0), new Vector3(0.42f, 0.14f, 0.42f),
+                        new Color(0.94f, 0.93f, 0.90f), npc);
                 foreach (float side in new[] { -1f, 1f })
                 {
                     Part(PrimitiveType.Capsule, "Arm", new Vector3(side * 0.36f, 1.05f, 0), new Vector3(0.20f, 0.40f, 0.20f), cloth, npc);
+                    Part(PrimitiveType.Sphere, "Hand", new Vector3(side * 0.38f, 0.66f, -0.02f),
+                        new Vector3(0.15f, 0.21f, 0.11f), new Color(0.62f, 0.42f, 0.28f), npc);
                     Part(PrimitiveType.Capsule, "Leg", new Vector3(side * 0.16f, 0.34f, 0), new Vector3(0.22f, 0.34f, 0.24f), Color.white, npc);
+                    Part(PrimitiveType.Cube, "Sandal", new Vector3(side * 0.16f, 0.05f, -0.07f),
+                        new Vector3(0.20f, 0.07f, 0.38f), new Color(0.25f, 0.18f, 0.12f), npc);
                 }
             }
         }

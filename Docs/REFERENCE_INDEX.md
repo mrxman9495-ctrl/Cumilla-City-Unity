@@ -25,3 +25,11 @@ Owner instruction (2026-12-16): remember all earlier reference pictures.
 Photoreal Cumilla road, city gate, XENO hoodie hero, fruit cart, shops,
 traffic, HUD/minimap/wanted stars and large touch controls
 (joystick, run, punch, jump, crouch, prone).
+
+## Owner direction 2026-12-16
+- Do not copy anyone else's assets, characters, music or sounds.
+- People should look like Bangladeshi people; city should feel like real Cumilla.
+- Music and sound effects must be made originally for this game.
+- Owner accepts up to about one month to reach target-picture realism.
+- Later goals: Play Store public release and owner's own server for online play.
+- Company/brand name chosen by owner 2026-12-16: XENO Technology (games, Diamond Adda, XENO Game Space under this brand).

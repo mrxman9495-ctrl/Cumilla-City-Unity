@@ -25,7 +25,9 @@ namespace CumillaCity.City
             for (int x = 0; x < size; x++)
             {
                 float grain = ((float)random.NextDouble() - 0.5f) * variation;
-                float patch = Mathf.Sin(x * 0.045f + seed) * Mathf.Cos(y * 0.038f) * variation * 0.55f;
+                float patch = Mathf.Sin(x * 0.045f + seed) * Mathf.Cos(y * 0.038f) * variation * 0.18f
+                    + Mathf.Sin(x * 0.29f + seed) * Mathf.Sin(y * 0.25f) * variation * 0.30f
+                    + Mathf.Sin(x * 0.19f + y * 0.13f) * variation * 0.22f;
                 float streak = streaks ? -(columnGrime[x] > 0.93f ? 0.16f * (1f - y / (float)size) : 0f) : 0f;
                 float v = 1f + grain + patch + streak;
                 texture.SetPixel(x, y, new Color(baseColor.r * v, baseColor.g * v, baseColor.b * v, 1f));
@@ -54,6 +56,18 @@ namespace CumillaCity.City
             var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
             var material = new Material(shader) { color = color };
             if (material.HasProperty("_Smoothness")) material.SetFloat("_Smoothness", smoothness);
+            if (color.a < 0.99f)
+            {
+                // URP Lit is opaque by default, so alpha was ignored and
+                // wet patches/contact shadows rendered as solid discs.
+                material.SetFloat("_Surface", 1f); // Transparent
+                material.SetFloat("_Blend", 0f);   // Alpha blend
+                material.SetFloat("_SrcBlend", (float)UnityEngine.Rendering.BlendMode.SrcAlpha);
+                material.SetFloat("_DstBlend", (float)UnityEngine.Rendering.BlendMode.OneMinusSrcAlpha);
+                material.SetFloat("_ZWrite", 0f);
+                material.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");
+                material.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Transparent;
+            }
             return material;
         }
 
@@ -72,12 +86,17 @@ namespace CumillaCity.City
 
         private void Start()
         {
-            ApplyTexture("MainRoad", NoiseTexture(new Color(0.145f, 0.15f, 0.17f), 0.30f, 11), new Vector2(5, 50), 0.52f);
+            ApplyTexture("MainRoad", NoiseTexture(new Color(0.20f, 0.205f, 0.22f), 0.50f, 11), new Vector2(6, 60), 0.32f);
             ApplyTexture("LeftFootpath", NoiseTexture(new Color(0.66f, 0.61f, 0.53f), 0.22f, 23), new Vector2(4, 60), 0.28f);
             ApplyTexture("RightFootpath", NoiseTexture(new Color(0.66f, 0.61f, 0.53f), 0.22f, 29), new Vector2(4, 60), 0.28f);
             ApplyTexture("ShopBuildingL", NoiseTexture(new Color(0.82f, 0.79f, 0.72f), 0.18f, 37, true), new Vector2(3, 4), 0.22f);
             ApplyTexture("ShopBuildingR", NoiseTexture(new Color(0.78f, 0.74f, 0.68f), 0.18f, 41, true), new Vector2(3, 4), 0.22f);
             ApplyTexture("Window", NoiseTexture(new Color(0.16f, 0.30f, 0.42f), 0.35f, 53), new Vector2(1, 1), 0.92f);
+            ApplyTexture("Canopy", NoiseTexture(new Color(0.13f, 0.29f, 0.14f), 0.85f, 61), new Vector2(3, 3), 0.03f);
+            ApplyTexture("CanopyTop", NoiseTexture(new Color(0.14f, 0.30f, 0.15f), 0.85f, 67), new Vector2(3, 3), 0.03f);
+            ApplyTexture("MedianBush", NoiseTexture(new Color(0.11f, 0.27f, 0.13f), 0.8f, 71), new Vector2(2, 2), 0.03f);
+            ApplyTexture("Trunk", NoiseTexture(new Color(0.30f, 0.23f, 0.16f), 0.55f, 73, true), new Vector2(2, 4), 0.05f);
+            ApplyTexture("Tile", NoiseTexture(new Color(0.60f, 0.56f, 0.49f), 0.20f, 79), new Vector2(3, 3), 0.18f);
 
             var root = new GameObject("RealismDetails").transform;
             BuildWires(root);
@@ -131,8 +150,8 @@ namespace CumillaCity.City
         {
             Color[] posterColors =
             {
-                new Color(0.88f, 0.22f, 0.18f), new Color(0.15f, 0.45f, 0.85f),
-                new Color(0.95f, 0.72f, 0.15f), new Color(0.20f, 0.65f, 0.35f)
+                new Color(0.68f, 0.30f, 0.24f), new Color(0.28f, 0.42f, 0.62f),
+                new Color(0.76f, 0.60f, 0.28f), new Color(0.30f, 0.52f, 0.36f)
             };
             var random = new System.Random(97);
             for (int i = 0; i < 46; i++)
@@ -146,7 +165,7 @@ namespace CumillaCity.City
                         new Vector3(0.55f, 0.62f, 0.95f), new Color(0.78f, 0.80f, 0.82f), root);
                 if (i % 3 == 0)
                     Box("ShopAwning", new Vector3(side * 12.55f, 3.05f, z + 0.6f),
-                        new Vector3(1.7f, 0.10f, 3.4f), posterColors[(i + 1) % posterColors.Length], root);
+                        new Vector3(1.15f, 0.08f, 3.0f), posterColors[(i + 1) % posterColors.Length], root);
             }
             // Utility poles with crossarms.
             for (int i = 0; i < 12; i++)
@@ -168,7 +187,7 @@ namespace CumillaCity.City
         private void BuildWetPatches(Transform root)
         {
             var random = new System.Random(131);
-            for (int i = 0; i < 26; i++)
+            for (int i = 0; i < 14; i++)
             {
                 var patch = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
                 patch.name = "WetPatch";
@@ -178,7 +197,7 @@ namespace CumillaCity.City
                 patch.transform.localScale = new Vector3(1.2f + (float)random.NextDouble() * 2.4f, 0.012f,
                     0.8f + (float)random.NextDouble() * 1.8f);
                 patch.GetComponent<Renderer>().material =
-                    Mat(new Color(0.30f, 0.42f, 0.55f, 0.55f), 0.96f);
+                    Mat(new Color(0.24f, 0.29f, 0.34f, 0.08f), 0.85f);
                 Destroy(patch.GetComponent<Collider>());
             }
         }
