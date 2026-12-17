@@ -73,6 +73,7 @@ namespace CumillaCity.City
             var movement = hero.AddComponent<CumillaPlayerController>();
             hero.AddComponent<PlayerActions>();
             hero.AddComponent<OutfitManager>();
+            hero.AddComponent<CharacterAnimator>().IsHero = true;
 
             Color skin = new Color(0.62f, 0.42f, 0.28f);
             Color black = new Color(0.055f, 0.055f, 0.065f);
@@ -83,12 +84,31 @@ namespace CumillaCity.City
             Part(PrimitiveType.Sphere, "Hair", new Vector3(0, 1.98f, 0.035f), new Vector3(0.49f, 0.34f, 0.50f), new Color(0.04f, 0.035f, 0.035f), hero.transform);
             foreach (float side in new[] { -1f, 1f })
             {
-                Part(PrimitiveType.Capsule, "Arm", new Vector3(side * 0.40f, 1.12f, 0), new Vector3(0.22f, 0.42f, 0.22f), black, hero.transform);
-                Part(PrimitiveType.Sphere, "Hand", new Vector3(side * 0.42f, 0.68f, -0.02f), new Vector3(0.17f, 0.24f, 0.12f), skin, hero.transform);
-                Part(PrimitiveType.Capsule, "CargoLeg", new Vector3(side * 0.18f, 0.48f, 0), new Vector3(0.27f, 0.42f, 0.29f), black, hero.transform);
-                Part(PrimitiveType.Cube, "CargoPocket", new Vector3(side * 0.34f, 0.55f, -0.05f), new Vector3(0.10f, 0.22f, 0.24f), new Color(0.09f, 0.09f, 0.10f), hero.transform);
-                Part(PrimitiveType.Cube, "Sneaker", new Vector3(side * 0.18f, 0.08f, -0.08f), new Vector3(0.25f, 0.14f, 0.46f), Color.white, hero.transform);
-                Part(PrimitiveType.Sphere, "SneakerToe", new Vector3(side * 0.18f, 0.08f, -0.30f), new Vector3(0.24f, 0.13f, 0.20f), Color.white, hero.transform);
+                string lr = side < 0 ? "L" : "R";
+                var armPivot = new GameObject("ArmPivot" + lr).transform;
+                armPivot.SetParent(hero.transform, false);
+                armPivot.localPosition = new Vector3(side * 0.40f, 1.44f, 0);
+                var arm = Part(PrimitiveType.Capsule, "Arm", new Vector3(side * 0.03f, -0.32f, 0), new Vector3(0.21f, 0.40f, 0.21f), black, armPivot);
+                arm.transform.localRotation = Quaternion.Euler(0, 0, side * 6f);
+                Part(PrimitiveType.Cylinder, "SleeveCuff", new Vector3(side * 0.055f, -0.66f, 0), new Vector3(0.20f, 0.07f, 0.20f), new Color(0.10f,0.10f,0.11f), armPivot);
+                Part(PrimitiveType.Sphere, "Hand", new Vector3(side * 0.06f, -0.80f, -0.02f), new Vector3(0.15f, 0.23f, 0.11f), skin, armPivot);
+                // Sleeve fold creases.
+                for (int f = 0; f < 3; f++)
+                    Part(PrimitiveType.Cube, "SleeveFold", new Vector3(side * 0.03f, -0.25f - f * 0.18f, -0.105f),
+                        new Vector3(0.16f, 0.018f, 0.02f), new Color(0.13f,0.13f,0.14f), armPivot);
+                var legPivot = new GameObject("LegPivot" + lr).transform;
+                legPivot.SetParent(hero.transform, false);
+                legPivot.localPosition = new Vector3(side * 0.18f, 0.88f, 0);
+                Part(PrimitiveType.Capsule, "CargoLeg", new Vector3(0, -0.40f, 0), new Vector3(0.26f, 0.40f, 0.28f), black, legPivot);
+                Part(PrimitiveType.Cube, "CargoPocket", new Vector3(side * 0.16f, -0.33f, -0.05f), new Vector3(0.10f, 0.22f, 0.24f), new Color(0.09f, 0.09f, 0.10f), legPivot);
+                Part(PrimitiveType.Cube, "PantSeam", new Vector3(0, -0.42f, -0.145f), new Vector3(0.02f, 0.62f, 0.015f), new Color(0.14f,0.14f,0.15f), legPivot);
+                Part(PrimitiveType.Cylinder, "PantCuff", new Vector3(0, -0.74f, 0), new Vector3(0.25f, 0.06f, 0.27f), new Color(0.10f,0.10f,0.11f), legPivot);
+                Part(PrimitiveType.Cube, "Sneaker", new Vector3(0, -0.80f, -0.08f), new Vector3(0.25f, 0.14f, 0.46f), Color.white, legPivot);
+                Part(PrimitiveType.Sphere, "SneakerToe", new Vector3(0, -0.80f, -0.30f), new Vector3(0.24f, 0.13f, 0.20f), Color.white, legPivot);
+                Part(PrimitiveType.Cube, "SneakerSole", new Vector3(0, -0.875f, -0.10f), new Vector3(0.27f, 0.045f, 0.52f), new Color(0.08f,0.08f,0.09f), legPivot);
+                for (int lace = 0; lace < 3; lace++)
+                    Part(PrimitiveType.Cube, "SneakerLace", new Vector3(0, -0.725f, -0.16f - lace * 0.07f),
+                        new Vector3(0.17f, 0.02f, 0.035f), new Color(0.75f,0.76f,0.78f), legPivot);
             }
             // Shoulders, neck, eyes and hoodie details so the hero reads
             // less like stacked capsules. Hero front is local -Z (sneaker
@@ -102,12 +122,48 @@ namespace CumillaCity.City
                 new Vector3(0.035f, 0.62f, 0.03f), new Color(0.22f, 0.22f, 0.24f), hero.transform);
             Part(PrimitiveType.Cube, "HoodiePocket", new Vector3(0, 0.92f, -0.20f),
                 new Vector3(0.40f, 0.20f, 0.06f), new Color(0.085f, 0.085f, 0.095f), hero.transform);
+            // Face: nose, brows, mouth, ears, hair fringe.
+            Part(PrimitiveType.Sphere, "Nose", new Vector3(0, 1.79f, -0.235f), new Vector3(0.07f, 0.11f, 0.07f), skin * 0.92f, hero.transform);
+            Part(PrimitiveType.Cube, "Mouth", new Vector3(0, 1.685f, -0.215f), new Vector3(0.11f, 0.018f, 0.02f), new Color(0.30f,0.16f,0.13f), hero.transform);
+            foreach (float side in new[] { -1f, 1f })
+            {
+                var brow = Part(PrimitiveType.Cube, "Eyebrow", new Vector3(side * 0.095f, 1.925f, -0.215f),
+                    new Vector3(0.11f, 0.022f, 0.02f), new Color(0.03f,0.025f,0.025f), hero.transform);
+                brow.transform.localRotation = Quaternion.Euler(0, side * -18f, side * 6f);
+                Part(PrimitiveType.Sphere, "Ear", new Vector3(side * 0.23f, 1.82f, 0), new Vector3(0.06f, 0.11f, 0.09f), skin * 0.95f, hero.transform);
+                Part(PrimitiveType.Sphere, "EyeWhite", new Vector3(side * 0.09f, 1.86f, -0.218f),
+                    new Vector3(0.075f, 0.06f, 0.025f), new Color(0.92f,0.90f,0.88f), hero.transform);
+                // Hoodie drawstrings with aglets, pocket stitching, torso folds.
+                var cord = Part(PrimitiveType.Cylinder, "Drawstring", new Vector3(side * 0.10f, 1.44f, -0.225f),
+                    new Vector3(0.02f, 0.10f, 0.02f), new Color(0.85f,0.85f,0.86f), hero.transform);
+                cord.transform.localRotation = Quaternion.Euler(4f, 0, side * 7f);
+                Part(PrimitiveType.Sphere, "Aglets", new Vector3(side * 0.115f, 1.33f, -0.235f), Vector3.one * 0.035f, new Color(0.6f,0.62f,0.65f), hero.transform);
+                var fold = Part(PrimitiveType.Cube, "HoodieFold", new Vector3(side * 0.19f, 1.08f, -0.195f),
+                    new Vector3(0.025f, 0.42f, 0.02f), new Color(0.13f,0.13f,0.14f), hero.transform);
+                fold.transform.localRotation = Quaternion.Euler(0, side * 25f, side * 10f);
+                var stitch = Part(PrimitiveType.Cube, "PocketStitch", new Vector3(side * 0.17f, 0.96f, -0.235f),
+                    new Vector3(0.02f, 0.17f, 0.015f), new Color(0.35f,0.36f,0.38f), hero.transform);
+                stitch.transform.localRotation = Quaternion.Euler(0, 0, side * -28f);
+            }
+            for (int spike = -2; spike <= 2; spike++)
+            {
+                var fringe = Part(PrimitiveType.Sphere, "HairFringe",
+                    new Vector3(spike * 0.085f, 2.06f - Mathf.Abs(spike) * 0.018f, -0.13f),
+                    new Vector3(0.13f, 0.16f, 0.16f), new Color(0.045f,0.04f,0.04f), hero.transform);
+                fringe.transform.localRotation = Quaternion.Euler(18f, 0, spike * -8f);
+            }
+            // Zipper teeth + pull, hood rim.
+            for (int tooth = 0; tooth < 9; tooth++)
+                Part(PrimitiveType.Cube, "ZipTooth", new Vector3(0, 0.94f + tooth * 0.065f, -0.235f),
+                    new Vector3(0.045f, 0.022f, 0.015f), new Color(0.45f,0.47f,0.50f), hero.transform);
+            Part(PrimitiveType.Cube, "ZipPull", new Vector3(0, 1.47f, -0.245f), new Vector3(0.04f, 0.09f, 0.02f), new Color(0.55f,0.57f,0.60f), hero.transform);
+            var hoodRim = Part(PrimitiveType.Sphere, "HoodRim", new Vector3(0, 1.58f, 0.05f), new Vector3(0.5f,0.3f,0.4f), new Color(0.09f,0.09f,0.10f), hero.transform);
 
             var logo = new GameObject("XENO_Logo");
             logo.transform.SetParent(hero.transform, false);
             // Chest (front, -Z) and no Y rotation: it was on his back at
             // +Z rotated 180, which showed "XENO" mirrored through him.
-            logo.transform.localPosition = new Vector3(0, 1.30f, -0.215f);
+            logo.transform.localPosition = new Vector3(0, 1.24f, -0.225f);
             logo.transform.localRotation = Quaternion.identity;
             var logoText = logo.AddComponent<TextMesh>();
             logoText.text = "X\nXENO";
@@ -136,29 +192,119 @@ namespace CumillaCity.City
             Color[] panjabi =
             {
                 new Color(0.92f, 0.88f, 0.78f), new Color(0.72f, 0.82f, 0.92f),
-                new Color(0.88f, 0.80f, 0.68f), new Color(0.62f, 0.72f, 0.66f)
+                new Color(0.88f, 0.80f, 0.68f), new Color(0.62f, 0.72f, 0.66f),
+                new Color(0.85f, 0.72f, 0.62f), new Color(0.58f, 0.66f, 0.80f)
             };
-            for (int i = 0; i < 10; i++)
+            Color[] skins =
+            {
+                new Color(0.62f,0.42f,0.28f), new Color(0.55f,0.36f,0.24f),
+                new Color(0.70f,0.48f,0.32f), new Color(0.48f,0.31f,0.21f)
+            };
+            Color[] lungiColors =
+            {
+                new Color(0.25f,0.45f,0.55f), new Color(0.55f,0.30f,0.22f),
+                new Color(0.30f,0.50f,0.35f), new Color(0.45f,0.38f,0.60f)
+            };
+            for (int i = 0; i < 12; i++)
             {
                 var npc = new GameObject("Pedestrian_" + i).transform;
-                npc.position = new Vector3(-11f + (i % 3) * 1.4f, 0.25f, 8f + i * 5.5f);
+                float laneX = i < 10 ? -11f + (i % 3) * 1.4f : 10.6f - (i % 2) * 1.5f;
+                npc.position = new Vector3(laneX, 0.25f, 8f + i * 5.0f);
+                float scale = 0.94f + (i % 4) * 0.035f;
+                npc.localScale = Vector3.one * scale;
                 Color cloth = panjabi[i % panjabi.Length];
-                Part(PrimitiveType.Capsule, "Panjabi", new Vector3(0, 0.95f, 0), new Vector3(0.55f, 0.62f, 0.38f), cloth, npc);
-                Part(PrimitiveType.Sphere, "Head", new Vector3(0, 1.78f, 0), new Vector3(0.44f, 0.52f, 0.46f), new Color(0.62f, 0.42f, 0.28f), npc);
-                Part(PrimitiveType.Sphere, "Hair", new Vector3(0, 1.94f, 0.03f), new Vector3(0.47f, 0.30f, 0.48f), new Color(0.04f, 0.035f, 0.035f), npc);
-                Part(PrimitiveType.Sphere, "Shoulders", new Vector3(0, 1.42f, 0), new Vector3(0.68f, 0.32f, 0.40f), cloth, npc);
-                if (i % 3 == 0) // tupi cap on some pedestrians
-                    Part(PrimitiveType.Cylinder, "Tupi", new Vector3(0, 2.02f, 0), new Vector3(0.42f, 0.14f, 0.42f),
-                        new Color(0.94f, 0.93f, 0.90f), npc);
+                Color skin = skins[i % skins.Length];
+                bool lungi = i % 3 == 1;
+                // Panjabi body: torso + flared skirt hem to the knees.
+                Part(PrimitiveType.Capsule, "Panjabi", new Vector3(0, 1.08f, 0), new Vector3(0.53f, 0.52f, 0.37f), cloth, npc);
+                Part(PrimitiveType.Cylinder, "PanjabiSkirt", new Vector3(0, 0.72f, 0), new Vector3(0.56f, 0.30f, 0.42f), cloth * 0.97f, npc);
+                Part(PrimitiveType.Sphere, "Shoulders", new Vector3(0, 1.42f, 0), new Vector3(0.66f, 0.31f, 0.39f), cloth, npc);
+                Part(PrimitiveType.Cylinder, "Neck", new Vector3(0, 1.58f, 0), new Vector3(0.17f, 0.14f, 0.17f), skin, npc);
+                // Collar band + button placket + chest pocket (front = -Z).
+                Part(PrimitiveType.Cylinder, "PanjabiCollar", new Vector3(0, 1.52f, 0), new Vector3(0.30f, 0.07f, 0.28f), cloth * 0.88f, npc);
+                Part(PrimitiveType.Cube, "Placket", new Vector3(0, 1.28f, -0.195f), new Vector3(0.07f, 0.42f, 0.02f), cloth * 0.90f, npc);
+                for (int b = 0; b < 4; b++)
+                    Part(PrimitiveType.Sphere, "PanjabiButton", new Vector3(0, 1.44f - b * 0.11f, -0.21f),
+                        Vector3.one * 0.032f, new Color(0.25f,0.22f,0.20f), npc);
+                Part(PrimitiveType.Cube, "ChestPocket", new Vector3(-0.15f, 1.30f, -0.185f), new Vector3(0.13f, 0.15f, 0.02f), cloth * 0.92f, npc);
+                // Head, face, hair/beard variety.
+                Part(PrimitiveType.Sphere, "Head", new Vector3(0, 1.78f, 0), new Vector3(0.42f, 0.52f, 0.45f), skin, npc);
+                Part(PrimitiveType.Sphere, "Nose", new Vector3(0, 1.76f, -0.225f), new Vector3(0.065f, 0.10f, 0.065f), skin * 0.92f, npc);
                 foreach (float side in new[] { -1f, 1f })
                 {
-                    Part(PrimitiveType.Capsule, "Arm", new Vector3(side * 0.36f, 1.05f, 0), new Vector3(0.20f, 0.40f, 0.20f), cloth, npc);
-                    Part(PrimitiveType.Sphere, "Hand", new Vector3(side * 0.38f, 0.66f, -0.02f),
-                        new Vector3(0.15f, 0.21f, 0.11f), new Color(0.62f, 0.42f, 0.28f), npc);
-                    Part(PrimitiveType.Capsule, "Leg", new Vector3(side * 0.16f, 0.34f, 0), new Vector3(0.22f, 0.34f, 0.24f), Color.white, npc);
-                    Part(PrimitiveType.Cube, "Sandal", new Vector3(side * 0.16f, 0.05f, -0.07f),
-                        new Vector3(0.20f, 0.07f, 0.38f), new Color(0.25f, 0.18f, 0.12f), npc);
+                    Part(PrimitiveType.Sphere, "Eye", new Vector3(side * 0.085f, 1.83f, -0.21f),
+                        new Vector3(0.04f, 0.05f, 0.025f), new Color(0.03f,0.02f,0.02f), npc);
+                    Part(PrimitiveType.Sphere, "Ear", new Vector3(side * 0.215f, 1.79f, 0),
+                        new Vector3(0.055f, 0.10f, 0.085f), skin * 0.95f, npc);
                 }
+                if (i % 4 == 2) // beard
+                    Part(PrimitiveType.Sphere, "Beard", new Vector3(0, 1.62f, -0.10f),
+                        new Vector3(0.36f, 0.30f, 0.30f), new Color(0.10f,0.09f,0.09f), npc);
+                if (i % 3 == 0) // tupi cap
+                {
+                    Part(PrimitiveType.Cylinder, "Tupi", new Vector3(0, 2.02f, 0), new Vector3(0.42f, 0.15f, 0.42f),
+                        new Color(0.94f, 0.93f, 0.90f), npc);
+                    Part(PrimitiveType.Cylinder, "TupiBand", new Vector3(0, 1.96f, 0), new Vector3(0.44f, 0.05f, 0.44f),
+                        new Color(0.80f, 0.78f, 0.72f), npc);
+                }
+                else if (i % 5 != 4) // hair (some balding)
+                {
+                    Part(PrimitiveType.Sphere, "Hair", new Vector3(0, 1.95f, 0.035f), new Vector3(0.45f, 0.29f, 0.47f),
+                        i % 6 == 5 ? new Color(0.35f,0.34f,0.33f) : new Color(0.04f, 0.035f, 0.035f), npc);
+                }
+                if (i % 4 == 1) // glasses
+                    foreach (float side in new[] { -1f, 1f })
+                        Part(PrimitiveType.Cube, "Glasses", new Vector3(side * 0.09f, 1.83f, -0.225f),
+                            new Vector3(0.11f, 0.09f, 0.015f), new Color(0.08f,0.08f,0.09f), npc);
+                foreach (float side in new[] { -1f, 1f })
+                {
+                    string lr = side < 0 ? "L" : "R";
+                    var armPivot = new GameObject("ArmPivot" + lr).transform;
+                    armPivot.SetParent(npc, false);
+                    armPivot.localPosition = new Vector3(side * 0.35f, 1.40f, 0);
+                    Part(PrimitiveType.Capsule, "Arm", new Vector3(side * 0.03f, -0.30f, 0), new Vector3(0.19f, 0.38f, 0.19f), cloth, armPivot);
+                    Part(PrimitiveType.Cylinder, "Cuff", new Vector3(side * 0.05f, -0.60f, 0), new Vector3(0.18f, 0.06f, 0.18f), cloth * 0.9f, armPivot);
+                    Part(PrimitiveType.Sphere, "Hand", new Vector3(side * 0.055f, -0.73f, -0.02f),
+                        new Vector3(0.14f, 0.21f, 0.10f), skin, armPivot);
+                    if (side > 0 && i % 3 == 2) // shopping bag in right hand
+                    {
+                        Part(PrimitiveType.Cube, "Bag", new Vector3(0.10f, -0.95f, 0), new Vector3(0.30f, 0.38f, 0.14f),
+                            new Color(0.85f,0.55f,0.20f), armPivot);
+                        Part(PrimitiveType.Cube, "BagHandle", new Vector3(0.07f, -0.74f, 0), new Vector3(0.03f, 0.14f, 0.03f),
+                            new Color(0.4f,0.3f,0.2f), armPivot);
+                    }
+                    var legPivot = new GameObject("LegPivot" + lr).transform;
+                    legPivot.SetParent(npc, false);
+                    legPivot.localPosition = new Vector3(side * 0.15f, 0.62f, 0);
+                    if (lungi)
+                    {
+                        // Striped lungi wrap over both legs reads as one cloth;
+                        // per-leg cylinders with band rings approximate it.
+                        Part(PrimitiveType.Cylinder, "Lungi", new Vector3(0, -0.20f, 0), new Vector3(0.27f, 0.24f, 0.29f),
+                            lungiColors[i % lungiColors.Length], legPivot);
+                        for (int band = 0; band < 3; band++)
+                            Part(PrimitiveType.Cylinder, "LungiStripe", new Vector3(0, -0.08f - band * 0.13f, 0),
+                                new Vector3(0.285f, 0.025f, 0.305f), Color.white * 0.85f, legPivot);
+                        Part(PrimitiveType.Capsule, "Shin", new Vector3(0, -0.48f, 0), new Vector3(0.16f, 0.16f, 0.17f), skin, legPivot);
+                    }
+                    else
+                    {
+                        Part(PrimitiveType.Capsule, "Leg", new Vector3(0, -0.26f, 0), new Vector3(0.21f, 0.30f, 0.23f),
+                            i % 2 == 0 ? Color.white * 0.94f : new Color(0.30f,0.32f,0.36f), legPivot);
+                    }
+                    // Sandal sole + toe strap.
+                    Part(PrimitiveType.Cube, "Sandal", new Vector3(0, -0.585f, -0.06f),
+                        new Vector3(0.19f, 0.045f, 0.36f), new Color(0.25f, 0.18f, 0.12f), legPivot);
+                    var strap = Part(PrimitiveType.Cube, "SandalStrap", new Vector3(0, -0.545f, -0.14f),
+                        new Vector3(0.17f, 0.025f, 0.06f), new Color(0.35f,0.24f,0.15f), legPivot);
+                    strap.transform.localRotation = Quaternion.Euler(-18f, 0, 0);
+                    Part(PrimitiveType.Sphere, "Foot", new Vector3(0, -0.555f, -0.10f),
+                        new Vector3(0.16f, 0.07f, 0.28f), skin, legPivot);
+                }
+                var animator = npc.gameObject.AddComponent<CharacterAnimator>();
+                animator.WalkSpeed = 0.85f + (i % 4) * 0.16f;
+                animator.Direction = i % 2 == 0 ? 1f : -1f;
+                animator.Phase = i * 1.37f;
             }
         }
 
@@ -233,6 +379,14 @@ namespace CumillaCity.City
                 new Vector2(150, -150), new Vector2(410, -132), new Color(0.10f, 0.45f, 1f));
             Label(canvasGo.transform, "$ 2,500", 38, new Vector2(0, 1), new Vector2(0, 1),
                 new Vector2(28, -215), new Vector2(300, -160));
+            Panel(canvasGo.transform, "HealthBarBg", new Vector2(0, 1), new Vector2(0, 1),
+                new Vector2(150, -185), new Vector2(410, -162), new Color(0.05f,0.05f,0.06f,0.8f));
+            Panel(canvasGo.transform, "HealthBar", new Vector2(0, 1), new Vector2(0, 1),
+                new Vector2(152, -183), new Vector2(392, -164), new Color(0.20f,0.85f,0.35f,0.95f));
+            Panel(canvasGo.transform, "CompassPanel", new Vector2(0.5f, 1), new Vector2(0.5f, 1),
+                new Vector2(-330, -78), new Vector2(330, -22), dark);
+            Label(canvasGo.transform, "W   NW   N   NE   E", 34, new Vector2(0.5f, 1), new Vector2(0.5f, 1),
+                new Vector2(-320, -74), new Vector2(320, -26), TextAlignmentOptions.Center);
             Panel(canvasGo.transform, "MissionPanel", new Vector2(0, 1), new Vector2(0, 1),
                 new Vector2(24, -360), new Vector2(520, -230), dark);
             Label(canvasGo.transform, "Main Mission\nGo to Cumilla Circuit House\n( 1280 m )", 34,
@@ -267,8 +421,79 @@ namespace CumillaCity.City
                 .onClick.AddListener(actions.ToggleCrouch);
             RoundButton(canvasGo.transform, "PRONE", new Vector2(-220, 120), 160)
                 .onClick.AddListener(actions.ToggleProne);
+            var fire = RoundButton(canvasGo.transform, "FIRE", new Vector2(-300, 560), 170);
+            fire.GetComponent<Image>().color = new Color(0.75f, 0.12f, 0.10f, 0.85f);
+            fire.onClick.AddListener(actions.Punch);
             RoundButton(canvasGo.transform, "OUTFIT", new Vector2(-620, 300), 130)
                 .onClick.AddListener(hero.GetComponent<OutfitManager>().NextOutfit);
+        }
+    }
+    /// <summary>
+    /// Procedural walk/idle: limb swing from shoulder/hip pivots plus a
+    /// small body bob. Pedestrians stroll the footpath and turn at the
+    /// ends; the hero idles with a sway and swings when the controller
+    /// actually moves him. No Animator/clips needed.
+    /// </summary>
+    public class CharacterAnimator : MonoBehaviour
+    {
+        public bool IsHero;
+        public float WalkSpeed = 1f;
+        public float Direction = 1f;
+        public float Phase;
+        private Transform _armL, _armR, _legL, _legR;
+        private Transform[] _visual;
+        private Vector3[] _basePos;
+        private Vector3 _lastPos;
+        private float _cycle;
+
+        private void Start()
+        {
+            _armL = transform.Find("ArmPivotL"); _armR = transform.Find("ArmPivotR");
+            _legL = transform.Find("LegPivotL"); _legR = transform.Find("LegPivotR");
+            int n = transform.childCount;
+            _visual = new Transform[n]; _basePos = new Vector3[n];
+            for (int i = 0; i < n; i++)
+            {
+                _visual[i] = transform.GetChild(i);
+                _basePos[i] = _visual[i].localPosition;
+            }
+            _lastPos = transform.position;
+            _cycle = Phase;
+        }
+
+        private void Update()
+        {
+            float speed;
+            if (IsHero)
+            {
+                Vector3 delta = transform.position - _lastPos;
+                delta.y = 0f;
+                speed = Time.deltaTime > 0f ? delta.magnitude / Time.deltaTime : 0f;
+                _lastPos = transform.position;
+            }
+            else
+            {
+                speed = WalkSpeed;
+                transform.position += Vector3.forward * (Direction * WalkSpeed * Time.deltaTime);
+                if (transform.position.z > 64f) Direction = -1f;
+                if (transform.position.z < 1f) Direction = 1f;
+                // Front of the model is local -Z.
+                float targetYaw = Direction > 0f ? 180f : 0f;
+                transform.rotation = Quaternion.Slerp(transform.rotation,
+                    Quaternion.Euler(0, targetYaw, 0), Time.deltaTime * 3f);
+            }
+            float moving = Mathf.Clamp01(speed / 1.2f);
+            _cycle += Time.deltaTime * (2.2f + speed * 2.6f);
+            float swing = Mathf.Sin(_cycle) * 26f * moving;
+            float idleSway = IsHero ? Mathf.Sin(Time.time * 1.4f) * 2.2f : 0f;
+            if (_armL) _armL.localRotation = Quaternion.Euler(swing + idleSway, 0, 4f);
+            if (_armR) _armR.localRotation = Quaternion.Euler(-swing - idleSway, 0, -4f);
+            if (_legL) _legL.localRotation = Quaternion.Euler(-swing * 0.85f, 0, 0);
+            if (_legR) _legR.localRotation = Quaternion.Euler(swing * 0.85f, 0, 0);
+            float bob = Mathf.Abs(Mathf.Sin(_cycle)) * 0.035f * moving
+                + (IsHero ? Mathf.Sin(Time.time * 1.4f) * 0.008f : 0f);
+            for (int i = 0; i < _visual.Length; i++)
+                if (_visual[i]) _visual[i].localPosition = _basePos[i] + Vector3.up * bob;
         }
     }
 }
