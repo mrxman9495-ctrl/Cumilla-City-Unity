@@ -16,7 +16,7 @@ namespace CumillaCity.City
     {
         private static Material Mat(Color color)
         {
-            var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            var shader = ShaderUtil.Lit;
             var m = new Material(shader) { color = color };
             if (m.HasProperty("_Glossiness")) m.SetFloat("_Glossiness", 0.08f);
             if (m.HasProperty("_Smoothness")) m.SetFloat("_Smoothness", 0.08f);
@@ -36,8 +36,30 @@ namespace CumillaCity.City
             return go;
         }
 
+        public static string BootStatus = "CUMILLA CITY loading...";
+        private void OnGUI()
+        {
+            if (BootStatus == null) return;
+            var style = new GUIStyle(GUI.skin.label) { fontSize = 28, alignment = TextAnchor.MiddleCenter };
+            style.normal.textColor = Color.white;
+            GUI.Label(new Rect(0, Screen.height * 0.42f, Screen.width, 80), BootStatus, style);
+        }
         private void Awake()
         {
+            try { Boot(); }
+            catch (System.Exception e) { BootStatus = "Error: " + e.Message; Debug.LogException(e); }
+        }
+        private void Boot()
+        {
+            // Camera first with sky-blue clear so first frame is never black.
+            var camGo = new GameObject("Main Camera"); camGo.tag = "MainCamera";
+            var cam = camGo.AddComponent<Camera>();
+            cam.clearFlags = CameraClearFlags.SolidColor;
+            cam.backgroundColor = new Color(0.55f, 0.76f, 0.96f);
+            cam.allowHDR = false; cam.farClipPlane = 260f;
+            camGo.AddComponent<AudioListener>();
+            cam.transform.position = new Vector3(-6.7f, 3.45f, -7.5f);
+
             Screen.orientation = ScreenOrientation.LandscapeLeft;
             Screen.autorotateToPortrait = false;
             Screen.autorotateToPortraitUpsideDown = false;
@@ -55,6 +77,7 @@ namespace CumillaCity.City
             world.AddComponent<CumillaWorldBuilder>();
             world.AddComponent<RealismPass>();
             world.AddComponent<RealismPass3>();
+            world.AddComponent<RealismPass4>();
 
             GameObject hero = BuildHero();
             BuildPedestrians();
@@ -62,6 +85,7 @@ namespace CumillaCity.City
             systems.AddComponent<GameSystems>().Init(hero);
             var hud = new GameObject("MobileHud");
             hud.AddComponent<CumillaCity.UI.MobileHud>().Init(hero);
+            BootStatus = null;
         }
 
         private GameObject BuildHero()

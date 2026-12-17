@@ -19,7 +19,7 @@ namespace CumillaCity.City
 
         private static Material Mat(Color color, float smoothness = 0.25f, float emission = 0f)
         {
-            var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            var shader = ShaderUtil.Lit;
             var material = new Material(shader) { color = color };
             if (emission > 0f && material.HasProperty("_EmissionColor"))
             {
@@ -909,7 +909,7 @@ namespace CumillaCity.City
             {
                 Camera.main.clearFlags = CameraClearFlags.Skybox;
                 Camera.main.farClipPlane = 260f;
-                Camera.main.allowHDR = true;
+                Camera.main.allowHDR = false;
                 Camera.main.backgroundColor = new Color(0.55f, 0.76f, 0.96f);
             }
         }

@@ -208,7 +208,7 @@ namespace CumillaCity.City
             go.name = "MissionWaypoint";
             Destroy(go.GetComponent<Collider>());
             go.transform.localScale = new Vector3(3.2f, 7f, 3.2f);
-            var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            var shader = ShaderUtil.Lit;
             var mat = new Material(shader) { color = new Color(1f, 0.72f, 0.12f, 0.30f) };
             mat.SetFloat("_Surface", 1f);
             mat.SetFloat("_SrcBlend", (float)UnityEngine.Rendering.BlendMode.SrcAlpha);
@@ -372,7 +372,7 @@ namespace CumillaCity.City
         {
             var root = new GameObject("PoliceCar").transform;
             root.position = new Vector3(2f, 0f, (_hero ? _hero.transform.position.z : 0f) - 42f);
-            var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            var shader = ShaderUtil.Lit;
             System.Action<string, Vector3, Vector3, Color> box = (name, pos, scale, color) =>
             {
                 var go = GameObject.CreatePrimitive(PrimitiveType.Cube);
@@ -475,7 +475,7 @@ namespace CumillaCity.City
             velocity.y = new ParticleSystem.MinMaxCurve(-17f);
             velocity.x = new ParticleSystem.MinMaxCurve(2.2f);
             var renderer = go.GetComponent<ParticleSystemRenderer>();
-            renderer.material = new Material(Shader.Find("Sprites/Default") ?? Shader.Find("Standard"));
+            renderer.material = ShaderUtil.Mat(Color.white);
             _rain.Play();
         }
 

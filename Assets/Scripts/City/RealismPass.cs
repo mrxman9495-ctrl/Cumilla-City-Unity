@@ -195,7 +195,7 @@ namespace CumillaCity.City
 
         private static Material Mat(Color color, float smoothness = 0.3f, float emission = 0f)
         {
-            var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            var shader = ShaderUtil.Lit;
             var material = new Material(shader) { color = color };
             if (emission > 0f && material.HasProperty("_EmissionColor"))
             {

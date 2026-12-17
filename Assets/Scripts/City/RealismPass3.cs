@@ -26,7 +26,7 @@ namespace CumillaCity.City
             string key = color.ToString() + smoothness + emission + metallic;
             Material material;
             if (Cache.TryGetValue(key, out material)) return material;
-            var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            var shader = ShaderUtil.Lit;
             material = new Material(shader) { color = color };
             if (material.HasProperty("_Smoothness")) material.SetFloat("_Smoothness", smoothness);
             if (material.HasProperty("_Glossiness")) material.SetFloat("_Glossiness", smoothness);

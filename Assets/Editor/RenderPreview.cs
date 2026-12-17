@@ -112,6 +112,10 @@ public static class RenderPreview
         if (realism3 != null && GameObject.Find("Realism3Details") == null)
             CallPrivate(realism3, "BuildNow");
 
+        var realism4 = UnityEngine.Object.FindObjectOfType<RealismPass4>();
+        if (realism4 != null && GameObject.Find("Realism4Details") == null)
+            CallPrivate(realism4, "BuildNow");
+
         Debug.Log("PREVIEW objects=" + UnityEngine.Object.FindObjectsOfType<GameObject>().Length
             + " hero=" + (GameObject.Find("Yasin_XENO_Hero") != null)
             + " road=" + (GameObject.Find("MainRoad") != null)
@@ -141,6 +145,10 @@ public static class RenderPreview
         // 4: from footpath, hero 3/4 front with street behind
         Shoot(cam, dir + "/shot4-footpath.png",
             new Vector3(-13.5f, 2.6f, -7f), new Vector3(-3f, 2.0f, 30f), 55f);
+
+        // Final realism-4 progress shot (own build).
+        Shoot(cam, "/home/hatch/workspace/proactivity/cumilla-real4.png",
+            new Vector3(-4.5f, 3.0f, -10.5f), new Vector3(-6.5f, 1.9f, 25f), 55f);
 
         // 5: same framing with the HUD composited (camera-space canvas).
         foreach (var canvas in UnityEngine.Object.FindObjectsOfType<Canvas>())

@@ -18,26 +18,51 @@ public static class BuildCumilla
         Debug.Log("CUMILLA_SCENE_OK");
     }
 
+    public static void FixShaders()
+    {
+        string[] names = { "Standard", "Unlit/Color", "Unlit/Texture",
+            "Sprites/Default", "UI/Default", "Skybox/Procedural",
+            "Particles/Standard Unlit", "Legacy Shaders/Diffuse" };
+        var assets = AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/GraphicsSettings.asset");
+        foreach (var a in assets)
+        {
+            var so = new SerializedObject(a);
+            var prop = so.FindProperty("m_AlwaysIncludedShaders");
+            if (prop == null) continue;
+            var shaders = new System.Collections.Generic.List<Shader>();
+            foreach (var n in names) { var s = Shader.Find(n); if (s != null && !shaders.Contains(s)) shaders.Add(s); Debug.Log("SHADER_CHECK " + n + " = " + (s != null)); }
+            prop.arraySize = shaders.Count;
+            for (int i = 0; i < shaders.Count; i++)
+                prop.GetArrayElementAtIndex(i).objectReferenceValue = shaders[i];
+            so.ApplyModifiedProperties();
+            Debug.Log("ALWAYS_INCLUDED_SHADERS " + shaders.Count);
+        }
+        AssetDatabase.SaveAssets();
+    }
+
     public static void BuildAndroid()
     {
+        FixShaders();
+        // stripEngineCode left default
         CreateScene();
         PlayerSettings.companyName = "XENO Technology";
-        PlayerSettings.bundleVersion = "0.5.0";
-        PlayerSettings.Android.bundleVersionCode = 5;
+        PlayerSettings.bundleVersion = "0.8.0";
+        PlayerSettings.Android.bundleVersionCode = 8;
         PlayerSettings.productName = "CUMILLA CITY";
         PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
         PlayerSettings.allowedAutorotateToPortrait = false;
         PlayerSettings.allowedAutorotateToPortraitUpsideDown = false;
         PlayerSettings.allowedAutorotateToLandscapeLeft = true;
         PlayerSettings.allowedAutorotateToLandscapeRight = true;
-        PlayerSettings.SplashScreen.show = false;
+        PlayerSettings.SplashScreen.show = true;
         PlayerSettings.SplashScreen.backgroundColor = new Color(0.04f, 0.07f, 0.12f);
         PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.xeno.cumillacity");
         PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
-        PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevel36;
-        PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { UnityEngine.Rendering.GraphicsDeviceType.Vulkan, UnityEngine.Rendering.GraphicsDeviceType.OpenGLES3 });
+        PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevel35;
+        PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { UnityEngine.Rendering.GraphicsDeviceType.OpenGLES3 });
         PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
         PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
+        PlayerSettings.Android.preferredInstallLocation = AndroidPreferredInstallLocation.Auto;
         EditorUserBuildSettings.buildAppBundle = false;
         EditorUserBuildSettings.exportAsGoogleAndroidProject = true;
         Directory.CreateDirectory("Builds");
