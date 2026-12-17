@@ -26,6 +26,10 @@ namespace CumillaCity.Player
         public Vector2 LookInput { get; set; }
         public bool RunHeld { get; set; }
         public bool JumpQueued { get; set; }
+        public bool InVehicle { get; set; }
+        public float StanceSpeedFactor { get; set; } = 1f;
+        public Transform CameraTargetOverride { get; set; }
+        public float CameraYaw => _cameraYaw;
 
         private void Awake()
         {
@@ -66,13 +70,27 @@ namespace CumillaCity.Player
             LookInput = Vector2.zero;
 
             if (CameraPivot == null) return;
-            Vector3 target = transform.position + Vector3.up * 1.75f;
+            Vector3 target = CameraTargetOverride != null
+                ? CameraTargetOverride.position + Vector3.up * 1.9f
+                : transform.position + Vector3.up * 1.75f;
             Vector3 offset = new Vector3(
                 Mathf.Sin(_cameraYaw) * Mathf.Cos(_cameraPitch),
                 Mathf.Sin(_cameraPitch),
                 Mathf.Cos(_cameraYaw) * Mathf.Cos(_cameraPitch)) * CameraDistance;
             Vector3 desired = target + offset;
             desired.y = Mathf.Max(desired.y, 1.15f);
+            // Camera collision: pull in when a building/wall is between
+            // the target and the desired camera position.
+            Vector3 toDesired = desired - target;
+            float dist = toDesired.magnitude;
+            if (dist > 0.01f && Physics.SphereCast(target, 0.32f, toDesired / dist,
+                    out RaycastHit hit, dist, ~0, QueryTriggerInteraction.Ignore)
+                && hit.transform.root != transform.root
+                && (CameraTargetOverride == null || hit.transform.root != CameraTargetOverride.root))
+            {
+                desired = target + toDesired.normalized * Mathf.Max(1.2f, hit.distance - 0.15f);
+                desired.y = Mathf.Max(desired.y, 0.7f);
+            }
             CameraPivot.position = Vector3.Lerp(
                 CameraPivot.position, desired, 1f - Mathf.Exp(-Time.deltaTime * 11f));
             CameraPivot.LookAt(target + Vector3.up * 0.25f);
@@ -80,13 +98,14 @@ namespace CumillaCity.Player
 
         private void MoveCharacter()
         {
+            if (InVehicle) { JumpQueued = false; return; }
             Vector3 forward = new Vector3(-Mathf.Sin(_cameraYaw), 0f, -Mathf.Cos(_cameraYaw));
             Vector3 right = new Vector3(Mathf.Cos(_cameraYaw), 0f, -Mathf.Sin(_cameraYaw));
             Vector3 wish = forward * MoveInput.y + right * MoveInput.x;
             if (wish.sqrMagnitude > 1f) wish.Normalize();
 
             bool running = RunHeld || MoveInput.magnitude > 0.92f;
-            float speed = running ? RunSpeed : WalkSpeed;
+            float speed = (running ? RunSpeed : WalkSpeed) * StanceSpeedFactor;
             Vector3 horizontal = wish * speed;
 
             if (_controller.isGrounded)

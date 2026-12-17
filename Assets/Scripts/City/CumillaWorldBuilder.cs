@@ -12,6 +12,10 @@ namespace CumillaCity.City
     {
         private readonly List<Transform> _traffic = new List<Transform>();
         private readonly List<float> _trafficSpeed = new List<float>();
+        public static CumillaWorldBuilder Instance { get; private set; }
+        /// <summary>Vehicles the player is driving; traffic AI skips them.</summary>
+        public static readonly HashSet<Transform> PlayerDriven = new HashSet<Transform>();
+        public IReadOnlyList<Transform> Traffic => _traffic;
 
         private static Material Mat(Color color, float smoothness = 0.25f, float emission = 0f)
         {
@@ -77,6 +81,7 @@ namespace CumillaCity.City
 
         private void Start()
         {
+            Instance = this;
             BuildRoad();
             BuildGate();
             BuildShops();
@@ -911,9 +916,30 @@ namespace CumillaCity.City
 
         private void Update()
         {
+            var hero = GameObject.Find("Yasin_XENO_Hero");
             for (int i = 0; i < _traffic.Count; i++)
             {
-                _traffic[i].position += Vector3.forward * (_trafficSpeed[i] * Time.deltaTime);
+                if (PlayerDriven.Contains(_traffic[i])) continue;
+                float speed = _trafficSpeed[i];
+                // Traffic AI: brake when the hero or a slower vehicle is
+                // directly ahead in the same lane; honk-distance stop.
+                Vector3 pos = _traffic[i].position;
+                float dir = Mathf.Sign(speed);
+                if (hero != null)
+                {
+                    Vector3 toHero = hero.transform.position - pos;
+                    if (Mathf.Abs(toHero.x) < 1.6f && toHero.z * dir > 0f && toHero.z * dir < 9f)
+                        speed *= Mathf.Clamp01((toHero.z * dir - 3.2f) / 5.8f);
+                }
+                for (int j = 0; j < _traffic.Count; j++)
+                {
+                    if (j == i || PlayerDriven.Contains(_traffic[j])) continue;
+                    Vector3 toOther = _traffic[j].position - pos;
+                    if (Mathf.Abs(toOther.x) < 1.5f && toOther.z * dir > 0f && toOther.z * dir < 8f)
+                        speed = Mathf.Min(Mathf.Abs(speed), Mathf.Abs(_trafficSpeed[j])) * dir
+                            * Mathf.Clamp01((toOther.z * dir - 4.5f) / 3.5f);
+                }
+                _traffic[i].position += Vector3.forward * (speed * Time.deltaTime);
                 if (_traffic[i].position.z > 115f)
                     _traffic[i].position = new Vector3(_traffic[i].position.x, 0, -28f);
                 else if (_traffic[i].position.z < -28f)

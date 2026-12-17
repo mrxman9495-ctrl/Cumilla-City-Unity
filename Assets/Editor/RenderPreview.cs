@@ -57,6 +57,37 @@ public static class RenderPreview
         UnityEngine.Object.DestroyImmediate(rt);
     }
 
+    private static void ShootHud(Camera cam, string path, Vector3 pos, Vector3 look, float fov)
+    {
+        cam.transform.position = pos;
+        cam.transform.LookAt(look);
+        cam.fieldOfView = fov;
+        cam.aspect = 1280f / 720f;
+        cam.nearClipPlane = 0.1f;
+        cam.farClipPlane = 300f;
+        var rt = new RenderTexture(1280, 720, 24, RenderTextureFormat.ARGB32);
+        rt.antiAliasing = 4;
+        rt.Create();
+        cam.targetTexture = rt;
+        Canvas.ForceUpdateCanvases();
+        cam.Render();
+        Canvas.ForceUpdateCanvases();
+        cam.Render();
+        var prev = RenderTexture.active;
+        RenderTexture.active = rt;
+        var tex = new Texture2D(1280, 720, TextureFormat.RGB24, false);
+        tex.ReadPixels(new Rect(0, 0, 1280, 720), 0, 0);
+        tex.Apply();
+        RenderTexture.active = prev;
+        cam.targetTexture = null;
+        Directory.CreateDirectory(Path.GetDirectoryName(path));
+        File.WriteAllBytes(path, tex.EncodeToPNG());
+        Debug.Log("PREVIEW wrote " + path);
+        UnityEngine.Object.DestroyImmediate(tex);
+        rt.Release();
+        UnityEngine.Object.DestroyImmediate(rt);
+    }
+
     public static void ShootAll()
     {
         EditorSceneManager.OpenScene("Assets/Scenes/CumillaCity.unity", OpenSceneMode.Single);
@@ -76,6 +107,10 @@ public static class RenderPreview
         var realism = UnityEngine.Object.FindObjectOfType<RealismPass>();
         if (realism != null && GameObject.Find("RealismDetails") == null)
             CallPrivate(realism, "Start");
+
+        var realism3 = UnityEngine.Object.FindObjectOfType<RealismPass3>();
+        if (realism3 != null && GameObject.Find("Realism3Details") == null)
+            CallPrivate(realism3, "BuildNow");
 
         Debug.Log("PREVIEW objects=" + UnityEngine.Object.FindObjectsOfType<GameObject>().Length
             + " hero=" + (GameObject.Find("Yasin_XENO_Hero") != null)
@@ -106,6 +141,17 @@ public static class RenderPreview
         // 4: from footpath, hero 3/4 front with street behind
         Shoot(cam, dir + "/shot4-footpath.png",
             new Vector3(-13.5f, 2.6f, -7f), new Vector3(-3f, 2.0f, 30f), 55f);
+
+        // 5: same framing with the HUD composited (camera-space canvas).
+        foreach (var canvas in UnityEngine.Object.FindObjectsOfType<Canvas>())
+        {
+            canvas.gameObject.SetActive(true);
+            canvas.renderMode = RenderMode.ScreenSpaceCamera;
+            canvas.worldCamera = cam;
+            canvas.planeDistance = 2f;
+        }
+        ShootHud(cam, dir + "/shot5-hud.png",
+            new Vector3(-4.5f, 3.0f, -10.5f), new Vector3(-6.5f, 1.9f, 25f), 55f);
 
         Debug.Log("PREVIEW_DONE");
     }

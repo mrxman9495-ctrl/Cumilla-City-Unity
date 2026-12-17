@@ -54,10 +54,14 @@ namespace CumillaCity.City
             var world = new GameObject("CumillaWorld");
             world.AddComponent<CumillaWorldBuilder>();
             world.AddComponent<RealismPass>();
+            world.AddComponent<RealismPass3>();
 
             GameObject hero = BuildHero();
             BuildPedestrians();
-            BuildHud(hero);
+            var systems = new GameObject("GameSystems");
+            systems.AddComponent<GameSystems>().Init(hero);
+            var hud = new GameObject("MobileHud");
+            hud.AddComponent<CumillaCity.UI.MobileHud>().Init(hero);
         }
 
         private GameObject BuildHero()
@@ -308,6 +312,28 @@ namespace CumillaCity.City
             }
         }
 
+        private static Sprite _circleSprite;
+        private static Sprite CircleSprite()
+        {
+            if (_circleSprite != null) return _circleSprite;
+            const int size = 128;
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false);
+            for (int y = 0; y < size; y++)
+                for (int x = 0; x < size; x++)
+                {
+                    float dx = (x - size / 2f) / (size / 2f);
+                    float dy = (y - size / 2f) / (size / 2f);
+                    float d = Mathf.Sqrt(dx * dx + dy * dy);
+                    float a = Mathf.Clamp01((1f - d) * size * 0.5f);
+                    // Soft inner ring shading so buttons read as discs.
+                    float shade = d > 0.86f ? 1.25f : 1f;
+                    tex.SetPixel(x, y, new Color(shade, shade, shade, a));
+                }
+            tex.Apply();
+            _circleSprite = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f));
+            return _circleSprite;
+        }
+
         private static RectTransform Panel(Transform parent, string name, Vector2 anchorMin, Vector2 anchorMax,
             Vector2 offsetMin, Vector2 offsetMax, Color color)
         {
@@ -353,7 +379,11 @@ namespace CumillaCity.City
             rect.anchoredPosition = anchoredPosition;
             rect.sizeDelta = new Vector2(size, size);
             var image = go.AddComponent<Image>();
+            image.sprite = CircleSprite();
             image.color = new Color(0.02f, 0.03f, 0.05f, 0.72f);
+            var outline = go.AddComponent<Outline>();
+            outline.effectColor = new Color(1f, 1f, 1f, 0.55f);
+            outline.effectDistance = new Vector2(2.5f, -2.5f);
             var button = go.AddComponent<Button>();
             Label(go.transform, text, size * 0.34f, Vector2.zero, Vector2.one,
                 Vector2.zero, Vector2.zero, TextAlignmentOptions.Center);
@@ -400,6 +430,33 @@ namespace CumillaCity.City
                 new Vector2(-430, -390), new Vector2(-24, -110), new Color(0.16f, 0.30f, 0.18f, 0.92f));
             Label(canvasGo.transform, "▲", 54, new Vector2(1, 1), new Vector2(1, 1),
                 new Vector2(-260, -300), new Vector2(-190, -220), TextAlignmentOptions.Center);
+            // Minimap roads + river + player ring (pass 3 polish).
+            Panel(canvasGo.transform, "MinimapRoadV", new Vector2(1, 1), new Vector2(1, 1),
+                new Vector2(-245, -390), new Vector2(-215, -110), new Color(0.85f, 0.84f, 0.78f, 0.9f));
+            Panel(canvasGo.transform, "MinimapRoadH", new Vector2(1, 1), new Vector2(1, 1),
+                new Vector2(-430, -270), new Vector2(-24, -246), new Color(0.80f, 0.79f, 0.73f, 0.85f));
+            Panel(canvasGo.transform, "MinimapRiver", new Vector2(1, 1), new Vector2(1, 1),
+                new Vector2(-150, -390), new Vector2(-118, -110), new Color(0.30f, 0.55f, 0.80f, 0.85f));
+            Label(canvasGo.transform, "KANDIRPAR", 24, new Vector2(1, 1), new Vector2(1, 1),
+                new Vector2(-420, -150), new Vector2(-250, -118), TextAlignmentOptions.Left);
+            // Avatar disc with X emblem in the player panel.
+            var avatar = Panel(canvasGo.transform, "Avatar", new Vector2(0, 1), new Vector2(0, 1),
+                new Vector2(38, -138), new Vector2(136, -40), new Color(0.08f, 0.10f, 0.14f, 0.95f));
+            avatar.GetComponent<Image>().sprite = CircleSprite();
+            Label(canvasGo.transform, "X", 62, new Vector2(0, 1), new Vector2(0, 1),
+                new Vector2(38, -138), new Vector2(136, -40), TextAlignmentOptions.Center);
+            // Mission marker + weapon/ammo panel + alive counter.
+            var missionMark = Panel(canvasGo.transform, "MissionMark", new Vector2(0, 1), new Vector2(0, 1),
+                new Vector2(452, -320), new Vector2(504, -268), new Color(0.95f, 0.65f, 0.10f, 0.95f));
+            missionMark.GetComponent<Image>().sprite = CircleSprite();
+            Label(canvasGo.transform, "!", 40, new Vector2(0, 1), new Vector2(0, 1),
+                new Vector2(452, -320), new Vector2(504, -268), TextAlignmentOptions.Center);
+            Panel(canvasGo.transform, "WeaponPanel", new Vector2(1, 0), new Vector2(1, 0),
+                new Vector2(-560, 24), new Vector2(-24, 108), dark);
+            Label(canvasGo.transform, "RIFLE   30 / 90", 40, new Vector2(1, 0), new Vector2(1, 0),
+                new Vector2(-540, 34), new Vector2(-44, 100), TextAlignmentOptions.Center);
+            Label(canvasGo.transform, "ALIVE 20", 32, new Vector2(0.5f, 1), new Vector2(0.5f, 1),
+                new Vector2(-110, -132), new Vector2(110, -88), TextAlignmentOptions.Center);
 
             var touch = canvasGo.AddComponent<TouchControls>();
             touch.Player = hero.GetComponent<CumillaPlayerController>();
@@ -407,13 +464,15 @@ namespace CumillaCity.City
                 new Vector2(70, 60), new Vector2(390, 380), new Color(0.05f, 0.06f, 0.08f, 0.45f));
             var joystickKnob = Panel(joystickBase, "JoystickKnob", new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
                 new Vector2(-70, -70), new Vector2(70, 70), new Color(0.92f, 0.94f, 0.96f, 0.82f));
+            joystickBase.GetComponent<Image>().sprite = CircleSprite();
+            joystickKnob.GetComponent<Image>().sprite = CircleSprite();
             touch.JoystickBase = joystickBase;
             touch.JoystickKnob = joystickKnob;
 
             var actions = hero.GetComponent<PlayerActions>();
             RoundButton(canvasGo.transform, "RUN", new Vector2(-1770, 470), 120)
                 .onClick.AddListener(() => touch.SetRun(true));
-            RoundButton(canvasGo.transform, "👊", new Vector2(-300, 300), 190)
+            RoundButton(canvasGo.transform, "PUNCH", new Vector2(-300, 300), 190)
                 .onClick.AddListener(actions.Punch);
             RoundButton(canvasGo.transform, "JUMP", new Vector2(-130, 470), 150)
                 .onClick.AddListener(touch.PressJump);
@@ -440,7 +499,10 @@ namespace CumillaCity.City
         public float WalkSpeed = 1f;
         public float Direction = 1f;
         public float Phase;
-        private Transform _armL, _armR, _legL, _legR;
+        private float _fleeTimer;
+        private Vector3 _fleeFrom;
+        public void FleeFrom(Vector3 from) { _fleeFrom = from; _fleeTimer = 3.5f; }
+        private Transform _armL, _armR, _legL, _legR, _head;
         private Transform[] _visual;
         private Vector3[] _basePos;
         private Vector3 _lastPos;
@@ -450,6 +512,7 @@ namespace CumillaCity.City
         {
             _armL = transform.Find("ArmPivotL"); _armR = transform.Find("ArmPivotR");
             _legL = transform.Find("LegPivotL"); _legR = transform.Find("LegPivotR");
+            _head = transform.Find("Head");
             int n = transform.childCount;
             _visual = new Transform[n]; _basePos = new Vector3[n];
             for (int i = 0; i < n; i++)
@@ -471,6 +534,24 @@ namespace CumillaCity.City
                 speed = Time.deltaTime > 0f ? delta.magnitude / Time.deltaTime : 0f;
                 _lastPos = transform.position;
             }
+            else if (_fleeTimer > 0f)
+            {
+                _fleeTimer -= Time.deltaTime;
+                speed = 4.6f;
+                Vector3 away = transform.position - _fleeFrom;
+                away.y = 0f;
+                if (away.sqrMagnitude < 0.01f) away = Vector3.forward;
+                away.Normalize();
+                // Keep fleeing on the footpath band.
+                Vector3 next = transform.position + away * (speed * Time.deltaTime);
+                next.x = Mathf.Clamp(next.x, -12.8f, 12.8f);
+                next.z = Mathf.Clamp(next.z, -6f, 70f);
+                transform.position = next;
+                Direction = away.z >= 0f ? 1f : -1f;
+                float fleeYaw = Mathf.Atan2(-away.x, -away.z) * Mathf.Rad2Deg;
+                transform.rotation = Quaternion.Slerp(transform.rotation,
+                    Quaternion.Euler(0, fleeYaw, 0), Time.deltaTime * 8f);
+            }
             else
             {
                 speed = WalkSpeed;
@@ -490,6 +571,13 @@ namespace CumillaCity.City
             if (_armR) _armR.localRotation = Quaternion.Euler(-swing - idleSway, 0, -4f);
             if (_legL) _legL.localRotation = Quaternion.Euler(-swing * 0.85f, 0, 0);
             if (_legR) _legR.localRotation = Quaternion.Euler(swing * 0.85f, 0, 0);
+            // Pass 3: head glances around while walking/idle, shoulders
+            // counter-rotate slightly, feet pitch through the stride.
+            if (_head) _head.localRotation = Quaternion.Euler(
+                Mathf.Sin(_cycle * 0.5f) * 2.5f * moving,
+                Mathf.Sin(Time.time * 0.45f + Phase) * (IsHero ? 7f : 13f), 0f);
+            if (_legL) _legL.localRotation *= Quaternion.Euler(Mathf.Cos(_cycle) * 9f * moving, 0, 0);
+            if (_legR) _legR.localRotation *= Quaternion.Euler(-Mathf.Cos(_cycle) * 9f * moving, 0, 0);
             float bob = Mathf.Abs(Mathf.Sin(_cycle)) * 0.035f * moving
                 + (IsHero ? Mathf.Sin(Time.time * 1.4f) * 0.008f : 0f);
             for (int i = 0; i < _visual.Length; i++)
