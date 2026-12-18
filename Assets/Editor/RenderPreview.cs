@@ -124,6 +124,10 @@ public static class RenderPreview
         if (realism6 != null && GameObject.Find("Realism6Details") == null)
             CallPrivate(realism6, "BuildNow");
 
+        var realism7 = UnityEngine.Object.FindObjectOfType<RealismPass7>();
+        if (realism7 != null && GameObject.Find("Realism7Details") == null)
+            CallPrivate(realism7, "BuildNow");
+
         var districts = UnityEngine.Object.FindObjectOfType<DistrictBuilder>();
         if (districts != null && GameObject.Find("DistrictRoads") == null)
             CallPrivate(districts, "Start");
@@ -176,8 +180,8 @@ public static class RenderPreview
             new Vector3(-13.5f, 2.6f, -7f), new Vector3(-3f, 2.0f, 30f), 55f);
 
         // Final realism-5 progress shot (own build).
-        Shoot(cam, "/home/hatch/workspace/proactivity/cumilla-real6.png",
-            new Vector3(-6.4f, 2.6f, -6.2f), new Vector3(-2.8f, 1.9f, 26f), 56f);
+        Shoot(cam, "/home/hatch/workspace/proactivity/cumilla-real7.png",
+            new Vector3(-6.2f, 2.55f, -6.4f), new Vector3(-2.6f, 1.95f, 26f), 56f);
 
         // v10 district shots (own build): Dharmasagar lake + Town Hall.
         Shoot(cam, dir + "/shot6-dharmasagar.png",
@@ -198,8 +202,8 @@ public static class RenderPreview
             canvas.worldCamera = cam;
             canvas.planeDistance = 2f;
         }
-        ShootHud(cam, "/home/hatch/workspace/proactivity/cumilla-real6-hud.png",
-            new Vector3(-6.4f, 2.6f, -6.2f), new Vector3(-2.8f, 1.9f, 26f), 56f);
+        ShootHud(cam, "/home/hatch/workspace/proactivity/cumilla-real7-hud.png",
+            new Vector3(-6.2f, 2.55f, -6.4f), new Vector3(-2.6f, 1.95f, 26f), 56f);
 
         Debug.Log("PREVIEW_DONE");
     }

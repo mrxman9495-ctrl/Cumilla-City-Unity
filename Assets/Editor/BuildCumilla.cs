@@ -46,8 +46,8 @@ public static class BuildCumilla
         // stripEngineCode left default
         CreateScene();
         PlayerSettings.companyName = "XENO Technology";
-        PlayerSettings.bundleVersion = "0.11.0";
-        PlayerSettings.Android.bundleVersionCode = 11;
+        PlayerSettings.bundleVersion = "0.12.0";
+        PlayerSettings.Android.bundleVersionCode = 12;
         PlayerSettings.productName = "CUMILLA CITY";
         PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
         PlayerSettings.allowedAutorotateToPortrait = false;
@@ -74,6 +74,37 @@ public static class BuildCumilla
             options = BuildOptions.None
         });
         Debug.Log("CUMILLA_BUILD_RESULT " + report.summary.result + " size=" + report.summary.totalSize);
+        if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            EditorApplication.Exit(1);
+    }
+
+    public static void BuildWebGL()
+    {
+        FixShaders();
+        CreateScene();
+        PlayerSettings.companyName = "XENO Technology";
+        PlayerSettings.bundleVersion = "0.12.0";
+        PlayerSettings.productName = "CUMILLA CITY";
+        PlayerSettings.SplashScreen.show = true;
+        PlayerSettings.SplashScreen.backgroundColor = new Color(0.04f, 0.07f, 0.12f);
+        PlayerSettings.SetGraphicsAPIs(BuildTarget.WebGL,
+            new[] { UnityEngine.Rendering.GraphicsDeviceType.OpenGLES3 });
+        PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Disabled;
+        PlayerSettings.WebGL.decompressionFallback = false;
+        PlayerSettings.WebGL.dataCaching = true;
+        PlayerSettings.WebGL.exceptionSupport = WebGLExceptionSupport.None;
+        PlayerSettings.WebGL.initialMemorySize = 256;
+        PlayerSettings.WebGL.maximumMemorySize = 1024;
+        PlayerSettings.stripEngineCode = true;
+        Directory.CreateDirectory("Builds");
+        var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
+        {
+            scenes = new[] { "Assets/Scenes/CumillaCity.unity" },
+            locationPathName = "Builds/WebGL",
+            target = BuildTarget.WebGL,
+            options = BuildOptions.None
+        });
+        Debug.Log("CUMILLA_WEBGL_RESULT " + report.summary.result + " size=" + report.summary.totalSize);
         if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
             EditorApplication.Exit(1);
     }
