@@ -78,6 +78,11 @@ namespace CumillaCity.City
             ApplyTexture("ShopBuildingL", NoiseTexture(new Color(0.82f, 0.79f, 0.72f), 0.18f, 37, true), new Vector2(3, 4), 0.22f);
             ApplyTexture("ShopBuildingR", NoiseTexture(new Color(0.78f, 0.74f, 0.68f), 0.18f, 41, true), new Vector2(3, 4), 0.22f);
             ApplyTexture("Window", NoiseTexture(new Color(0.16f, 0.30f, 0.42f), 0.35f, 53), new Vector2(1, 1), 0.92f);
+            ApplyTexture("Canopy", LeafTexture(), new Vector2(3, 3), 0.08f);
+            ApplyTexture("MedianBush", LeafTexture(), new Vector2(2, 2), 0.08f);
+            ApplyTexture("Trunk", NoiseTexture(new Color(0.34f, 0.25f, 0.17f), 0.4f, 71, true), new Vector2(2, 4), 0.1f);
+            SetupAtmosphere();
+            PolishVehicles();
 
             var root = new GameObject("RealismDetails").transform;
             BuildWires(root);
@@ -86,6 +91,102 @@ namespace CumillaCity.City
             BuildContactShadows(root);
             QualitySettings.shadowDistance = 140f;
             QualitySettings.shadowResolution = ShadowResolution.VeryHigh;
+        }
+
+
+        private static Texture2D LeafTexture()
+        {
+            const int size = 256;
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, true)
+            { wrapMode = TextureWrapMode.Repeat, filterMode = FilterMode.Bilinear };
+            var rnd = new System.Random(1234);
+            for (int y = 0; y < size; y++)
+            for (int x = 0; x < size; x++)
+            {
+                float n = Mathf.PerlinNoise(x * 0.09f, y * 0.09f) * 0.6f
+                        + Mathf.PerlinNoise(x * 0.35f, y * 0.35f) * 0.4f;
+                float leaf = (float)rnd.NextDouble() > 0.92f ? 0.25f : 0f;
+                tex.SetPixel(x, y, new Color(0.07f + n * 0.16f, 0.28f + n * 0.34f + leaf, 0.08f + n * 0.12f, 1f));
+            }
+            tex.Apply(true);
+            return tex;
+        }
+
+        private static void SetupAtmosphere()
+        {
+            // Procedural sky, warm late-afternoon sun, distance haze (Kandirpar feel).
+            var skyShader = Shader.Find("Skybox/Procedural");
+            if (skyShader != null)
+            {
+                var sky = new Material(skyShader);
+                sky.SetFloat("_SunSize", 0.045f);
+                sky.SetFloat("_SunSizeConvergence", 6f);
+                sky.SetFloat("_AtmosphereThickness", 1.15f);
+                sky.SetColor("_SkyTint", new Color(0.42f, 0.62f, 0.88f));
+                sky.SetColor("_GroundColor", new Color(0.42f, 0.38f, 0.32f));
+                sky.SetFloat("_Exposure", 1.25f);
+                RenderSettings.skybox = sky;
+            }
+            RenderSettings.ambientMode = UnityEngine.Rendering.AmbientMode.Trilight;
+            RenderSettings.ambientSkyColor = new Color(0.55f, 0.66f, 0.84f);
+            RenderSettings.ambientEquatorColor = new Color(0.62f, 0.60f, 0.52f);
+            RenderSettings.ambientGroundColor = new Color(0.34f, 0.30f, 0.24f);
+            RenderSettings.ambientIntensity = 1.05f;
+            RenderSettings.fog = true;
+            RenderSettings.fogMode = FogMode.ExponentialSquared;
+            RenderSettings.fogColor = new Color(0.78f, 0.85f, 0.92f);
+            RenderSettings.fogDensity = 0.0028f;
+            QualitySettings.antiAliasing = 4;
+            QualitySettings.anisotropicFiltering = AnisotropicFiltering.ForceEnable;
+            QualitySettings.shadows = ShadowQuality.All;
+            QualitySettings.shadowCascades = 4;
+            QualitySettings.shadowDistance = 150f;
+            QualitySettings.shadowResolution = ShadowResolution.VeryHigh;
+            QualitySettings.softParticles = true;
+            foreach (var light in FindObjectsOfType<Light>())
+            {
+                if (light.type != LightType.Directional) continue;
+                light.intensity = 2.9f;
+                light.color = new Color(1f, 0.93f, 0.80f);
+                light.shadows = LightShadows.Soft;
+                light.shadowStrength = 0.92f;
+                light.shadowBias = 0.03f;
+                light.shadowNormalBias = 0.25f;
+                light.transform.rotation = Quaternion.Euler(48f, -42f, 0f);
+            }
+            if (Camera.main != null)
+            {
+                Camera.main.clearFlags = CameraClearFlags.Skybox;
+                Camera.main.farClipPlane = 420f;
+                Camera.main.allowHDR = true;
+                Camera.main.allowMSAA = true;
+            }
+            DynamicGI.UpdateEnvironment();
+        }
+
+        private static void PolishVehicles()
+        {
+            foreach (var go in GameObject.FindObjectsOfType<GameObject>())
+            {
+                var r = go.GetComponent<Renderer>();
+                if (r == null) continue;
+                if (go.name == "Body" || go.name == "CarBody")
+                {
+                    var m = r.material;
+                    if (m.HasProperty("_Smoothness")) m.SetFloat("_Smoothness", 0.88f);
+                    if (m.HasProperty("_Glossiness")) m.SetFloat("_Glossiness", 0.88f);
+                    if (m.HasProperty("_Metallic")) m.SetFloat("_Metallic", 0.55f);
+                }
+                else if (go.name == "Cabin" || go.name == "CarCabin" || go.name == "Window")
+                {
+                    var m = r.material;
+                    m.color = new Color(0.10f, 0.18f, 0.26f);
+                    if (m.HasProperty("_Smoothness")) m.SetFloat("_Smoothness", 0.95f);
+                    if (m.HasProperty("_Metallic")) m.SetFloat("_Metallic", 0.35f);
+                }
+                r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.On;
+                r.receiveShadows = true;
+            }
         }
 
         private void BuildWires(Transform root)
