@@ -207,6 +207,7 @@ namespace CumillaCity.City
                     var wheel = Cylinder("Wheel", pos + new Vector3(x, 0.38f, z), 0.38f, 0.28f, new Color(0.05f, 0.05f, 0.06f), root);
                     wheel.transform.rotation = Quaternion.Euler(0, 0, 90);
                 }
+            if (speed < 0f) root.rotation = Quaternion.Euler(0, 180, 0);
             _traffic.Add(root);
             _trafficSpeed.Add(speed);
             return root;
@@ -214,10 +215,22 @@ namespace CumillaCity.City
 
         private void BuildTraffic()
         {
+            // Left-hand traffic, both directions: cars, CNGs, bus, truck,
+            // motorcycles and a colourful rickshaw. Negative speed = oncoming.
             Vehicle("BlackSedan", new Vector3(1.6f, 0, 24), new Vector3(1.9f, 0.85f, 4.7f), new Color(0.05f, 0.06f, 0.08f), 9f);
+            Vehicle("WhiteCar", new Vector3(2.2f, 0, 78), new Vector3(1.85f, 0.85f, 4.5f), new Color(0.92f, 0.92f, 0.94f), 8f);
             Vehicle("GreenCNG", new Vector3(-3.6f, 0, 38), new Vector3(1.45f, 1.25f, 2.7f), new Color(0.06f, 0.58f, 0.28f), 6.5f);
+            Vehicle("GreenCNG2", new Vector3(-4.0f, 0, 92), new Vector3(1.45f, 1.25f, 2.7f), new Color(0.05f, 0.50f, 0.24f), 7f);
             Vehicle("RedBus", new Vector3(1.8f, 0, 62), new Vector3(2.5f, 2.2f, 9f), new Color(0.78f, 0.12f, 0.12f), 7.5f);
             Vehicle("Motorcycle", new Vector3(-4.2f, 0, 12), new Vector3(0.55f, 0.75f, 2.1f), new Color(0.12f, 0.12f, 0.16f), 11f);
+            Vehicle("Motorcycle2", new Vector3(-3.2f, 0, 55), new Vector3(0.55f, 0.75f, 2.1f), new Color(0.65f, 0.10f, 0.12f), 12f);
+            Vehicle("Rickshaw", new Vector3(-5.6f, 0, 30), new Vector3(1.25f, 1.05f, 2.6f), new Color(0.95f, 0.55f, 0.10f), 3.2f);
+            Vehicle("OncomingCar", new Vector3(-1.6f, 0, 85), new Vector3(1.9f, 0.85f, 4.7f), new Color(0.15f, 0.30f, 0.65f), -8.5f);
+            Vehicle("OncomingCNG", new Vector3(3.8f, 0, 8), new Vector3(1.45f, 1.25f, 2.7f), new Color(0.06f, 0.58f, 0.28f), -6f);
+            Vehicle("OncomingBus", new Vector3(-1.8f, 0, 45), new Vector3(2.5f, 2.2f, 9f), new Color(0.10f, 0.45f, 0.30f), -7f);
+            Vehicle("OncomingTruck", new Vector3(-2.0f, 0, 105), new Vector3(2.4f, 2.0f, 7.5f), new Color(0.85f, 0.45f, 0.10f), -6.5f);
+            Vehicle("OncomingBike", new Vector3(4.4f, 0, 68), new Vector3(0.55f, 0.75f, 2.1f), new Color(0.10f, 0.10f, 0.12f), -11f);
+            Vehicle("OncomingRickshaw", new Vector3(5.8f, 0, 18), new Vector3(1.25f, 1.05f, 2.6f), new Color(0.80f, 0.15f, 0.45f), -3f);
         }
 
         private void BuildLighting()
@@ -247,6 +260,8 @@ namespace CumillaCity.City
                 _traffic[i].position += Vector3.forward * (_trafficSpeed[i] * Time.deltaTime);
                 if (_traffic[i].position.z > 115f)
                     _traffic[i].position = new Vector3(_traffic[i].position.x, 0, -28f);
+                else if (_traffic[i].position.z < -28f)
+                    _traffic[i].position = new Vector3(_traffic[i].position.x, 0, 115f);
             }
         }
     }

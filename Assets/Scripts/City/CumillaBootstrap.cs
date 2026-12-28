@@ -1,5 +1,6 @@
 using CumillaCity.Player;
 using CumillaCity.UI;
+using CumillaCity.Vehicles;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -35,6 +36,12 @@ namespace CumillaCity.City
 
         private void Awake()
         {
+            Screen.orientation = ScreenOrientation.LandscapeLeft;
+            Screen.autorotateToPortrait = false;
+            Screen.autorotateToPortraitUpsideDown = false;
+            Screen.autorotateToLandscapeLeft = true;
+            Screen.autorotateToLandscapeRight = true;
+            Screen.sleepTimeout = SleepTimeout.NeverSleep;
             if (FindObjectOfType<EventSystem>() == null)
             {
                 var eventSystem = new GameObject("EventSystem");
@@ -48,7 +55,8 @@ namespace CumillaCity.City
 
             GameObject hero = BuildHero();
             BuildPedestrians();
-            BuildHud(hero);
+            var car = BuildParkedCar(hero);
+            BuildHud(hero, car);
         }
 
         private GameObject BuildHero()
@@ -105,6 +113,25 @@ namespace CumillaCity.City
             camera.transform.LookAt(hero.transform.position + Vector3.up * 1.6f);
             movement.CameraPivot = camera.transform;
             return hero;
+        }
+
+
+        private DriveCar BuildParkedCar(GameObject hero)
+        {
+            var car = new GameObject("ParkedCar_Kandirpar");
+            car.transform.position = new Vector3(-7.2f, 0.25f, 4f);
+            Color body = new Color(0.08f, 0.35f, 0.72f);
+            Part(PrimitiveType.Cube, "CarBody", new Vector3(0, 0.55f, 0), new Vector3(1.85f, 0.65f, 4.4f), body, car.transform);
+            Part(PrimitiveType.Cube, "CarCabin", new Vector3(0, 1.12f, -0.2f), new Vector3(1.65f, 0.6f, 2.2f), new Color(0.08f,0.12f,0.18f), car.transform);
+            foreach (float x in new[]{-0.85f,0.85f}) foreach (float z in new[]{-1.45f,1.45f})
+            {
+                var w = Part(PrimitiveType.Cylinder, "Wheel", new Vector3(x, 0.36f, z), new Vector3(0.72f,0.18f,0.72f), Color.black, car.transform);
+                w.transform.localRotation = Quaternion.Euler(0,0,90);
+            }
+            var drive = car.AddComponent<DriveCar>();
+            drive.Hero = hero;
+            drive.Player = hero.GetComponent<CumillaPlayerController>();
+            return drive;
         }
 
         private void BuildPedestrians()
@@ -182,7 +209,7 @@ namespace CumillaCity.City
             return button;
         }
 
-        private void BuildHud(GameObject hero)
+        private void BuildHud(GameObject hero, DriveCar car)
         {
             var canvasGo = new GameObject("GameHudCanvas");
             var canvas = canvasGo.AddComponent<Canvas>();
@@ -237,6 +264,8 @@ namespace CumillaCity.City
                 .onClick.AddListener(actions.ToggleProne);
             RoundButton(canvasGo.transform, "OUTFIT", new Vector2(-620, 300), 130)
                 .onClick.AddListener(hero.GetComponent<OutfitManager>().NextOutfit);
+            RoundButton(canvasGo.transform, "CAR", new Vector2(-800, 150), 150)
+                .onClick.AddListener(car.ToggleDrive);
         }
     }
 }
