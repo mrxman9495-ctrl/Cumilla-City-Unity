@@ -1,0 +1,79 @@
+{
+  "project": "CUMILLA CITY",
+  "engine_base": "O3DE (Apache-2.0, attribution in NOTICE)",
+  "note": "Original procedural models. Reference-informed, no copyrighted assets copied. Prototype quality.",
+  "models": [
+    {
+      "name": "shop_row_kandirpar",
+      "description": "Generic 3-storey Kandirpar-style shop row: shutters, sign bands (no real brands), awnings, AC units, roof tank",
+      "obj": "shop_row_kandirpar.obj",
+      "parts": 50,
+      "vertices": 412,
+      "faces": 306
+    },
+    {
+      "name": "apartment_block",
+      "description": "Generic 6-storey Bangladeshi apartment: balconies with grilles, pastel walls, exposed-brick side, roof water tanks",
+      "obj": "apartment_block.obj",
+      "parts": 54,
+      "vertices": 456,
+      "faces": 336
+    },
+    {
+      "name": "tin_house",
+      "description": "Generic single-storey house: corrugated tin gable roof, veranda, tube-well yard",
+      "obj": "tin_house.obj",
+      "parts": 9,
+      "vertices": 106,
+      "faces": 71
+    },
+    {
+      "name": "tea_stall",
+      "description": "Generic roadside tea stall: counter, kettle, bench, tin shade",
+      "obj": "tea_stall.obj",
+      "parts": 10,
+      "vertices": 140,
+      "faces": 90
+    },
+    {
+      "name": "tomsom_bridge",
+      "description": "Generic river bridge in Tomsom Bridge spirit: deck, piers, railings, lamps, approach road over water",
+      "obj": "tomsom_bridge.obj",
+      "parts": 46,
+      "vertices": 584,
+      "faces": 384
+    },
+    {
+      "name": "dharmasagar_ghat",
+      "description": "Generic Dharmasagar bank: stepped ghat, walkway, railing, shade trees, lamps, food stalls",
+      "obj": "dharmasagar_ghat.obj",
+      "parts": 37,
+      "vertices": 488,
+      "faces": 318
+    },
+    {
+      "name": "rickshaw",
+      "description": "Generic cycle rickshaw: seat, hood, painted back panel (original pattern colours), three wheels",
+      "obj": "rickshaw.obj",
+      "parts": 8,
+      "vertices": 110,
+      "faces": 71
+    },
+    {
+      "name": "mosque_generic",
+      "description": "Generic neighbourhood mosque: white hall, green dome, single minaret (original, no real building copied)",
+      "obj": "mosque_generic.obj",
+      "parts": 10,
+      "vertices": 156,
+      "faces": 98
+    },
+    {
+      "name": "town_hall_colonial",
+      "description": "Generic colonial-style civic building: pink walls, arched veranda, pediment (inspired by Cumilla civic architecture, not a copy)",
+      "obj": "town_hall_colonial.obj",
+      "parts": 16,
+      "vertices": 172,
+      "faces": 118
+    }
+  ]
+}

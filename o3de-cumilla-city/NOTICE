@@ -7,3 +7,7 @@ the Open 3D Engine Project, licensed under the Apache License 2.0 (MIT
 optional). O3DE source lives in the fork
 https://github.com/mrxman9495-ctrl/o3de with upstream notices untouched.
 No O3DE trademark rights are claimed.
+
+Map geometry in data/ and Levels/ is derived from OpenStreetMap,
+(c) OpenStreetMap contributors, licensed under the Open Data Commons
+Open Database License (ODbL) 1.0. Attribution must ship with the game.

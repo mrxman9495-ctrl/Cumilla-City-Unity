@@ -1,0 +1,15 @@
+newmtl dark
+Kd 0.160 0.160 0.170
+Ka 0.15 0.15 0.15
+
+newmtl rickshaw_green
+Kd 0.120 0.550 0.320
+Ka 0.15 0.15 0.15
+
+newmtl rickshaw_red
+Kd 0.750 0.200 0.180
+Ka 0.15 0.15 0.15
+
+newmtl shutter_grey
+Kd 0.550 0.570 0.580
+Ka 0.15 0.15 0.15
