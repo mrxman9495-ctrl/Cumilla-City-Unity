@@ -1,0 +1,18 @@
+{
+    "project_name": "CumillaCity",
+    "display_name": "CUMILLA CITY",
+    "project_id": "{8AEA770D-B1F1-4464-8FCF-EB2B81D2922E}",
+    "version": "0.1.0",
+    "engine": "o3de",
+    "origin": "XENO Technology",
+    "summary": "Open-world Cumilla city game for Android, O3DE base. Greybox stage.",
+    "canonical_tags": [
+        "Game"
+    ],
+    "user_tags": [
+        "cumilla",
+        "open-world",
+        "android"
+    ],
+    "note": "Confirm/regenerate this manifest with o3de create-project on the build PC; gem list is added there."
+}

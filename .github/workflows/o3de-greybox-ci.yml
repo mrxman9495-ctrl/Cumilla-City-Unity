@@ -1,0 +1,26 @@
+name: o3de-greybox-ci
+on:
+  push:
+    branches: [o3de-cumilla-city]
+  workflow_dispatch:
+jobs:
+  validate-greybox:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regenerate greybox and validate JSON
+        run: |
+          python3 o3de-cumilla-city/tools/generate_greybox.py /tmp/cumilla_greybox.json
+          python3 -m json.tool /tmp/cumilla_greybox.json > /dev/null
+          python3 - <<'PY'
+          import json
+          s = json.load(open('/tmp/cumilla_greybox.json'))
+          assert s['entity_count'] > 300, s['entity_count']
+          assert 'Kandirpar' in s['districts']
+          print('greybox OK', s['entity_count'])
+          PY
+      # NOTE: full O3DE Android build is NOT run here: GitHub runners lack
+      # the RAM/GPU/time for an O3DE source build. See docs/ANDROID-EXPORT.md

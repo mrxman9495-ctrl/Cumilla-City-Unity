@@ -1,0 +1,7899 @@
+{
+ "level": "CumillaGreybox",
+ "version": "0.1.0",
+ "units": "metres",
+ "origin": "Kandirpar intersection",
+ "entity_count": 467,
+ "districts": [
+  "Kandirpar",
+  "Rajganj",
+  "Chawkbazar",
+  "Dharmasagar",
+  "Jhautala",
+  "Tomsom Bridge approach"
+ ],
+ "entities": [
+  {
+   "type": "road",
+   "name": "Avenue_NS_0",
+   "pos": [
+    -960,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_1",
+   "pos": [
+    -800,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_2",
+   "pos": [
+    -640,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_3",
+   "pos": [
+    -480,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_4",
+   "pos": [
+    -320,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_5",
+   "pos": [
+    -160,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_6",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_7",
+   "pos": [
+    160,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_8",
+   "pos": [
+    320,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_9",
+   "pos": [
+    480,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_10",
+   "pos": [
+    640,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_11",
+   "pos": [
+    800,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_NS_12",
+   "pos": [
+    960,
+    0,
+    0
+   ],
+   "size": [
+    18,
+    2000,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_0",
+   "pos": [
+    0,
+    -960,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_1",
+   "pos": [
+    0,
+    -800,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_2",
+   "pos": [
+    0,
+    -640,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_3",
+   "pos": [
+    0,
+    -480,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_4",
+   "pos": [
+    0,
+    -320,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_5",
+   "pos": [
+    0,
+    -160,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_6",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_7",
+   "pos": [
+    0,
+    160,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_8",
+   "pos": [
+    0,
+    320,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_9",
+   "pos": [
+    0,
+    480,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_10",
+   "pos": [
+    0,
+    640,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_11",
+   "pos": [
+    0,
+    800,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "road",
+   "name": "Avenue_EW_12",
+   "pos": [
+    0,
+    960,
+    0
+   ],
+   "size": [
+    2000,
+    18,
+    0.1
+   ],
+   "material": "asphalt"
+  },
+  {
+   "type": "water",
+   "name": "GomtiRiver",
+   "pos": [
+    0,
+    -1150,
+    -2
+   ],
+   "size": [
+    2400,
+    260,
+    1
+   ],
+   "material": "water"
+  },
+  {
+   "type": "bridge",
+   "name": "TomsomBridge",
+   "pos": [
+    150,
+    -1150,
+    6
+   ],
+   "size": [
+    22,
+    300,
+    1.5
+   ],
+   "material": "concrete"
+  },
+  {
+   "type": "water",
+   "name": "DharmasagarLake",
+   "pos": [
+    620,
+    420,
+    -1
+   ],
+   "size": [
+    420,
+    300,
+    1
+   ],
+   "material": "water"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_0",
+   "district": "Kandirpar",
+   "pos": [
+    -222.95046839405302,
+    -101.69522152661501,
+    8.0
+   ],
+   "size": [
+    25.25155368914968,
+    18.653426017807032,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_1",
+   "district": "Kandirpar",
+   "pos": [
+    -222.5434628686956,
+    -41.63274688802997,
+    4.800000000000001
+   ],
+   "size": [
+    22.88037309417556,
+    24.02838896776501,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_2",
+   "district": "Kandirpar",
+   "pos": [
+    -224.51078682740072,
+    27.531447292079264,
+    11.200000000000001
+   ],
+   "size": [
+    18.527222569456807,
+    21.284384632045036,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_3",
+   "district": "Kandirpar",
+   "pos": [
+    -227.1788753191542,
+    61.68892282915454,
+    16.0
+   ],
+   "size": [
+    20.87848695000421,
+    22.303422223748548,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_4",
+   "district": "Kandirpar",
+   "pos": [
+    -227.33904947829373,
+    86.89985554741213,
+    4.800000000000001
+   ],
+   "size": [
+    18.826520028547325,
+    26.123036019635,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_5",
+   "district": "Kandirpar",
+   "pos": [
+    -226.11700822098013,
+    125.81922823625882,
+    4.800000000000001
+   ],
+   "size": [
+    29.71159390241914,
+    29.516454176621465,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_6",
+   "district": "Kandirpar",
+   "pos": [
+    -194.2428766851187,
+    -134.42922387608797,
+    16.0
+   ],
+   "size": [
+    18.059847543091227,
+    21.639067568114903,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_7",
+   "district": "Kandirpar",
+   "pos": [
+    -192.58951923440972,
+    -102.95480640771684,
+    4.800000000000001
+   ],
+   "size": [
+    17.919323463073233,
+    26.81800864333811,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_8",
+   "district": "Kandirpar",
+   "pos": [
+    -201.9691612870869,
+    -67.94666562940131,
+    4.800000000000001
+   ],
+   "size": [
+    26.65218019020452,
+    22.353195182464738,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_9",
+   "district": "Kandirpar",
+   "pos": [
+    -192.7883389874146,
+    -40.41453985341563,
+    11.200000000000001
+   ],
+   "size": [
+    16.792705352658906,
+    20.182819901735126,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_10",
+   "district": "Kandirpar",
+   "pos": [
+    -197.8181163025691,
+    29.084924050466167,
+    12.8
+   ],
+   "size": [
+    25.298366627391676,
+    23.6018651969341,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_11",
+   "district": "Kandirpar",
+   "pos": [
+    -200.6352662396445,
+    92.26237482879291,
+    6.4
+   ],
+   "size": [
+    27.156376226463557,
+    27.836682550900203,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_12",
+   "district": "Kandirpar",
+   "pos": [
+    -130.44121167388016,
+    -192.77399025593374,
+    8.0
+   ],
+   "size": [
+    16.451986486120973,
+    17.292375843828513,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_13",
+   "district": "Kandirpar",
+   "pos": [
+    -136.57529146887916,
+    -131.96755867169585,
+    9.600000000000001
+   ],
+   "size": [
+    23.769382533762236,
+    21.99378556466339,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_14",
+   "district": "Kandirpar",
+   "pos": [
+    -135.61436290369713,
+    -101.94755020987084,
+    12.8
+   ],
+   "size": [
+    27.651320726785347,
+    27.268992844792557,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_15",
+   "district": "Kandirpar",
+   "pos": [
+    -128.37106241405007,
+    -71.28605727661532,
+    8.0
+   ],
+   "size": [
+    25.25323574978715,
+    27.284931902566253,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_16",
+   "district": "Kandirpar",
+   "pos": [
+    -129.34586149297746,
+    -30.199838007210378,
+    3.2
+   ],
+   "size": [
+    28.042123768876678,
+    16.468233514691708,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_17",
+   "district": "Kandirpar",
+   "pos": [
+    -126.14261762241082,
+    30.438107745010196,
+    11.200000000000001
+   ],
+   "size": [
+    16.84161595224818,
+    17.99857612289393,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_18",
+   "district": "Kandirpar",
+   "pos": [
+    -127.02505048016161,
+    55.252877971515346,
+    14.4
+   ],
+   "size": [
+    18.595459428451772,
+    27.57335923813782,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_19",
+   "district": "Kandirpar",
+   "pos": [
+    -134.47942584204998,
+    86.29651398770648,
+    16.0
+   ],
+   "size": [
+    22.151259186353165,
+    18.28748562189619,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_20",
+   "district": "Kandirpar",
+   "pos": [
+    -129.97190738817022,
+    124.45224279247783,
+    3.2
+   ],
+   "size": [
+    23.178800591310896,
+    20.775850956114834,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_21",
+   "district": "Kandirpar",
+   "pos": [
+    -130.71348434568668,
+    189.07223852759998,
+    4.800000000000001
+   ],
+   "size": [
+    26.676970536286873,
+    29.737727716689477,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_22",
+   "district": "Kandirpar",
+   "pos": [
+    -132.41907671611665,
+    225.60108571319066,
+    11.200000000000001
+   ],
+   "size": [
+    16.181089129245024,
+    25.54232692583151,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_23",
+   "district": "Kandirpar",
+   "pos": [
+    -100.6971746945052,
+    -224.49514185538425,
+    3.2
+   ],
+   "size": [
+    19.81108098987309,
+    24.25795885634807,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_24",
+   "district": "Kandirpar",
+   "pos": [
+    -96.02454308469343,
+    -195.13988309977822,
+    16.0
+   ],
+   "size": [
+    28.206675936383306,
+    25.55262519745188,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_25",
+   "district": "Kandirpar",
+   "pos": [
+    -94.04199433181965,
+    -136.40077049956992,
+    6.4
+   ],
+   "size": [
+    17.246919778089175,
+    22.684950771742855,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_26",
+   "district": "Kandirpar",
+   "pos": [
+    -104.90732713461355,
+    -96.34605982627029,
+    8.0
+   ],
+   "size": [
+    28.269071290151203,
+    25.676663691522144,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_27",
+   "district": "Kandirpar",
+   "pos": [
+    -99.8410485135862,
+    -66.64190547468807,
+    11.200000000000001
+   ],
+   "size": [
+    18.84077361050402,
+    23.545446141429785,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_28",
+   "district": "Kandirpar",
+   "pos": [
+    -103.03704762878475,
+    22.52238632582457,
+    9.600000000000001
+   ],
+   "size": [
+    25.431758010110457,
+    23.554719315777543,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_29",
+   "district": "Kandirpar",
+   "pos": [
+    -97.88451837360567,
+    54.708592601995626,
+    11.200000000000001
+   ],
+   "size": [
+    17.805538317372097,
+    27.052939076332315,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_30",
+   "district": "Kandirpar",
+   "pos": [
+    -105.8240233697779,
+    86.19464191665988,
+    14.4
+   ],
+   "size": [
+    22.963306029411346,
+    27.909204237165632,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_31",
+   "district": "Kandirpar",
+   "pos": [
+    -95.30154519008552,
+    126.51308988831678,
+    3.2
+   ],
+   "size": [
+    18.39501745106487,
+    20.486327016494972,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_32",
+   "district": "Kandirpar",
+   "pos": [
+    -96.1995979868659,
+    191.51220315676218,
+    3.2
+   ],
+   "size": [
+    25.993736053950997,
+    25.291770128322057,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_33",
+   "district": "Kandirpar",
+   "pos": [
+    -102.1111398731714,
+    225.87727281501475,
+    12.8
+   ],
+   "size": [
+    22.271312450814804,
+    25.889117088451236,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_34",
+   "district": "Kandirpar",
+   "pos": [
+    -62.08234435174944,
+    -230.44503415315717,
+    3.2
+   ],
+   "size": [
+    27.39012314322026,
+    26.666169274869596,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_35",
+   "district": "Kandirpar",
+   "pos": [
+    -70.08784401390511,
+    -195.96944551850976,
+    4.800000000000001
+   ],
+   "size": [
+    24.70423147623624,
+    18.572324627316686,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_36",
+   "district": "Kandirpar",
+   "pos": [
+    -68.50469287000905,
+    -134.03641943262173,
+    4.800000000000001
+   ],
+   "size": [
+    23.341620268861313,
+    21.54781162157824,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_37",
+   "district": "Kandirpar",
+   "pos": [
+    -71.66070789243966,
+    -100.80912208461483,
+    14.4
+   ],
+   "size": [
+    26.30490864803801,
+    17.386356395099625,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_38",
+   "district": "Kandirpar",
+   "pos": [
+    -67.29281322999603,
+    -71.13692962961511,
+    3.2
+   ],
+   "size": [
+    17.056158708262164,
+    28.314676342555675,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_39",
+   "district": "Kandirpar",
+   "pos": [
+    -70.61274988207737,
+    -34.69165493802377,
+    8.0
+   ],
+   "size": [
+    18.822435075272097,
+    21.336767603972838,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_40",
+   "district": "Kandirpar",
+   "pos": [
+    -72.1372386794799,
+    30.4516626837386,
+    12.8
+   ],
+   "size": [
+    17.311566914243773,
+    18.6264562708135,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_41",
+   "district": "Kandirpar",
+   "pos": [
+    -64.9169360036995,
+    58.56406228983914,
+    3.2
+   ],
+   "size": [
+    26.0239510007544,
+    27.362987768825445,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_42",
+   "district": "Kandirpar",
+   "pos": [
+    -63.94565687878545,
+    97.21150066663722,
+    8.0
+   ],
+   "size": [
+    24.001540971005518,
+    23.05313694744087,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_43",
+   "district": "Kandirpar",
+   "pos": [
+    -66.40485209544681,
+    122.78535737929334,
+    6.4
+   ],
+   "size": [
+    20.83335182522088,
+    23.251046233632017,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_44",
+   "district": "Kandirpar",
+   "pos": [
+    -67.34862242237222,
+    184.74874258998366,
+    4.800000000000001
+   ],
+   "size": [
+    28.229842351321977,
+    22.20577959174371,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_45",
+   "district": "Kandirpar",
+   "pos": [
+    -73.3424667938699,
+    221.5823782784359,
+    3.2
+   ],
+   "size": [
+    18.517277677632435,
+    19.602173826543513,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_46",
+   "district": "Kandirpar",
+   "pos": [
+    -40.93172942023687,
+    -232.1880399840243,
+    11.200000000000001
+   ],
+   "size": [
+    25.516953461382442,
+    17.268629062270445,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_47",
+   "district": "Kandirpar",
+   "pos": [
+    -39.330274772958006,
+    -195.82225253868484,
+    12.8
+   ],
+   "size": [
+    29.784448444564987,
+    26.339577910098555,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_48",
+   "district": "Kandirpar",
+   "pos": [
+    -31.746176389726585,
+    -136.50616109542645,
+    3.2
+   ],
+   "size": [
+    28.55970029825331,
+    18.902056408931504,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_49",
+   "district": "Kandirpar",
+   "pos": [
+    -30.18426959688378,
+    -104.55588469268785,
+    14.4
+   ],
+   "size": [
+    24.253683982184505,
+    23.519490736496635,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_50",
+   "district": "Kandirpar",
+   "pos": [
+    -30.175067047659738,
+    -62.258728868680464,
+    6.4
+   ],
+   "size": [
+    25.958285534290432,
+    26.839042723913373,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_51",
+   "district": "Kandirpar",
+   "pos": [
+    -41.0826207554118,
+    -38.75693364439901,
+    3.2
+   ],
+   "size": [
+    29.97883778253886,
+    18.170705258633973,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_52",
+   "district": "Kandirpar",
+   "pos": [
+    -34.68622345909054,
+    30.964285102564638,
+    9.600000000000001
+   ],
+   "size": [
+    23.345423986992145,
+    16.898447529351326,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_53",
+   "district": "Kandirpar",
+   "pos": [
+    -39.61244791348959,
+    62.507366850072145,
+    8.0
+   ],
+   "size": [
+    19.794727776894984,
+    26.37817796567242,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_54",
+   "district": "Kandirpar",
+   "pos": [
+    -32.83622796281059,
+    92.00543559993747,
+    14.4
+   ],
+   "size": [
+    16.809886115804456,
+    17.936468959732117,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_55",
+   "district": "Kandirpar",
+   "pos": [
+    -38.87317607778778,
+    126.45348503800045,
+    4.800000000000001
+   ],
+   "size": [
+    24.42676194527045,
+    16.96385750433549,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_56",
+   "district": "Kandirpar",
+   "pos": [
+    -39.6855155755183,
+    191.287946017742,
+    4.800000000000001
+   ],
+   "size": [
+    19.549035598648636,
+    16.115925868637927,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_57",
+   "district": "Kandirpar",
+   "pos": [
+    -30.274774691516058,
+    221.13929111401805,
+    8.0
+   ],
+   "size": [
+    17.128251836761464,
+    19.764152658938084,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_58",
+   "district": "Kandirpar",
+   "pos": [
+    -31.38740003751517,
+    255.78322408445294,
+    3.2
+   ],
+   "size": [
+    27.452996343334824,
+    29.716151664610777,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_59",
+   "district": "Kandirpar",
+   "pos": [
+    32.25819928582232,
+    -229.20157325820506,
+    6.4
+   ],
+   "size": [
+    21.745022218993007,
+    18.37529597120533,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_60",
+   "district": "Kandirpar",
+   "pos": [
+    31.288581730277382,
+    -191.33061387666217,
+    12.8
+   ],
+   "size": [
+    27.33528832243711,
+    28.479622221235765,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_61",
+   "district": "Kandirpar",
+   "pos": [
+    28.894642801073637,
+    -97.46654749928274,
+    11.200000000000001
+   ],
+   "size": [
+    16.043214576386603,
+    26.713914597680123,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_62",
+   "district": "Kandirpar",
+   "pos": [
+    32.073461015188265,
+    -62.18627511798188,
+    3.2
+   ],
+   "size": [
+    20.894007974925067,
+    22.920790214876096,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_63",
+   "district": "Kandirpar",
+   "pos": [
+    26.23071126061662,
+    -33.18861945496636,
+    6.4
+   ],
+   "size": [
+    26.247354939544337,
+    28.54618661515432,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_64",
+   "district": "Kandirpar",
+   "pos": [
+    30.48225507389388,
+    23.66636718858485,
+    6.4
+   ],
+   "size": [
+    18.965167476606556,
+    26.798854120978625,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_65",
+   "district": "Kandirpar",
+   "pos": [
+    27.48455932184295,
+    91.2398853032749,
+    3.2
+   ],
+   "size": [
+    24.633974182513654,
+    29.00971821678006,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_66",
+   "district": "Kandirpar",
+   "pos": [
+    28.73416310951798,
+    119.85651228186642,
+    9.600000000000001
+   ],
+   "size": [
+    24.995476807403964,
+    29.168624108122813,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_67",
+   "district": "Kandirpar",
+   "pos": [
+    22.032709618198506,
+    191.55056793282398,
+    11.200000000000001
+   ],
+   "size": [
+    25.91681374575495,
+    16.2189651917201,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_68",
+   "district": "Kandirpar",
+   "pos": [
+    24.432209834123412,
+    214.48955904873463,
+    12.8
+   ],
+   "size": [
+    20.005365755637076,
+    24.537439859602273,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_69",
+   "district": "Kandirpar",
+   "pos": [
+    22.565248962239057,
+    250.78905753245385,
+    9.600000000000001
+   ],
+   "size": [
+    29.732508328977882,
+    23.368658971731996,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_70",
+   "district": "Kandirpar",
+   "pos": [
+    63.433605845053734,
+    -225.28708401900542,
+    4.800000000000001
+   ],
+   "size": [
+    21.746924184779626,
+    27.36104477970073,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_71",
+   "district": "Kandirpar",
+   "pos": [
+    60.78523071140943,
+    -193.6486651558826,
+    6.4
+   ],
+   "size": [
+    22.472187800404573,
+    22.253501647716135,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_72",
+   "district": "Kandirpar",
+   "pos": [
+    61.13089571304545,
+    -127.62988323432099,
+    4.800000000000001
+   ],
+   "size": [
+    24.685825598126456,
+    26.830096876344438,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_73",
+   "district": "Kandirpar",
+   "pos": [
+    56.54594843318912,
+    -94.65395992540718,
+    14.4
+   ],
+   "size": [
+    20.25686339879744,
+    20.34665551082835,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_74",
+   "district": "Kandirpar",
+   "pos": [
+    57.5968307236076,
+    -66.0944845577433,
+    16.0
+   ],
+   "size": [
+    17.5374484616104,
+    24.185648559908596,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_75",
+   "district": "Kandirpar",
+   "pos": [
+    57.48035103165405,
+    -38.50751330807724,
+    8.0
+   ],
+   "size": [
+    29.190844280208722,
+    29.937758696433807,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_76",
+   "district": "Kandirpar",
+   "pos": [
+    64.3602595343918,
+    22.56071236335372,
+    11.200000000000001
+   ],
+   "size": [
+    22.478918286531165,
+    25.428935568045755,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_77",
+   "district": "Kandirpar",
+   "pos": [
+    65.27998545302394,
+    59.27176078165938,
+    14.4
+   ],
+   "size": [
+    23.707800798342475,
+    27.239444469427003,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_78",
+   "district": "Kandirpar",
+   "pos": [
+    55.69797815103194,
+    90.73415068482745,
+    14.4
+   ],
+   "size": [
+    27.573415861755592,
+    21.764469865942495,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_79",
+   "district": "Kandirpar",
+   "pos": [
+    63.622427928901566,
+    122.72069039246556,
+    14.4
+   ],
+   "size": [
+    16.580219073210586,
+    17.696958002529097,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_80",
+   "district": "Kandirpar",
+   "pos": [
+    59.723643904807645,
+    191.25982787093065,
+    11.200000000000001
+   ],
+   "size": [
+    20.27436214477312,
+    21.619144425216938,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_81",
+   "district": "Kandirpar",
+   "pos": [
+    55.695659227890644,
+    223.71192781623017,
+    9.600000000000001
+   ],
+   "size": [
+    19.44116083923959,
+    20.28361382691602,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_82",
+   "district": "Kandirpar",
+   "pos": [
+    56.7537901910049,
+    250.4850329023137,
+    12.8
+   ],
+   "size": [
+    24.267489234012544,
+    22.451435049805884,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_83",
+   "district": "Kandirpar",
+   "pos": [
+    94.08938611691231,
+    -195.27796157671466,
+    11.200000000000001
+   ],
+   "size": [
+    19.309350462117525,
+    22.063939232701703,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_84",
+   "district": "Kandirpar",
+   "pos": [
+    87.07958374000013,
+    -127.08569822614807,
+    9.600000000000001
+   ],
+   "size": [
+    28.622291544382488,
+    26.247127942476872,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_85",
+   "district": "Kandirpar",
+   "pos": [
+    94.77203021278315,
+    -94.82640978268289,
+    11.200000000000001
+   ],
+   "size": [
+    23.165505201126706,
+    18.773766051107483,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_86",
+   "district": "Kandirpar",
+   "pos": [
+    93.86595176564381,
+    -68.20067547074552,
+    9.600000000000001
+   ],
+   "size": [
+    26.625453176815448,
+    17.933745038638463,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_87",
+   "district": "Kandirpar",
+   "pos": [
+    95.95644146792722,
+    -33.27869863775959,
+    3.2
+   ],
+   "size": [
+    29.736959478209762,
+    27.982196436886994,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_88",
+   "district": "Kandirpar",
+   "pos": [
+    93.89090335475471,
+    27.681426186542424,
+    8.0
+   ],
+   "size": [
+    21.043659815630143,
+    21.853022529354746,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_89",
+   "district": "Kandirpar",
+   "pos": [
+    94.53639088845043,
+    57.60924712517862,
+    16.0
+   ],
+   "size": [
+    25.351180977624296,
+    22.82703516673273,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_90",
+   "district": "Kandirpar",
+   "pos": [
+    90.11514821669621,
+    93.35709307867346,
+    3.2
+   ],
+   "size": [
+    24.83597891506691,
+    24.81360599125682,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_91",
+   "district": "Kandirpar",
+   "pos": [
+    91.10589135231527,
+    123.95620678903106,
+    8.0
+   ],
+   "size": [
+    24.14014695218344,
+    17.178474577187266,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_92",
+   "district": "Kandirpar",
+   "pos": [
+    86.49729998972101,
+    182.50179959849123,
+    11.200000000000001
+   ],
+   "size": [
+    24.886480847058593,
+    26.54466510268559,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_93",
+   "district": "Kandirpar",
+   "pos": [
+    91.03036247406803,
+    216.7336791525798,
+    14.4
+   ],
+   "size": [
+    27.766876257012015,
+    19.72548865689348,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_94",
+   "district": "Kandirpar",
+   "pos": [
+    125.13474265438572,
+    -229.8135165850956,
+    16.0
+   ],
+   "size": [
+    16.76246566048795,
+    28.068799914593498,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_95",
+   "district": "Kandirpar",
+   "pos": [
+    124.3741827657073,
+    -198.67942336389612,
+    8.0
+   ],
+   "size": [
+    16.16374874958932,
+    22.4852066132901,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_96",
+   "district": "Kandirpar",
+   "pos": [
+    118.59370232573724,
+    -136.4165238460521,
+    14.4
+   ],
+   "size": [
+    23.428398478871504,
+    22.864272954118178,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_97",
+   "district": "Kandirpar",
+   "pos": [
+    128.6272496650318,
+    -102.80560657321246,
+    3.2
+   ],
+   "size": [
+    26.915933702618993,
+    29.090291798267188,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_98",
+   "district": "Kandirpar",
+   "pos": [
+    128.0227300272818,
+    -35.21975705080612,
+    6.4
+   ],
+   "size": [
+    19.859696707754605,
+    25.816153960769547,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_99",
+   "district": "Kandirpar",
+   "pos": [
+    127.95961689539945,
+    27.283174974310683,
+    6.4
+   ],
+   "size": [
+    18.757951324061814,
+    19.98199833023759,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_100",
+   "district": "Kandirpar",
+   "pos": [
+    119.98344747522238,
+    64.49130507662557,
+    4.800000000000001
+   ],
+   "size": [
+    21.03930606167297,
+    19.844828352631914,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_101",
+   "district": "Kandirpar",
+   "pos": [
+    121.43729327975359,
+    89.68148562899586,
+    6.4
+   ],
+   "size": [
+    16.139986583880336,
+    20.924190332721412,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_102",
+   "district": "Kandirpar",
+   "pos": [
+    126.6091289992959,
+    127.58165370903545,
+    9.600000000000001
+   ],
+   "size": [
+    21.4326180829956,
+    25.223462954862864,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_103",
+   "district": "Kandirpar",
+   "pos": [
+    119.31433918877717,
+    187.53125892340856,
+    6.4
+   ],
+   "size": [
+    20.816272431397664,
+    20.542137908826028,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_104",
+   "district": "Kandirpar",
+   "pos": [
+    124.39339049802544,
+    218.45167285205176,
+    12.8
+   ],
+   "size": [
+    20.07351197374944,
+    26.57531143174035,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_105",
+   "district": "Kandirpar",
+   "pos": [
+    183.88976615924,
+    -127.01472533621974,
+    16.0
+   ],
+   "size": [
+    19.69256237472521,
+    23.587823874603394,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_106",
+   "district": "Kandirpar",
+   "pos": [
+    185.46628306076747,
+    -97.29538624326337,
+    12.8
+   ],
+   "size": [
+    21.482121826257913,
+    20.083893588223,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_107",
+   "district": "Kandirpar",
+   "pos": [
+    188.19844535403524,
+    -64.91935889575784,
+    4.800000000000001
+   ],
+   "size": [
+    23.037802565656555,
+    22.544704666965497,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_108",
+   "district": "Kandirpar",
+   "pos": [
+    190.82913444821418,
+    -36.43002148531171,
+    14.4
+   ],
+   "size": [
+    18.493934373527665,
+    24.419653107423215,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_109",
+   "district": "Kandirpar",
+   "pos": [
+    185.82806914138416,
+    63.16193536242136,
+    8.0
+   ],
+   "size": [
+    28.813707478038403,
+    17.1300060718564,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_110",
+   "district": "Kandirpar",
+   "pos": [
+    190.36840279570984,
+    94.00138461212154,
+    3.2
+   ],
+   "size": [
+    24.976620678540193,
+    17.915370126158216,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_111",
+   "district": "Kandirpar",
+   "pos": [
+    189.10211804335006,
+    125.40161920590401,
+    16.0
+   ],
+   "size": [
+    16.1456056406404,
+    17.910531286933825,
+    32.0
+   ],
+   "floors": 10,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_112",
+   "district": "Kandirpar",
+   "pos": [
+    225.66717532453907,
+    -129.31729571223002,
+    11.200000000000001
+   ],
+   "size": [
+    19.15819883032478,
+    23.93341297617257,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_113",
+   "district": "Kandirpar",
+   "pos": [
+    217.48347935780745,
+    -104.89444048423381,
+    3.2
+   ],
+   "size": [
+    28.418398764492167,
+    26.440119495329668,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_114",
+   "district": "Kandirpar",
+   "pos": [
+    218.53330611859283,
+    -65.2058388408365,
+    8.0
+   ],
+   "size": [
+    19.167404720923603,
+    24.32003859150671,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_115",
+   "district": "Kandirpar",
+   "pos": [
+    216.39277946236706,
+    -39.19387201755388,
+    14.4
+   ],
+   "size": [
+    25.67793319920852,
+    21.3071286017806,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_116",
+   "district": "Kandirpar",
+   "pos": [
+    222.35058472293338,
+    29.06072961240188,
+    3.2
+   ],
+   "size": [
+    19.963445297970544,
+    19.47335469388087,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_117",
+   "district": "Kandirpar",
+   "pos": [
+    218.78209384911872,
+    95.09368600032386,
+    3.2
+   ],
+   "size": [
+    20.43398221954967,
+    18.056454323038324,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_118",
+   "district": "Kandirpar",
+   "pos": [
+    223.97535736135063,
+    129.42740646431847,
+    8.0
+   ],
+   "size": [
+    26.854797318344314,
+    23.714415001660882,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_119",
+   "district": "Kandirpar",
+   "pos": [
+    255.64379208236932,
+    -30.202567728541787,
+    11.200000000000001
+   ],
+   "size": [
+    18.75365215233835,
+    19.360350056261964,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_120",
+   "district": "Kandirpar",
+   "pos": [
+    248.3766054902428,
+    27.195521779355886,
+    14.4
+   ],
+   "size": [
+    22.13114223963929,
+    29.386601423433955,
+    28.8
+   ],
+   "floors": 9,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Kandirpar_121",
+   "district": "Kandirpar",
+   "pos": [
+    246.0552136628576,
+    55.756996248698805,
+    8.0
+   ],
+   "size": [
+    19.38972293725302,
+    25.57172110315615,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_122",
+   "district": "Rajganj",
+   "pos": [
+    -594.2803912234782,
+    31.456176588057343,
+    8.0
+   ],
+   "size": [
+    24.16787418339657,
+    29.925819686882434,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_123",
+   "district": "Rajganj",
+   "pos": [
+    -592.4840778521935,
+    72.16686263671198,
+    8.0
+   ],
+   "size": [
+    18.08195735117616,
+    19.299472057509902,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_124",
+   "district": "Rajganj",
+   "pos": [
+    -590.9826983147016,
+    96.84192606029448,
+    6.4
+   ],
+   "size": [
+    20.963627123425823,
+    17.758470020885355,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_125",
+   "district": "Rajganj",
+   "pos": [
+    -592.5683045303964,
+    192.08858952009368,
+    4.800000000000001
+   ],
+   "size": [
+    24.239913823805587,
+    26.189370063296167,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_126",
+   "district": "Rajganj",
+   "pos": [
+    -597.503463339182,
+    231.2398242905583,
+    4.800000000000001
+   ],
+   "size": [
+    22.387933965533335,
+    24.25321121676925,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_127",
+   "district": "Rajganj",
+   "pos": [
+    -595.6088438416609,
+    265.69212208657336,
+    6.4
+   ],
+   "size": [
+    26.920981424486847,
+    20.85366234878681,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_128",
+   "district": "Rajganj",
+   "pos": [
+    -591.925925890478,
+    288.5624583934922,
+    3.2
+   ],
+   "size": [
+    19.38922528376991,
+    24.914371511728394,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_129",
+   "district": "Rajganj",
+   "pos": [
+    -569.7858790478266,
+    37.1580894357376,
+    6.4
+   ],
+   "size": [
+    23.70341585798862,
+    16.259624708665225,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_130",
+   "district": "Rajganj",
+   "pos": [
+    -569.1235360016695,
+    64.54865579068971,
+    8.0
+   ],
+   "size": [
+    17.921131256827696,
+    17.95015614863382,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_131",
+   "district": "Rajganj",
+   "pos": [
+    -560.2120807523323,
+    96.64219933861384,
+    6.4
+   ],
+   "size": [
+    26.097632593193474,
+    19.89366153352026,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_132",
+   "district": "Rajganj",
+   "pos": [
+    -564.5288283472547,
+    128.72674421973915,
+    3.2
+   ],
+   "size": [
+    29.749326381745178,
+    20.906010531723155,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_133",
+   "district": "Rajganj",
+   "pos": [
+    -565.4254628743124,
+    198.00749456577722,
+    9.600000000000001
+   ],
+   "size": [
+    21.34747068270404,
+    25.81202152116661,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_134",
+   "district": "Rajganj",
+   "pos": [
+    -560.7244202356052,
+    229.39014273604909,
+    4.800000000000001
+   ],
+   "size": [
+    19.99644556339637,
+    22.39808435580094,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_135",
+   "district": "Rajganj",
+   "pos": [
+    -564.7749929495957,
+    256.60097114954004,
+    3.2
+   ],
+   "size": [
+    20.66769700700773,
+    28.369749049465646,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_136",
+   "district": "Rajganj",
+   "pos": [
+    -558.0153454007527,
+    295.109520154113,
+    8.0
+   ],
+   "size": [
+    26.46225653811114,
+    21.375398771311485,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_137",
+   "district": "Rajganj",
+   "pos": [
+    -535.7201317895965,
+    31.13945035446721,
+    11.200000000000001
+   ],
+   "size": [
+    20.199167686474713,
+    29.418917635690896,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_138",
+   "district": "Rajganj",
+   "pos": [
+    -528.1473445768963,
+    132.10807845856996,
+    9.600000000000001
+   ],
+   "size": [
+    18.414355302943264,
+    24.159657619023132,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_139",
+   "district": "Rajganj",
+   "pos": [
+    -529.1495002039104,
+    192.8724085131123,
+    9.600000000000001
+   ],
+   "size": [
+    17.749412913694783,
+    26.080927958962036,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_140",
+   "district": "Rajganj",
+   "pos": [
+    -533.835421598663,
+    293.45608256769253,
+    11.200000000000001
+   ],
+   "size": [
+    20.10422158255061,
+    20.518610543202392,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_141",
+   "district": "Rajganj",
+   "pos": [
+    -527.0219708214989,
+    354.95774689090837,
+    3.2
+   ],
+   "size": [
+    18.323050921275698,
+    23.529983574379912,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_142",
+   "district": "Rajganj",
+   "pos": [
+    -533.8180215667231,
+    387.27964261503996,
+    8.0
+   ],
+   "size": [
+    16.75623113290188,
+    26.34716024451482,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_143",
+   "district": "Rajganj",
+   "pos": [
+    -501.3437051616757,
+    32.32351320902329,
+    4.800000000000001
+   ],
+   "size": [
+    27.5897493128891,
+    17.804311723194708,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_144",
+   "district": "Rajganj",
+   "pos": [
+    -501.70575583374216,
+    73.56019012440565,
+    11.200000000000001
+   ],
+   "size": [
+    27.579861260957802,
+    25.10790100303924,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_145",
+   "district": "Rajganj",
+   "pos": [
+    -503.92348802446196,
+    103.02723954541135,
+    11.200000000000001
+   ],
+   "size": [
+    26.254059531053322,
+    22.02342990505069,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_146",
+   "district": "Rajganj",
+   "pos": [
+    -496.31328806074833,
+    135.83847577080184,
+    6.4
+   ],
+   "size": [
+    21.99116294607559,
+    29.302133269122436,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_147",
+   "district": "Rajganj",
+   "pos": [
+    -504.2231010755998,
+    194.14417038107925,
+    3.2
+   ],
+   "size": [
+    25.807221882474867,
+    18.56085120657032,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_148",
+   "district": "Rajganj",
+   "pos": [
+    -502.127554203672,
+    225.48496588137806,
+    11.200000000000001
+   ],
+   "size": [
+    22.232442894219577,
+    17.62876393099041,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_149",
+   "district": "Rajganj",
+   "pos": [
+    -503.0769552877444,
+    260.04484013034516,
+    6.4
+   ],
+   "size": [
+    17.397248311980164,
+    19.2558527372718,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_150",
+   "district": "Rajganj",
+   "pos": [
+    -495.6779670214582,
+    297.4876482456286,
+    4.800000000000001
+   ],
+   "size": [
+    22.607000131086302,
+    21.06136178932801,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_151",
+   "district": "Rajganj",
+   "pos": [
+    -501.5113135014042,
+    384.3919137710763,
+    4.800000000000001
+   ],
+   "size": [
+    16.43604829056365,
+    24.118957242463765,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_152",
+   "district": "Rajganj",
+   "pos": [
+    -437.2582819174733,
+    -26.68348140337041,
+    3.2
+   ],
+   "size": [
+    29.808696567695293,
+    28.9552857550632,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_153",
+   "district": "Rajganj",
+   "pos": [
+    -434.704404105596,
+    64.38503484683035,
+    4.800000000000001
+   ],
+   "size": [
+    22.74834805207525,
+    18.726058722383378,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_154",
+   "district": "Rajganj",
+   "pos": [
+    -439.66456884989793,
+    100.695974702628,
+    8.0
+   ],
+   "size": [
+    28.576637267681328,
+    26.989007761532342,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_155",
+   "district": "Rajganj",
+   "pos": [
+    -439.3132154191345,
+    137.2611876895049,
+    11.200000000000001
+   ],
+   "size": [
+    27.998468436624727,
+    29.49801803972027,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_156",
+   "district": "Rajganj",
+   "pos": [
+    -430.3477985087709,
+    194.83847712571122,
+    3.2
+   ],
+   "size": [
+    21.15144353388863,
+    17.344833005636147,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_157",
+   "district": "Rajganj",
+   "pos": [
+    -438.92556553241053,
+    226.30626669344596,
+    4.800000000000001
+   ],
+   "size": [
+    22.74276502065947,
+    26.113483484484235,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_158",
+   "district": "Rajganj",
+   "pos": [
+    -431.6894361444364,
+    296.2553821536055,
+    6.4
+   ],
+   "size": [
+    23.284457524813497,
+    16.623783056144884,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_159",
+   "district": "Rajganj",
+   "pos": [
+    -438.98253776723016,
+    359.50701779036103,
+    8.0
+   ],
+   "size": [
+    25.583428168453278,
+    24.605505496242188,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_160",
+   "district": "Rajganj",
+   "pos": [
+    -439.2986384869824,
+    385.29627835568647,
+    8.0
+   ],
+   "size": [
+    25.036429488076944,
+    29.93580320922875,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_161",
+   "district": "Rajganj",
+   "pos": [
+    -408.89658002298114,
+    30.627417049289484,
+    6.4
+   ],
+   "size": [
+    28.014189121794143,
+    27.126280746210963,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_162",
+   "district": "Rajganj",
+   "pos": [
+    -398.8271563135428,
+    66.16014261340788,
+    9.600000000000001
+   ],
+   "size": [
+    22.7486417830237,
+    20.83118128659957,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_163",
+   "district": "Rajganj",
+   "pos": [
+    -407.6440221789334,
+    98.35821632854756,
+    6.4
+   ],
+   "size": [
+    17.58468395638609,
+    20.851929190437023,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_164",
+   "district": "Rajganj",
+   "pos": [
+    -400.52966532562425,
+    133.4762694740137,
+    8.0
+   ],
+   "size": [
+    26.022987819502955,
+    27.52949387568354,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_165",
+   "district": "Rajganj",
+   "pos": [
+    -409.5089221611455,
+    199.33235947094738,
+    9.600000000000001
+   ],
+   "size": [
+    20.79673411789027,
+    17.084942683971338,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_166",
+   "district": "Rajganj",
+   "pos": [
+    -405.3653539516971,
+    230.81353591233386,
+    9.600000000000001
+   ],
+   "size": [
+    20.33273634975479,
+    19.895469589055757,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_167",
+   "district": "Rajganj",
+   "pos": [
+    -406.09481623905225,
+    254.73621530077423,
+    9.600000000000001
+   ],
+   "size": [
+    19.078131941341613,
+    27.10760243221854,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_168",
+   "district": "Rajganj",
+   "pos": [
+    -402.9663709415586,
+    288.06598406013325,
+    8.0
+   ],
+   "size": [
+    18.760974242211933,
+    16.32204572009829,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_169",
+   "district": "Rajganj",
+   "pos": [
+    -402.23817164131793,
+    353.0109470457391,
+    9.600000000000001
+   ],
+   "size": [
+    19.689084985594423,
+    22.59334429566403,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_170",
+   "district": "Rajganj",
+   "pos": [
+    -408.59784032790736,
+    384.0485823802437,
+    9.600000000000001
+   ],
+   "size": [
+    29.24018850112401,
+    17.55369046458915,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_171",
+   "district": "Rajganj",
+   "pos": [
+    -367.59672306357066,
+    -23.355212244637368,
+    9.600000000000001
+   ],
+   "size": [
+    28.584074521933708,
+    20.12511515587955,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_172",
+   "district": "Rajganj",
+   "pos": [
+    -372.2362912851242,
+    41.90059272634973,
+    8.0
+   ],
+   "size": [
+    25.101349706675812,
+    20.74169445467605,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_173",
+   "district": "Rajganj",
+   "pos": [
+    -376.4976366505339,
+    67.54111920691267,
+    4.800000000000001
+   ],
+   "size": [
+    16.088702066005908,
+    24.068655720378736,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_174",
+   "district": "Rajganj",
+   "pos": [
+    -376.32598499137333,
+    99.57526916360742,
+    3.2
+   ],
+   "size": [
+    18.88431316641777,
+    27.276039999038133,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_175",
+   "district": "Rajganj",
+   "pos": [
+    -374.1291650479669,
+    137.0757972388004,
+    3.2
+   ],
+   "size": [
+    20.23206911238747,
+    20.370072854071417,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_176",
+   "district": "Rajganj",
+   "pos": [
+    -369.72715620373714,
+    222.52800292049136,
+    6.4
+   ],
+   "size": [
+    21.935014645792503,
+    26.060590849230874,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_177",
+   "district": "Rajganj",
+   "pos": [
+    -372.70999310200415,
+    256.33117200032433,
+    4.800000000000001
+   ],
+   "size": [
+    20.462957312259604,
+    22.346463156110676,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_178",
+   "district": "Rajganj",
+   "pos": [
+    -369.5935158783065,
+    288.64649325596247,
+    8.0
+   ],
+   "size": [
+    29.229688715252863,
+    22.424319186088347,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_179",
+   "district": "Rajganj",
+   "pos": [
+    -343.91570327716414,
+    -30.624950388447353,
+    3.2
+   ],
+   "size": [
+    20.225857714548916,
+    27.00355071164819,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_180",
+   "district": "Rajganj",
+   "pos": [
+    -335.9943966932676,
+    71.58427000153675,
+    4.800000000000001
+   ],
+   "size": [
+    19.264019698056483,
+    17.731556971811763,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_181",
+   "district": "Rajganj",
+   "pos": [
+    -338.2579156644746,
+    98.98930200206739,
+    4.800000000000001
+   ],
+   "size": [
+    16.004911837878012,
+    21.06736571289632,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_182",
+   "district": "Rajganj",
+   "pos": [
+    -334.22573489681497,
+    128.57041161311136,
+    3.2
+   ],
+   "size": [
+    20.855135992420053,
+    16.290339583664448,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_183",
+   "district": "Rajganj",
+   "pos": [
+    -341.65985732821014,
+    229.13621251284798,
+    6.4
+   ],
+   "size": [
+    21.683373327009754,
+    19.61584523251125,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_184",
+   "district": "Rajganj",
+   "pos": [
+    -339.5102432799999,
+    297.09276362368047,
+    8.0
+   ],
+   "size": [
+    23.24824284883581,
+    29.73969789858152,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_185",
+   "district": "Rajganj",
+   "pos": [
+    -337.6695042211402,
+    355.7253837860122,
+    9.600000000000001
+   ],
+   "size": [
+    24.47107614135134,
+    28.91672192403574,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_186",
+   "district": "Rajganj",
+   "pos": [
+    -339.2310629051487,
+    388.61064066928935,
+    4.800000000000001
+   ],
+   "size": [
+    17.01141913333394,
+    18.938186407996064,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_187",
+   "district": "Rajganj",
+   "pos": [
+    -276.18605558998587,
+    34.381335857735856,
+    8.0
+   ],
+   "size": [
+    20.65894524139555,
+    21.062679970028896,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_188",
+   "district": "Rajganj",
+   "pos": [
+    -280.25867572953115,
+    66.30493165559649,
+    9.600000000000001
+   ],
+   "size": [
+    16.982940691553853,
+    22.594206021475426,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_189",
+   "district": "Rajganj",
+   "pos": [
+    -270.6617174168611,
+    105.72717066253679,
+    9.600000000000001
+   ],
+   "size": [
+    28.0294497025468,
+    19.918693835891123,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_190",
+   "district": "Rajganj",
+   "pos": [
+    -270.46406410838847,
+    134.26627620608514,
+    8.0
+   ],
+   "size": [
+    19.763324964340537,
+    19.240854469639814,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_191",
+   "district": "Rajganj",
+   "pos": [
+    -281.89716781666004,
+    193.20878239058044,
+    8.0
+   ],
+   "size": [
+    20.461236153124393,
+    25.247547080175625,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_192",
+   "district": "Rajganj",
+   "pos": [
+    -275.18000334953285,
+    226.30887742699073,
+    9.600000000000001
+   ],
+   "size": [
+    17.08662107114046,
+    29.4615554312912,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_193",
+   "district": "Rajganj",
+   "pos": [
+    -276.7107685434352,
+    259.0678530109861,
+    6.4
+   ],
+   "size": [
+    16.60580088912605,
+    17.859718065600543,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_194",
+   "district": "Rajganj",
+   "pos": [
+    -276.19374051894596,
+    289.9716490188922,
+    3.2
+   ],
+   "size": [
+    23.870142110812225,
+    26.784675585252067,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_195",
+   "district": "Rajganj",
+   "pos": [
+    -244.4772169932899,
+    40.70850830606406,
+    11.200000000000001
+   ],
+   "size": [
+    16.8666607542334,
+    28.0803858858366,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_196",
+   "district": "Rajganj",
+   "pos": [
+    -240.22619638853976,
+    66.20829637499772,
+    8.0
+   ],
+   "size": [
+    17.057617596873442,
+    18.185237512379302,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_197",
+   "district": "Rajganj",
+   "pos": [
+    -242.73217870120283,
+    199.54048878308473,
+    3.2
+   ],
+   "size": [
+    17.888722609038673,
+    28.12837020010867,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_198",
+   "district": "Rajganj",
+   "pos": [
+    -246.8878475829491,
+    260.1435468361603,
+    11.200000000000001
+   ],
+   "size": [
+    23.761563823362465,
+    19.441498017759475,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_199",
+   "district": "Rajganj",
+   "pos": [
+    -249.33904747404173,
+    286.26505287619216,
+    8.0
+   ],
+   "size": [
+    23.20694937432156,
+    22.687405583170733,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_200",
+   "district": "Rajganj",
+   "pos": [
+    -217.95218081959354,
+    64.52156255883742,
+    8.0
+   ],
+   "size": [
+    21.942872992840392,
+    22.892087832683167,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_201",
+   "district": "Rajganj",
+   "pos": [
+    -206.11675095125852,
+    99.69015722333772,
+    11.200000000000001
+   ],
+   "size": [
+    25.46145753275447,
+    26.702304270786378,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_202",
+   "district": "Rajganj",
+   "pos": [
+    -212.9645472713762,
+    129.84305096968515,
+    11.200000000000001
+   ],
+   "size": [
+    23.53414779607404,
+    24.047720746741852,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Rajganj_203",
+   "district": "Rajganj",
+   "pos": [
+    -215.25338331536622,
+    198.17109657867744,
+    9.600000000000001
+   ],
+   "size": [
+    20.184482451305485,
+    24.436025151952997,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_204",
+   "district": "Chawkbazar",
+   "pos": [
+    207.37431710588578,
+    -266.3883126383316,
+    8.0
+   ],
+   "size": [
+    23.630461554948667,
+    19.913167036839667,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_205",
+   "district": "Chawkbazar",
+   "pos": [
+    206.14213480732207,
+    -205.87014616101266,
+    12.8
+   ],
+   "size": [
+    20.284680246744717,
+    24.50752821631699,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_206",
+   "district": "Chawkbazar",
+   "pos": [
+    209.62924225582438,
+    -108.24446395261839,
+    8.0
+   ],
+   "size": [
+    21.62117580043774,
+    17.581289600566638,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_207",
+   "district": "Chawkbazar",
+   "pos": [
+    201.1605833550394,
+    -80.81724067691486,
+    12.8
+   ],
+   "size": [
+    29.498360014340378,
+    16.658797119047716,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_208",
+   "district": "Chawkbazar",
+   "pos": [
+    204.73836577508902,
+    -42.096112826181624,
+    9.600000000000001
+   ],
+   "size": [
+    28.174115708785912,
+    22.303560159928715,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_209",
+   "district": "Chawkbazar",
+   "pos": [
+    235.57451144385456,
+    -271.0887990751458,
+    12.8
+   ],
+   "size": [
+    25.080774693917416,
+    23.34898235517532,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_210",
+   "district": "Chawkbazar",
+   "pos": [
+    230.86017212593805,
+    -243.8176466692182,
+    6.4
+   ],
+   "size": [
+    22.771847878354432,
+    26.032787402840377,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_211",
+   "district": "Chawkbazar",
+   "pos": [
+    233.51683948657353,
+    -213.53486219154465,
+    8.0
+   ],
+   "size": [
+    19.931099450908217,
+    28.530887227562722,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_212",
+   "district": "Chawkbazar",
+   "pos": [
+    233.7587459968609,
+    -82.81285885194544,
+    8.0
+   ],
+   "size": [
+    28.28999907634084,
+    29.19675273018442,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_213",
+   "district": "Chawkbazar",
+   "pos": [
+    238.90677785924058,
+    -50.84598326018532,
+    12.8
+   ],
+   "size": [
+    20.85245840202833,
+    20.300538549097787,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_214",
+   "district": "Chawkbazar",
+   "pos": [
+    273.52151166371124,
+    -370.99848328254456,
+    8.0
+   ],
+   "size": [
+    20.974045972120678,
+    28.707668388907805,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_215",
+   "district": "Chawkbazar",
+   "pos": [
+    269.86270512569814,
+    -276.50278818909857,
+    11.200000000000001
+   ],
+   "size": [
+    18.120005101272234,
+    27.9769637856622,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_216",
+   "district": "Chawkbazar",
+   "pos": [
+    262.38113767940774,
+    -238.29423499355335,
+    9.600000000000001
+   ],
+   "size": [
+    27.67925484483505,
+    17.1343677961321,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_217",
+   "district": "Chawkbazar",
+   "pos": [
+    271.2301466063454,
+    -205.4169861748183,
+    11.200000000000001
+   ],
+   "size": [
+    22.31223059876611,
+    28.66513042866626,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_218",
+   "district": "Chawkbazar",
+   "pos": [
+    268.58316956677913,
+    -107.98643774789919,
+    11.200000000000001
+   ],
+   "size": [
+    18.36136917815554,
+    27.088699137008284,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_219",
+   "district": "Chawkbazar",
+   "pos": [
+    271.0374326515309,
+    -48.72976981975165,
+    6.4
+   ],
+   "size": [
+    29.20645344565248,
+    23.75566404932775,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_220",
+   "district": "Chawkbazar",
+   "pos": [
+    269.29059620184256,
+    48.581934430978045,
+    8.0
+   ],
+   "size": [
+    20.190025541951513,
+    21.814058343358724,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_221",
+   "district": "Chawkbazar",
+   "pos": [
+    297.1375907160164,
+    -365.9016623380977,
+    3.2
+   ],
+   "size": [
+    27.17376756549491,
+    29.191622210715277,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_222",
+   "district": "Chawkbazar",
+   "pos": [
+    296.0614145086541,
+    -277.0179110868088,
+    9.600000000000001
+   ],
+   "size": [
+    17.083575781796192,
+    28.69048917153043,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_223",
+   "district": "Chawkbazar",
+   "pos": [
+    294.4623000636317,
+    -243.64608498763607,
+    3.2
+   ],
+   "size": [
+    28.486970900993562,
+    20.580371258768334,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_224",
+   "district": "Chawkbazar",
+   "pos": [
+    303.57055319001125,
+    -108.88419366983729,
+    6.4
+   ],
+   "size": [
+    29.605401919535197,
+    22.411439004153763,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_225",
+   "district": "Chawkbazar",
+   "pos": [
+    298.66110543501316,
+    -79.15595331669249,
+    4.800000000000001
+   ],
+   "size": [
+    20.92072257790106,
+    17.563688563917022,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_226",
+   "district": "Chawkbazar",
+   "pos": [
+    301.8857387536883,
+    -50.94648531896761,
+    3.2
+   ],
+   "size": [
+    21.389304266805965,
+    20.525785003794354,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_227",
+   "district": "Chawkbazar",
+   "pos": [
+    301.42840373431477,
+    53.166991841211335,
+    12.8
+   ],
+   "size": [
+    24.4565873214099,
+    21.577398414658262,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_228",
+   "district": "Chawkbazar",
+   "pos": [
+    362.5141752395908,
+    -373.1651580893291,
+    4.800000000000001
+   ],
+   "size": [
+    16.208885410376293,
+    28.162050165595303,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_229",
+   "district": "Chawkbazar",
+   "pos": [
+    361.10227096306164,
+    -272.56664047367866,
+    3.2
+   ],
+   "size": [
+    17.240040074990763,
+    17.15304635240003,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_230",
+   "district": "Chawkbazar",
+   "pos": [
+    364.11710329413336,
+    -235.22319184870057,
+    6.4
+   ],
+   "size": [
+    29.468274336809728,
+    20.409977752358948,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_231",
+   "district": "Chawkbazar",
+   "pos": [
+    369.3468637536981,
+    -202.31053968345037,
+    4.800000000000001
+   ],
+   "size": [
+    27.86787243273724,
+    18.603957485673583,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_232",
+   "district": "Chawkbazar",
+   "pos": [
+    369.5278727589959,
+    -111.72671075864054,
+    8.0
+   ],
+   "size": [
+    27.86582885008759,
+    26.30615278542988,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_233",
+   "district": "Chawkbazar",
+   "pos": [
+    368.3789548171988,
+    -82.45054061491699,
+    11.200000000000001
+   ],
+   "size": [
+    19.791462737592944,
+    16.844546150450466,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_234",
+   "district": "Chawkbazar",
+   "pos": [
+    369.43352555526263,
+    -53.277861802370325,
+    11.200000000000001
+   ],
+   "size": [
+    21.242834617212328,
+    17.377131569061184,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_235",
+   "district": "Chawkbazar",
+   "pos": [
+    400.9244950341157,
+    -271.5634753776316,
+    8.0
+   ],
+   "size": [
+    16.549235955983203,
+    24.76964712888336,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_236",
+   "district": "Chawkbazar",
+   "pos": [
+    395.2094098421847,
+    -234.76398846013313,
+    8.0
+   ],
+   "size": [
+    24.299602223113915,
+    17.083454769218893,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_237",
+   "district": "Chawkbazar",
+   "pos": [
+    396.41523554661774,
+    -204.69088517622566,
+    3.2
+   ],
+   "size": [
+    18.669418310864923,
+    27.433650674893414,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_238",
+   "district": "Chawkbazar",
+   "pos": [
+    399.3997346120212,
+    -82.45241625870577,
+    4.800000000000001
+   ],
+   "size": [
+    21.144310871134337,
+    17.167361288619464,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_239",
+   "district": "Chawkbazar",
+   "pos": [
+    398.41472813005964,
+    51.2736101705627,
+    11.200000000000001
+   ],
+   "size": [
+    29.028883225780564,
+    27.79436199755439,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_240",
+   "district": "Chawkbazar",
+   "pos": [
+    432.64474544550876,
+    -364.9661960378293,
+    12.8
+   ],
+   "size": [
+    29.21994820099255,
+    24.730596696701127,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_241",
+   "district": "Chawkbazar",
+   "pos": [
+    425.2700570371571,
+    -271.56644644330083,
+    8.0
+   ],
+   "size": [
+    24.827960571985223,
+    23.043198021463045,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_242",
+   "district": "Chawkbazar",
+   "pos": [
+    430.8605055514367,
+    -235.1258591647415,
+    6.4
+   ],
+   "size": [
+    17.643094701421685,
+    25.356485076090365,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_243",
+   "district": "Chawkbazar",
+   "pos": [
+    423.6624661004162,
+    -206.74005983358575,
+    3.2
+   ],
+   "size": [
+    24.93199916456704,
+    27.466826497717484,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_244",
+   "district": "Chawkbazar",
+   "pos": [
+    430.54750643548783,
+    -107.42663088090282,
+    8.0
+   ],
+   "size": [
+    18.01534627531439,
+    29.63782250250138,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_245",
+   "district": "Chawkbazar",
+   "pos": [
+    428.4708957161414,
+    -75.60969126332668,
+    12.8
+   ],
+   "size": [
+    27.090914933625648,
+    21.534924999754068,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_246",
+   "district": "Chawkbazar",
+   "pos": [
+    428.64745867319954,
+    -52.682251670738665,
+    11.200000000000001
+   ],
+   "size": [
+    29.995103532144938,
+    19.801117686231542,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_247",
+   "district": "Chawkbazar",
+   "pos": [
+    428.60339344014614,
+    48.55780770222445,
+    12.8
+   ],
+   "size": [
+    28.024076548541217,
+    28.611212673619782,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_248",
+   "district": "Chawkbazar",
+   "pos": [
+    464.0221029107789,
+    -370.4826975780916,
+    4.800000000000001
+   ],
+   "size": [
+    26.217050501631718,
+    18.09758555259452,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_249",
+   "district": "Chawkbazar",
+   "pos": [
+    458.43135461513293,
+    -275.2026921630345,
+    6.4
+   ],
+   "size": [
+    22.792484133596496,
+    23.031845499869362,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_250",
+   "district": "Chawkbazar",
+   "pos": [
+    458.81052921681004,
+    -114.04202023907459,
+    4.800000000000001
+   ],
+   "size": [
+    24.268026314884878,
+    23.246171752178785,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_251",
+   "district": "Chawkbazar",
+   "pos": [
+    456.55126318661274,
+    -79.21997468538271,
+    9.600000000000001
+   ],
+   "size": [
+    23.243846352025447,
+    25.431339166866394,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_252",
+   "district": "Chawkbazar",
+   "pos": [
+    462.2622439073655,
+    52.46138848206954,
+    4.800000000000001
+   ],
+   "size": [
+    17.91342103912644,
+    22.21093493995263,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_253",
+   "district": "Chawkbazar",
+   "pos": [
+    524.3475317980027,
+    -272.75926693702917,
+    3.2
+   ],
+   "size": [
+    26.870974737161823,
+    20.114975990663204,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_254",
+   "district": "Chawkbazar",
+   "pos": [
+    518.2315013122601,
+    -213.3793572981487,
+    3.2
+   ],
+   "size": [
+    26.10610134669463,
+    17.846483715568507,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_255",
+   "district": "Chawkbazar",
+   "pos": [
+    529.2430063061166,
+    -84.43298881543693,
+    12.8
+   ],
+   "size": [
+    26.353798916899567,
+    17.43447060240867,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_256",
+   "district": "Chawkbazar",
+   "pos": [
+    527.6588030999776,
+    -44.254760103691495,
+    9.600000000000001
+   ],
+   "size": [
+    20.59537476071163,
+    22.66701136528865,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_257",
+   "district": "Chawkbazar",
+   "pos": [
+    553.0720571415968,
+    -271.67763331979114,
+    12.8
+   ],
+   "size": [
+    19.06658700619508,
+    20.114653305114167,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_258",
+   "district": "Chawkbazar",
+   "pos": [
+    553.1270278300134,
+    -85.39375553221451,
+    8.0
+   ],
+   "size": [
+    21.96150440994647,
+    17.659836439882667,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_259",
+   "district": "Chawkbazar",
+   "pos": [
+    558.5281572990849,
+    -52.17466530306304,
+    12.8
+   ],
+   "size": [
+    20.561545886770126,
+    22.505616722789945,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_260",
+   "district": "Chawkbazar",
+   "pos": [
+    589.4116127463211,
+    -271.96502682142034,
+    12.8
+   ],
+   "size": [
+    20.398130897296276,
+    19.44601517816379,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_261",
+   "district": "Chawkbazar",
+   "pos": [
+    585.7457187596455,
+    -241.8829621789356,
+    11.200000000000001
+   ],
+   "size": [
+    17.644059786194784,
+    16.2292666818127,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_262",
+   "district": "Chawkbazar",
+   "pos": [
+    582.7009531461299,
+    -208.9183828484325,
+    12.8
+   ],
+   "size": [
+    27.381969712175263,
+    25.62740786421415,
+    25.6
+   ],
+   "floors": 8,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_263",
+   "district": "Chawkbazar",
+   "pos": [
+    582.4433277227556,
+    -75.01827642557834,
+    11.200000000000001
+   ],
+   "size": [
+    24.585620211392488,
+    18.900997478151304,
+    22.400000000000002
+   ],
+   "floors": 7,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Chawkbazar_264",
+   "district": "Chawkbazar",
+   "pos": [
+    588.2904063512259,
+    -53.03544675704072,
+    4.800000000000001
+   ],
+   "size": [
+    18.132457445458094,
+    29.39438732255737,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_265",
+   "district": "Dharmasagar",
+   "pos": [
+    357.1916076587441,
+    436.1583690287765,
+    4.800000000000001
+   ],
+   "size": [
+    24.823387625259507,
+    29.888053334548182,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_266",
+   "district": "Dharmasagar",
+   "pos": [
+    350.6289419665605,
+    509.4369438889134,
+    8.0
+   ],
+   "size": [
+    21.80530632699997,
+    20.325416939142972,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_267",
+   "district": "Dharmasagar",
+   "pos": [
+    349.88639703253824,
+    538.9011613837201,
+    4.800000000000001
+   ],
+   "size": [
+    27.19770760116375,
+    18.299028518371994,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_268",
+   "district": "Dharmasagar",
+   "pos": [
+    384.0968557577565,
+    539.2447826320238,
+    8.0
+   ],
+   "size": [
+    28.733844785307213,
+    21.039692047663735,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_269",
+   "district": "Dharmasagar",
+   "pos": [
+    383.30823681803935,
+    594.0169318477946,
+    6.4
+   ],
+   "size": [
+    29.455305644346872,
+    28.48363186776666,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_270",
+   "district": "Dharmasagar",
+   "pos": [
+    420.0851795241847,
+    219.08476952787248,
+    8.0
+   ],
+   "size": [
+    22.684089334815702,
+    17.404516383770744,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_271",
+   "district": "Dharmasagar",
+   "pos": [
+    452.9687308886019,
+    216.01734484669834,
+    3.2
+   ],
+   "size": [
+    29.47015227849504,
+    21.032986970650956,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_272",
+   "district": "Dharmasagar",
+   "pos": [
+    444.2005137392875,
+    666.5202551715238,
+    4.800000000000001
+   ],
+   "size": [
+    28.776214002940335,
+    29.1540264306995,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_273",
+   "district": "Dharmasagar",
+   "pos": [
+    506.7851890071991,
+    602.341126996598,
+    6.4
+   ],
+   "size": [
+    22.54559526850266,
+    21.40094546729229,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_274",
+   "district": "Dharmasagar",
+   "pos": [
+    508.8546282047179,
+    692.0561821245219,
+    6.4
+   ],
+   "size": [
+    20.209195172777413,
+    28.71692012027993,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_275",
+   "district": "Dharmasagar",
+   "pos": [
+    539.1889744748044,
+    217.68567089707747,
+    4.800000000000001
+   ],
+   "size": [
+    21.049117221402,
+    26.75770163757643,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_276",
+   "district": "Dharmasagar",
+   "pos": [
+    571.4306828255985,
+    178.46103581437634,
+    4.800000000000001
+   ],
+   "size": [
+    16.96048773396468,
+    29.63082405186089,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_277",
+   "district": "Dharmasagar",
+   "pos": [
+    579.6117717964034,
+    220.0964160470209,
+    8.0
+   ],
+   "size": [
+    24.889033108605197,
+    25.372829004449866,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_278",
+   "district": "Dharmasagar",
+   "pos": [
+    578.111088943899,
+    251.8563956407003,
+    6.4
+   ],
+   "size": [
+    16.7239728192821,
+    20.54924348108296,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_279",
+   "district": "Dharmasagar",
+   "pos": [
+    575.3651479144244,
+    665.641772585197,
+    8.0
+   ],
+   "size": [
+    20.919992461180417,
+    25.631836571788515,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_280",
+   "district": "Dharmasagar",
+   "pos": [
+    671.2137961747497,
+    603.5991969888843,
+    3.2
+   ],
+   "size": [
+    20.71674728758087,
+    16.374794698677437,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_281",
+   "district": "Dharmasagar",
+   "pos": [
+    699.9731870098267,
+    214.50321706634523,
+    8.0
+   ],
+   "size": [
+    29.60034390628189,
+    18.65542255745734,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_282",
+   "district": "Dharmasagar",
+   "pos": [
+    707.315481791743,
+    661.4529909654187,
+    3.2
+   ],
+   "size": [
+    26.261440708125054,
+    20.87791679113498,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_283",
+   "district": "Dharmasagar",
+   "pos": [
+    738.2977735764356,
+    218.29496172990537,
+    8.0
+   ],
+   "size": [
+    27.93396325056004,
+    29.285934456240682,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_284",
+   "district": "Dharmasagar",
+   "pos": [
+    733.142988648757,
+    597.9734503067311,
+    4.800000000000001
+   ],
+   "size": [
+    25.909357129764757,
+    27.648351699971933,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_285",
+   "district": "Dharmasagar",
+   "pos": [
+    734.3282444244081,
+    691.1615951222998,
+    6.4
+   ],
+   "size": [
+    22.01752666844161,
+    24.896511662628484,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_286",
+   "district": "Dharmasagar",
+   "pos": [
+    771.2977514798853,
+    594.1321636913825,
+    6.4
+   ],
+   "size": [
+    28.06685066992336,
+    23.40078598249516,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_287",
+   "district": "Dharmasagar",
+   "pos": [
+    770.6135119986451,
+    658.5167662624685,
+    4.800000000000001
+   ],
+   "size": [
+    29.494561225113713,
+    24.38440378522789,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_288",
+   "district": "Dharmasagar",
+   "pos": [
+    829.2786339855627,
+    214.59075149946744,
+    8.0
+   ],
+   "size": [
+    23.09152328609867,
+    27.84506075592079,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_289",
+   "district": "Dharmasagar",
+   "pos": [
+    860.0335734904947,
+    541.9981666866804,
+    4.800000000000001
+   ],
+   "size": [
+    24.775197043835693,
+    23.64003434098641,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_290",
+   "district": "Dharmasagar",
+   "pos": [
+    892.6102837493397,
+    378.4544399625296,
+    8.0
+   ],
+   "size": [
+    23.34644940977044,
+    29.35763064874498,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_291",
+   "district": "Dharmasagar",
+   "pos": [
+    890.0409631238649,
+    410.31371975020113,
+    8.0
+   ],
+   "size": [
+    21.090373631689978,
+    16.95009107787387,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_292",
+   "district": "Dharmasagar",
+   "pos": [
+    897.7801032999811,
+    441.94497015532784,
+    3.2
+   ],
+   "size": [
+    29.9316637715254,
+    18.440805237794386,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Dharmasagar_293",
+   "district": "Dharmasagar",
+   "pos": [
+    891.2137982016487,
+    499.13191516119963,
+    6.4
+   ],
+   "size": [
+    22.431595569003417,
+    16.874962900020552,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_294",
+   "district": "Jhautala",
+   "pos": [
+    -875.8858920091914,
+    -421.1603103254811,
+    9.600000000000001
+   ],
+   "size": [
+    19.231384267143532,
+    16.192796303721238,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_295",
+   "district": "Jhautala",
+   "pos": [
+    -875.2809162234635,
+    -387.31803189860125,
+    9.600000000000001
+   ],
+   "size": [
+    29.121182719695664,
+    20.059691677198593,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_296",
+   "district": "Jhautala",
+   "pos": [
+    -880.2380189258857,
+    -286.00975174386735,
+    6.4
+   ],
+   "size": [
+    17.27623949897468,
+    27.463165254775546,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_297",
+   "district": "Jhautala",
+   "pos": [
+    -882.1450133147974,
+    -256.7410994754799,
+    3.2
+   ],
+   "size": [
+    17.629524638483534,
+    23.377109662175492,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_298",
+   "district": "Jhautala",
+   "pos": [
+    -878.9659452673925,
+    -228.6740877999422,
+    4.800000000000001
+   ],
+   "size": [
+    22.182938906432653,
+    16.80444195804356,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_299",
+   "district": "Jhautala",
+   "pos": [
+    -847.091383317194,
+    -447.33757561552784,
+    4.800000000000001
+   ],
+   "size": [
+    20.744679873922745,
+    18.811434237459224,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_300",
+   "district": "Jhautala",
+   "pos": [
+    -850.7554736124719,
+    -360.57599937491983,
+    4.800000000000001
+   ],
+   "size": [
+    23.644784339889085,
+    17.76936485391356,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_301",
+   "district": "Jhautala",
+   "pos": [
+    -851.3662431265726,
+    -231.17268406474886,
+    3.2
+   ],
+   "size": [
+    19.373286292888448,
+    19.348399208270553,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_302",
+   "district": "Jhautala",
+   "pos": [
+    -754.7447612147696,
+    -454.1657562133153,
+    4.800000000000001
+   ],
+   "size": [
+    24.03727821325527,
+    21.128204222942905,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_303",
+   "district": "Jhautala",
+   "pos": [
+    -753.7980012582896,
+    -287.3058241560266,
+    8.0
+   ],
+   "size": [
+    16.792682724355537,
+    18.938951078927552,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_304",
+   "district": "Jhautala",
+   "pos": [
+    -749.730421729232,
+    -198.55015200574042,
+    4.800000000000001
+   ],
+   "size": [
+    16.78381557438513,
+    20.600659768071868,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_305",
+   "district": "Jhautala",
+   "pos": [
+    -750.0494309353467,
+    -135.90343379424158,
+    6.4
+   ],
+   "size": [
+    19.022239992465266,
+    16.65457599563454,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_306",
+   "district": "Jhautala",
+   "pos": [
+    -744.2271976158943,
+    -101.21798186173575,
+    9.600000000000001
+   ],
+   "size": [
+    17.340877636384832,
+    24.75960122444843,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_307",
+   "district": "Jhautala",
+   "pos": [
+    -718.1518690646917,
+    -553.1819315617137,
+    9.600000000000001
+   ],
+   "size": [
+    20.423000457380642,
+    22.234940583607006,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_308",
+   "district": "Jhautala",
+   "pos": [
+    -718.2489221814841,
+    -514.6416690421626,
+    8.0
+   ],
+   "size": [
+    29.631838833679176,
+    18.35804946754054,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_309",
+   "district": "Jhautala",
+   "pos": [
+    -720.6255901865821,
+    -452.583892637206,
+    6.4
+   ],
+   "size": [
+    17.811870740097806,
+    27.122166072155913,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_310",
+   "district": "Jhautala",
+   "pos": [
+    -713.8149442457247,
+    -288.5290606816171,
+    9.600000000000001
+   ],
+   "size": [
+    23.018739438106707,
+    18.54997282275152,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_311",
+   "district": "Jhautala",
+   "pos": [
+    -718.0099772847291,
+    -255.94931909169205,
+    6.4
+   ],
+   "size": [
+    18.84285112335901,
+    18.454363316762464,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_312",
+   "district": "Jhautala",
+   "pos": [
+    -722.4941823106146,
+    -195.02421187078167,
+    8.0
+   ],
+   "size": [
+    29.659719340181663,
+    16.114482933743794,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_313",
+   "district": "Jhautala",
+   "pos": [
+    -722.0162975301054,
+    -133.3303557171394,
+    6.4
+   ],
+   "size": [
+    18.043697535520533,
+    24.796778932461358,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_314",
+   "district": "Jhautala",
+   "pos": [
+    -712.4121729120114,
+    -94.8838601371514,
+    9.600000000000001
+   ],
+   "size": [
+    16.96690361591842,
+    21.91625078104441,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_315",
+   "district": "Jhautala",
+   "pos": [
+    -688.4550557498288,
+    -552.046924093716,
+    6.4
+   ],
+   "size": [
+    17.791004426926996,
+    22.407743013182895,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_316",
+   "district": "Jhautala",
+   "pos": [
+    -680.6474465927039,
+    -453.07037723768383,
+    6.4
+   ],
+   "size": [
+    29.02356039281787,
+    26.72178025554944,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_317",
+   "district": "Jhautala",
+   "pos": [
+    -688.2303185469882,
+    -425.0115501654305,
+    4.800000000000001
+   ],
+   "size": [
+    29.38204839795562,
+    18.292589337145845,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_318",
+   "district": "Jhautala",
+   "pos": [
+    -689.2603328834635,
+    -382.64566783729026,
+    4.800000000000001
+   ],
+   "size": [
+    20.194867813536817,
+    17.917131331637375,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_319",
+   "district": "Jhautala",
+   "pos": [
+    -684.4994248499939,
+    -352.86389353603624,
+    6.4
+   ],
+   "size": [
+    18.14319155763843,
+    20.2058105840543,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_320",
+   "district": "Jhautala",
+   "pos": [
+    -683.6492082506528,
+    -286.20345826310006,
+    4.800000000000001
+   ],
+   "size": [
+    23.795964097969428,
+    17.004766071437384,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_321",
+   "district": "Jhautala",
+   "pos": [
+    -686.5767043849606,
+    -255.2532551424688,
+    3.2
+   ],
+   "size": [
+    17.278800461610558,
+    28.275294599543198,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_322",
+   "district": "Jhautala",
+   "pos": [
+    -690.4900604073999,
+    -225.60303984513516,
+    9.600000000000001
+   ],
+   "size": [
+    21.094698686477216,
+    23.759012676979005,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_323",
+   "district": "Jhautala",
+   "pos": [
+    -687.0928534189544,
+    -134.0527623188031,
+    3.2
+   ],
+   "size": [
+    25.204330395278873,
+    26.38599661711489,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_324",
+   "district": "Jhautala",
+   "pos": [
+    -691.4772106666308,
+    -99.22212988254502,
+    9.600000000000001
+   ],
+   "size": [
+    27.34668668033224,
+    21.18442836742761,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_325",
+   "district": "Jhautala",
+   "pos": [
+    -685.4613439482265,
+    -70.34714045566852,
+    3.2
+   ],
+   "size": [
+    18.717756730317426,
+    19.01694923965286,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_326",
+   "district": "Jhautala",
+   "pos": [
+    -595.6846487088517,
+    -519.093226242836,
+    8.0
+   ],
+   "size": [
+    17.43291116406828,
+    16.316996537885895,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_327",
+   "district": "Jhautala",
+   "pos": [
+    -589.9848158893363,
+    -456.6180944926799,
+    4.800000000000001
+   ],
+   "size": [
+    25.459961118899283,
+    23.079344678149525,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_328",
+   "district": "Jhautala",
+   "pos": [
+    -594.8326421131488,
+    -415.51387961059027,
+    9.600000000000001
+   ],
+   "size": [
+    27.601501555254174,
+    17.540350722971002,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_329",
+   "district": "Jhautala",
+   "pos": [
+    -590.9100341733114,
+    -227.5958227204379,
+    3.2
+   ],
+   "size": [
+    16.592158685095043,
+    22.034055646046916,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_330",
+   "district": "Jhautala",
+   "pos": [
+    -587.2737411543749,
+    -134.33746768463737,
+    8.0
+   ],
+   "size": [
+    20.565244328288344,
+    23.523251977588217,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_331",
+   "district": "Jhautala",
+   "pos": [
+    -592.0186852100769,
+    -102.09297917124469,
+    9.600000000000001
+   ],
+   "size": [
+    25.30302619362178,
+    23.028513713165985,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_332",
+   "district": "Jhautala",
+   "pos": [
+    -563.0052863457746,
+    -414.85284633368474,
+    4.800000000000001
+   ],
+   "size": [
+    23.226450581046127,
+    17.071173858629614,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_333",
+   "district": "Jhautala",
+   "pos": [
+    -552.8134751642142,
+    -263.7249950128738,
+    6.4
+   ],
+   "size": [
+    26.658479706507016,
+    16.207168911662603,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_334",
+   "district": "Jhautala",
+   "pos": [
+    -558.9050464832501,
+    -129.8787055538569,
+    4.800000000000001
+   ],
+   "size": [
+    19.634578356016306,
+    22.182121711952213,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_335",
+   "district": "Jhautala",
+   "pos": [
+    -527.8460861196427,
+    -550.3495137658376,
+    6.4
+   ],
+   "size": [
+    17.121728200069715,
+    25.8973214683924,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_336",
+   "district": "Jhautala",
+   "pos": [
+    -525.2891285047621,
+    -516.5473409347228,
+    6.4
+   ],
+   "size": [
+    29.047434024835848,
+    17.205385309136688,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_337",
+   "district": "Jhautala",
+   "pos": [
+    -521.6518097103617,
+    -418.3485160124685,
+    3.2
+   ],
+   "size": [
+    22.831206824559032,
+    26.429872774116422,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_338",
+   "district": "Jhautala",
+   "pos": [
+    -530.0090563067796,
+    -387.50589979479923,
+    9.600000000000001
+   ],
+   "size": [
+    27.027736888099383,
+    19.61599662730435,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_339",
+   "district": "Jhautala",
+   "pos": [
+    -527.0133416701135,
+    -351.7502973060452,
+    8.0
+   ],
+   "size": [
+    26.41202548418068,
+    22.35949512930296,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_340",
+   "district": "Jhautala",
+   "pos": [
+    -522.4611185814599,
+    -257.46864971217997,
+    8.0
+   ],
+   "size": [
+    18.328834995757553,
+    24.83475559308473,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_341",
+   "district": "Jhautala",
+   "pos": [
+    -529.0852553947328,
+    -227.3299706225814,
+    8.0
+   ],
+   "size": [
+    27.175755354594493,
+    17.91350446596641,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_342",
+   "district": "Jhautala",
+   "pos": [
+    -529.5670294512594,
+    -198.43277013928594,
+    3.2
+   ],
+   "size": [
+    26.46744317417214,
+    19.400965936478464,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_343",
+   "district": "Jhautala",
+   "pos": [
+    -521.9929910645984,
+    -135.65417871858628,
+    6.4
+   ],
+   "size": [
+    23.20490412531734,
+    17.827013032818016,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_344",
+   "district": "Jhautala",
+   "pos": [
+    -521.4332374743854,
+    -102.80048746525738,
+    8.0
+   ],
+   "size": [
+    19.072761774886114,
+    23.87377435490402,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_345",
+   "district": "Jhautala",
+   "pos": [
+    -431.3242967574181,
+    -357.7636095349628,
+    3.2
+   ],
+   "size": [
+    23.16183503310532,
+    17.44378144964664,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_346",
+   "district": "Jhautala",
+   "pos": [
+    -434.18183990929754,
+    -287.7414500052818,
+    4.800000000000001
+   ],
+   "size": [
+    17.00339039459949,
+    20.017480648998816,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_347",
+   "district": "Jhautala",
+   "pos": [
+    -430.369876804154,
+    -264.0220192432594,
+    3.2
+   ],
+   "size": [
+    18.552556695294143,
+    26.61619493238984,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_348",
+   "district": "Jhautala",
+   "pos": [
+    -432.20920410589804,
+    -232.3600217453928,
+    3.2
+   ],
+   "size": [
+    28.741736633744242,
+    23.51867096850785,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_349",
+   "district": "Jhautala",
+   "pos": [
+    -435.42955650002716,
+    -197.36344342678666,
+    9.600000000000001
+   ],
+   "size": [
+    20.834068648786243,
+    29.768318665014014,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_350",
+   "district": "Jhautala",
+   "pos": [
+    -395.0521355864242,
+    -296.8111901820679,
+    6.4
+   ],
+   "size": [
+    23.1389346509901,
+    16.571040480264035,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "Jhautala_351",
+   "district": "Jhautala",
+   "pos": [
+    -400.8871503010589,
+    -264.6426423255804,
+    4.800000000000001
+   ],
+   "size": [
+    29.14024602312943,
+    25.59423027815204,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_352",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -99.79249266994773,
+    -901.2117186052218,
+    3.2
+   ],
+   "size": [
+    20.57485897604667,
+    23.189759280299466,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_353",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -102.25658528753664,
+    -866.6098251068353,
+    9.600000000000001
+   ],
+   "size": [
+    29.406516480670597,
+    17.103780918499304,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_354",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -99.11994769897048,
+    -704.0885445619979,
+    4.800000000000001
+   ],
+   "size": [
+    22.61030253029151,
+    18.024654903795483,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_355",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -99.14480036042805,
+    -671.0544482717974,
+    9.600000000000001
+   ],
+   "size": [
+    25.318795601177456,
+    23.090976878645982,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_356",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -66.3601048942147,
+    -936.6418046893509,
+    8.0
+   ],
+   "size": [
+    28.72151961351686,
+    17.178638296999814,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_357",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -60.245036317078366,
+    -900.7659476003212,
+    6.4
+   ],
+   "size": [
+    18.243860917322554,
+    17.129276744652053,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_358",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -66.8651392417602,
+    -862.3619458055633,
+    8.0
+   ],
+   "size": [
+    23.862990321430033,
+    26.51534287597825,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_359",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -70.37321708030606,
+    -838.4733013859922,
+    8.0
+   ],
+   "size": [
+    19.402666826958658,
+    26.11488137075397,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_360",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -70.29110842602321,
+    -767.762247341701,
+    8.0
+   ],
+   "size": [
+    20.52323030106474,
+    18.339081747427116,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_361",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -68.22572493285323,
+    -738.6979836624588,
+    8.0
+   ],
+   "size": [
+    26.586647385810718,
+    25.88804741448114,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_362",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -64.60493182303304,
+    -713.7250399792601,
+    9.600000000000001
+   ],
+   "size": [
+    19.813650951867302,
+    26.226830826491064,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_363",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -34.679938386728416,
+    -929.8121626477883,
+    9.600000000000001
+   ],
+   "size": [
+    17.810035465909003,
+    25.16195131396373,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_364",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -38.79289949667461,
+    -904.3182020056427,
+    6.4
+   ],
+   "size": [
+    21.00167840310645,
+    17.052815796100834,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_365",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -36.86117773648827,
+    -872.3333726676535,
+    9.600000000000001
+   ],
+   "size": [
+    17.565821460680976,
+    16.79326329407209,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_366",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -38.702586469295724,
+    -776.4691296156016,
+    9.600000000000001
+   ],
+   "size": [
+    19.68449570047985,
+    19.23892893987258,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_367",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    -34.21237325188426,
+    -616.7125675977214,
+    9.600000000000001
+   ],
+   "size": [
+    20.995244912244353,
+    27.724015488994084,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_368",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    27.788307683482653,
+    -1030.9778526479286,
+    8.0
+   ],
+   "size": [
+    21.996041796919627,
+    25.19103883195372,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_369",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    25.064303277804388,
+    -830.5787222720988,
+    9.600000000000001
+   ],
+   "size": [
+    18.772933995983152,
+    29.37091921698501,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_370",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    30.506473665116832,
+    -738.026976723555,
+    8.0
+   ],
+   "size": [
+    22.86274228717997,
+    20.434154921546522,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_371",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    29.05143001228189,
+    -672.9012110661679,
+    3.2
+   ],
+   "size": [
+    25.68098353142034,
+    21.177843007158238,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_372",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    27.26054296750168,
+    -574.8982376423975,
+    6.4
+   ],
+   "size": [
+    22.226130836953075,
+    21.02500059495945,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_373",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    60.05748900886249,
+    -1024.7939424741003,
+    3.2
+   ],
+   "size": [
+    17.030546107876344,
+    21.783628924248788,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_374",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    64.53097995633502,
+    -840.5429199827561,
+    3.2
+   ],
+   "size": [
+    27.299174548076124,
+    18.987769629879725,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_375",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    58.10762252313045,
+    -740.5409825281071,
+    9.600000000000001
+   ],
+   "size": [
+    17.332800866667437,
+    28.806544839974038,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_376",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    58.40036645037288,
+    -704.2715169319487,
+    3.2
+   ],
+   "size": [
+    20.30047522841243,
+    22.44829304582067,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_377",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    57.096488315079625,
+    -606.2425872398416,
+    4.800000000000001
+   ],
+   "size": [
+    20.497556898043452,
+    27.61713883137468,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_378",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    56.26637643113948,
+    -585.9099133848042,
+    4.800000000000001
+   ],
+   "size": [
+    20.676737738645155,
+    26.330557798913677,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_379",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    58.78347467533727,
+    -551.2623409821673,
+    3.2
+   ],
+   "size": [
+    29.255711126540596,
+    16.995295719628405,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_380",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    63.72150831012379,
+    -519.5956331371456,
+    3.2
+   ],
+   "size": [
+    27.592515371676644,
+    29.025114274139398,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_381",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    99.51597157419468,
+    -1026.8469436107705,
+    9.600000000000001
+   ],
+   "size": [
+    29.47750312472725,
+    28.722401544398735,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_382",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    99.74776778114864,
+    -999.0554989752959,
+    4.800000000000001
+   ],
+   "size": [
+    23.444684973982262,
+    29.81542952792529,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_383",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    95.36524090380699,
+    -901.3266281504748,
+    4.800000000000001
+   ],
+   "size": [
+    25.703742422356118,
+    29.10127551920634,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_384",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    92.06127979225639,
+    -863.2050378068475,
+    6.4
+   ],
+   "size": [
+    27.851498017725078,
+    18.61791657543849,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_385",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    93.33223373381003,
+    -769.9378495694222,
+    9.600000000000001
+   ],
+   "size": [
+    20.63300292937466,
+    28.67000223847776,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_386",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    93.33850524108581,
+    -745.5787767994395,
+    4.800000000000001
+   ],
+   "size": [
+    18.1026685409779,
+    29.22166197157938,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_387",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    89.21627259325338,
+    -609.8885236321381,
+    9.600000000000001
+   ],
+   "size": [
+    16.302688681795214,
+    16.810021665437638,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_388",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    89.06970295856456,
+    -583.2063717698777,
+    3.2
+   ],
+   "size": [
+    24.317401215337,
+    27.828235823317883,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_389",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    89.92232778228123,
+    -514.0143040374484,
+    4.800000000000001
+   ],
+   "size": [
+    27.21351139351689,
+    19.745746187384345,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_390",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    120.3786146141784,
+    -1025.432912887035,
+    8.0
+   ],
+   "size": [
+    22.025925354051935,
+    28.132549068412455,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_391",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    125.79906202076924,
+    -1000.4176740739632,
+    3.2
+   ],
+   "size": [
+    16.102103542966155,
+    22.925575323590802,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_392",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    130.78596530418082,
+    -902.4060546472955,
+    9.600000000000001
+   ],
+   "size": [
+    18.618212661628515,
+    24.19975215118322,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_393",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    130.43317638348424,
+    -676.2281192934952,
+    6.4
+   ],
+   "size": [
+    29.16455766616058,
+    23.674741496651055,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_394",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    126.27442203505629,
+    -615.3075424669488,
+    8.0
+   ],
+   "size": [
+    20.634648202085657,
+    16.80274902605791,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_395",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    128.4366636222633,
+    -543.5430565569409,
+    8.0
+   ],
+   "size": [
+    18.604212019308658,
+    20.4977663992271,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_396",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    124.72671888112346,
+    -520.6708034068959,
+    8.0
+   ],
+   "size": [
+    27.454584873586,
+    27.393447405286196,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_397",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    184.7407903468615,
+    -934.2361740869666,
+    6.4
+   ],
+   "size": [
+    21.570328992832444,
+    23.569811679435034,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_398",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    191.9470202120027,
+    -766.2051597570829,
+    9.600000000000001
+   ],
+   "size": [
+    22.958019795575566,
+    16.772622973842388,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_399",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    186.48399942817827,
+    -736.7183180524356,
+    6.4
+   ],
+   "size": [
+    18.590166901010328,
+    17.166897402770292,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_400",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    186.83491213310123,
+    -712.3354759298288,
+    8.0
+   ],
+   "size": [
+    21.101563224355168,
+    16.383374122405687,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_401",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    193.32086964465606,
+    -670.7823002388658,
+    8.0
+   ],
+   "size": [
+    19.641930460839784,
+    23.244417616117822,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_402",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    186.53953268236748,
+    -611.9795398314407,
+    3.2
+   ],
+   "size": [
+    29.687451355870124,
+    24.263761005046774,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_403",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    193.68456297656732,
+    -546.5883143703469,
+    8.0
+   ],
+   "size": [
+    20.822671000365684,
+    18.589929236500538,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_404",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    195.06419435626188,
+    -513.1589538234258,
+    9.600000000000001
+   ],
+   "size": [
+    22.359909464663534,
+    18.614141329807033,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_405",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    217.243323517949,
+    -1024.4483955492553,
+    6.4
+   ],
+   "size": [
+    24.457973077511248,
+    24.62168727684555,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_406",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    216.08238288284014,
+    -993.2797084908987,
+    8.0
+   ],
+   "size": [
+    26.507204263027564,
+    18.647929350816543,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_407",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    226.0455300746364,
+    -838.2859872105412,
+    4.800000000000001
+   ],
+   "size": [
+    21.08018339572888,
+    19.317787709369178,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_408",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    222.01176273613945,
+    -768.3255946212107,
+    8.0
+   ],
+   "size": [
+    27.17362854011128,
+    25.86414877280235,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_409",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    223.00883559766422,
+    -737.6705654115556,
+    3.2
+   ],
+   "size": [
+    24.442227229502357,
+    20.187857759933713,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_410",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    225.30976400266314,
+    -672.2351470425381,
+    4.800000000000001
+   ],
+   "size": [
+    24.15869320607677,
+    21.16956001716157,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_411",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    221.0573346044153,
+    -617.5414861944058,
+    9.600000000000001
+   ],
+   "size": [
+    16.659229551453393,
+    17.705734326715344,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_412",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    222.50432905401178,
+    -543.1287614297864,
+    8.0
+   ],
+   "size": [
+    20.544488567323995,
+    22.793671055915457,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_413",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    257.92353131748695,
+    -1022.4895437761777,
+    6.4
+   ],
+   "size": [
+    27.647535787072528,
+    19.97319032664258,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_414",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    253.33610721142304,
+    -831.3985349256242,
+    9.600000000000001
+   ],
+   "size": [
+    25.97592024272182,
+    29.751010201698605,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_415",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    249.5928579283285,
+    -708.1054854546736,
+    9.600000000000001
+   ],
+   "size": [
+    19.45097766871043,
+    20.182442157715624,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_416",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    259.4313513620431,
+    -616.2543049314373,
+    8.0
+   ],
+   "size": [
+    19.01139877916251,
+    22.83056288830019,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_417",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    254.42143363376982,
+    -547.0212164925847,
+    3.2
+   ],
+   "size": [
+    23.068330565663913,
+    25.458167175901874,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_418",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    287.32193654152695,
+    -1000.1132355229034,
+    9.600000000000001
+   ],
+   "size": [
+    24.092416944402643,
+    25.634062904841237,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_419",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    287.02342011335463,
+    -931.4324130662592,
+    3.2
+   ],
+   "size": [
+    29.03252125364546,
+    25.42209162940816,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_420",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    291.92966067623377,
+    -894.4403732546772,
+    9.600000000000001
+   ],
+   "size": [
+    23.9362403282075,
+    26.75390565452959,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_421",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    287.5985995240527,
+    -867.9371390445409,
+    3.2
+   ],
+   "size": [
+    22.75434651195285,
+    23.151644620119733,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_422",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    280.21121022825014,
+    -705.9865280607378,
+    3.2
+   ],
+   "size": [
+    29.989687289865977,
+    16.882618164993254,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_423",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    288.7760464290268,
+    -679.3999234264686,
+    6.4
+   ],
+   "size": [
+    17.10200416732279,
+    27.732001482095736,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_424",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    286.7239739353999,
+    -582.8333727574101,
+    9.600000000000001
+   ],
+   "size": [
+    22.155786307756124,
+    29.815742191166855,
+    19.200000000000003
+   ],
+   "floors": 6,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_425",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    290.52503214293495,
+    -545.2359593717289,
+    6.4
+   ],
+   "size": [
+    27.911262442586683,
+    21.236188707370722,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_426",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    355.8974093872054,
+    -926.6494228889366,
+    4.800000000000001
+   ],
+   "size": [
+    21.314505933423355,
+    28.772716216903778,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_427",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    348.30138601509657,
+    -872.4603842901715,
+    3.2
+   ],
+   "size": [
+    26.550875625523048,
+    29.363749975130297,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_428",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    349.7746191156624,
+    -841.3952662947297,
+    6.4
+   ],
+   "size": [
+    18.50808191734932,
+    26.782917930628116,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_429",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    349.8056924801048,
+    -736.386534174642,
+    8.0
+   ],
+   "size": [
+    29.004393004028834,
+    20.62624703273012,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_430",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    354.6489017419625,
+    -712.7255942306626,
+    4.800000000000001
+   ],
+   "size": [
+    19.846370503681065,
+    23.618095761019422,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_431",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    354.0793861152664,
+    -611.8067044734597,
+    8.0
+   ],
+   "size": [
+    18.82777479024352,
+    26.871239889036364,
+    16.0
+   ],
+   "floors": 5,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_432",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    382.2914125473295,
+    -934.4819342356233,
+    6.4
+   ],
+   "size": [
+    28.968441191359027,
+    29.887124500008973,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_433",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    381.94081269156004,
+    -897.1062114064838,
+    4.800000000000001
+   ],
+   "size": [
+    21.141640719517888,
+    24.08969627286224,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_434",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    387.11114788542096,
+    -866.1629457697327,
+    3.2
+   ],
+   "size": [
+    26.618284029016145,
+    20.257001892062675,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_435",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    385.7607781114125,
+    -774.159221816008,
+    6.4
+   ],
+   "size": [
+    18.471193150980454,
+    28.09273751438424,
+    12.8
+   ],
+   "floors": 4,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_436",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    416.33744954807275,
+    -835.4970677264688,
+    4.800000000000001
+   ],
+   "size": [
+    20.3417645993209,
+    21.485153226390764,
+    9.600000000000001
+   ],
+   "floors": 3,
+   "material": "greybox_concrete"
+  },
+  {
+   "type": "building",
+   "name": "TomsomBridgeapproach_437",
+   "district": "Tomsom Bridge approach",
+   "pos": [
+    416.9560440060311,
+    -772.0024172331798,
+    3.2
+   ],
+   "size": [
+    29.331841705757057,
+    19.95505207559187,
+    6.4
+   ],
+   "floors": 2,
+   "material": "greybox_concrete"
+  }
+ ],
+ "note": "Greybox only. Not photorealistic. Real models/textures/lighting come later."
+}
